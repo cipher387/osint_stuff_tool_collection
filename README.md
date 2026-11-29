@@ -2626,6 +2626,7 @@ You also may interested [Awesome IP Search Engines Github repo](https://github.c
 | [Scribd](https://www.scribd.com/) | 195 million+ PDF documents library |
 | [Slideshare](https://www.slideshare.net/) | 28M+ PDF files library |
 | [one-plus.github.io/DocumentSearch](https://one-plus.github.io/DocumentSearch) | Document Search osint Toolkit |
+| [Epstein Files Text Archive](https://epsteind.com/) | Full-text search of 930,000+ documents from the DOJ Epstein Library. Search by word, exact phrase or EFTA number. Every page links to the original PDF |
 
 
 
