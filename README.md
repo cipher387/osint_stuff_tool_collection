@@ -2642,6 +2642,11 @@ You also may interested [Awesome IP Search Engines Github repo](https://github.c
 | Link | Description |
 | --- | --- |
 | [Epstein Files Text Archive](https://epsteind.com/) | Full-text search of 930,000+ documents from the DOJ Epstein Library. Search by word, exact phrase or EFTA number. Every page links to the original PDF. |
+| [Epstein Library](https://www.justice.gov/epstein) | Official US Department of Justice site. |
+| [Epstein Archive](https://epstein-docs.github.io/) | Browse 8175 processed documents.  |
+| [Epstein files](https://epstein-files.org/) | 33,891 documents processed with AI. |
+| [Google Journalist Studio Epstein files Pinpoint](https://journaliststudio.google.com/pinpoint/search?collection=c109fa8e7dcf42c1) | Database of US Justice Department's Epstein Files. |
+
 
 
 
