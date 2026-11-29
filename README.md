@@ -169,6 +169,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 - [Archives](#archives)
     - [Tools for working with web archives](#tools-for-working-with-web-archives)
     - [Archives of documents/newspapers](#documentsnewspapers)
+    - [Epstein files](#epsteinfiles)
     - [Tools for working with WARC (WebARChive) files](#warc)
 - [Factchecking](#factchecking)
 - [Datasets](#datasets)
@@ -2629,6 +2630,12 @@ You also may interested [Awesome IP Search Engines Github repo](https://github.c
 | [one-plus.github.io/DocumentSearch](https://one-plus.github.io/DocumentSearch) | Document Search osint Toolkit |
 
 
+
+### [](#epsteinfiles)Epstein files
+
+| Link | Description |
+| --- | --- |
+| [Epstein Files Text Archive](https://epsteind.com/) | Full-text search of 930,000+ documents from the DOJ Epstein Library. Search by word, exact phrase or EFTA number. Every page links to the original PDF. |
 
 
 
