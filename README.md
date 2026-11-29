@@ -711,6 +711,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Understanding War Map Room](https://www.understandingwar.org/map-room) | collection of maps illustrating military conflicts in different countries. |
 | [US Military Bases Interactive Worldwide Map](https://worldbeyondwar.org/no-bases/) | Use the map to find out the number of people at the base, the approximate area, the opening date, and to get links to articles with more information. |
 | [Open Source Munitions Portal](https://github.com/eremit4/favihunter) | Archive of verified images from conflict zones. Search by munition category, condition, characteristics, shapem, mechanical features, wall (thickness) |
+| [World of Interceptors](https://worldofinterceptors.com/threats) | Reference records for attack drones, loitering munitions and missiles (Shahed/Geran family, Lancet and others) with specifications, variants and sources; helps identify systems seen in conflict footage. |
 
 
 ### [](#military-visalisation)Military visualisation
