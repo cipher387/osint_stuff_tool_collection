@@ -169,6 +169,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 - [Archives](#archives)
     - [Tools for working with web archives](#tools-for-working-with-web-archives)
     - [Archives of documents/newspapers](#documentsnewspapers)
+    - [Epstein files](#epsteinfiles)
     - [Tools for working with WARC (WebARChive) files](#warc)
 - [Factchecking](#factchecking)
 - [Datasets](#datasets)
@@ -1670,6 +1671,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [GoGetCrawl](https://github.com/karust/gogetcrawl) | Search and download archived web pages and files from Common Crawl and Wayback Machine. |
 | [ASSAY](https://d09r.github.io/assay-url-inspection-tools/) | URL inspection toolkit: live web requests monitor, subdomains/connected domains, scam, phishing, malware detection, WHOIS, Geo IP, SafeFrame view and more. |
 | [Monolith](https://github.com/Y2Z/monolith) | A Rust tool for saving a web page along with its associated JavaScript, CSS, images, and other files. |
+| [List & Table Scraper](https://chromewebstore.google.com/detail/list-table-web-scraper-ex/jikilncomjfjaphhffkghehnackohggf) | Browser extension (Chrome, also on Firefox: https://addons.mozilla.org/firefox/addon/list-table-scraper/) that finds the table or list on a page and exports it to CSV, Excel or JSON. Follows Next pages: 3 free, up to 500 with Pro. |
 
 
 
@@ -1827,6 +1829,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Ip Investigation Toolbox](https://cipher387.github.io/domain_investigation_toolbox/ip.html) | type ip-adress once and gather information about it with 13 tools |
 | [Crab](https://github.com/N0tA1dan/Crab) | Well done and well designed port scanner, host info gatherer (include whois). |
 | [CC.LA](https://cc.la) | Free domain research toolkit: WHOIS, RDAP, DNS records, IP WHOIS, nameserver history, SSL certificates, ping/traceroute/MTR diagnostics, expiring domain calendars, and TLD library. No sign-up required. |
+| [IPWHOIS.net](https://ipwhois.net/) | Free IP lookup with WHOIS, ASN, geolocation, reverse DNS and a community IP blacklist |
 | [MayorSecDNSScan](https://github.com/dievus/msdnsscan) | Identify DNS records for target domains, check for zone transfers and conduct subdomain enumeration. |
 | [Cert4Recon](https://github.com/mathis2001/Cert4Recon) | Very quick and simple subdomain enumeration using [http://crt.sh](http://crt.sh). |
 | [Miteru](https://github.com/ninoseki/miteru) | Experimental phishing kit detection tool. It collects phishy URLs from phishing info feeds and checks each phishy URL whether it enables directory listing and contains a phishing kit (compressed file) or not |
@@ -1856,6 +1859,10 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [InternetData](https://internetdata.io/) | Looks up an IP's location, network and company, and whether it's Tor or a privacy relay. Free, no signup. Also a [Chrome extension](https://chromewebstore.google.com/detail/internetdata-ip-address-l/gmhignbphnhicmfpcfnbcjebkjinjdel) that looks up an IP you select on any page |
 | [The Network Tools](https://thenetworktools.com/) | Ad-free DNS, MX, SPF/DKIM/DMARC email security, SSL certificate, HTTP security headers, BGP/IP, DNSBL blacklist, subdomain CT, and ICANN RDAP lookup suite (47+ free web tools, no signup) |
 | [ipvolt Proxy Checker](https://ipvolt.com/tools/proxy-checker) | Paste up to 50 HTTP, HTTPS or SOCKS5 proxies to see whether each one works, the exit IP and network type websites will see, country and city from two geolocation databases, ASN, IPv6, latency, and headers that reveal your own IP (Via, X-Forwarded-For). Free |
+| [IPDatum](https://www.ipdatum.com/) | Free IPv4/IPv6 geolocation, ASN, and 12-signal VPN/proxy/Tor/cloud/datacenter/relay/anycast/abuser lookup web tool and JSON API (1,000/day no signup, 50,000/day free key) |
+| [Sendfinery](https://sendfinery.com) | Checks a domain's SPF, DKIM, DMARC and MX records in one pass, follows every SPF include and counts the 10 DNS lookups SPF allows. Also reads email headers. Free, no signup |
+
+
 
 
 ### [](#subdomains-scanbrute)Subdomains scan/brute
@@ -2630,6 +2637,12 @@ You also may interested [Awesome IP Search Engines Github repo](https://github.c
 
 
 
+### [](#epsteinfiles)Epstein files
+
+| Link | Description |
+| --- | --- |
+| [Epstein Files Text Archive](https://epsteind.com/) | Full-text search of 930,000+ documents from the DOJ Epstein Library. Search by word, exact phrase or EFTA number. Every page links to the original PDF. |
+
 
 
 ### [](#factchecking)Factchecking
@@ -3295,7 +3308,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Analytics research tools](https://analystresearchtools.com) | Online #osint tools: People Search (USA and International), Email Search, Phone Number Search, Username Permutator, Email Permutator, Vehicle License Plate Search, Vehicle,VIN No. Search, Facebook User/Page/Posts Search. |
 | [The OSINT Vault](https://theosintvault.io) | Free, browser-native tools, query generators, and structured discovery engines. |
 | [Sentinelle Pulse OSINT Copilot](https://copilot.sentinellepulse.com) | French-language OSINT directory: 1268 tools in 34 categories, every link checked and dead ones deleted rather than flagged as inactive. Also includes official sources for the 101 French departments (prefecture and local authority), 21 task-based guides, a glossary, and an English version. |
-
+| [OSINTario](https://osintario.github.io) | Free, curated directory of 220+ verified OSINT tools in Spanish, English and Portuguese (status, licence, sign-up/paid flags), plus Multi-OSINT Lite: browser-only lookups for domain, IP, username, email and image metadata. |
 
 
 #### Command line toolkits
