@@ -1506,6 +1506,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | 🌐 [Telegram User Lookup](https://noimosiny.com/modules) | Get information including historical names, usernames and groups about user by id or username (login to run tool). |
 | 🌐 [Telegram Invite Link Decoder](https://noimosiny.com/modules) | A tool that decodes Telegram invite links to extract information about the target chat/channel (login to run tool) . |
 | 🌐 [Telegram Username to ID](https://noimosiny.com/modules) | Convert a Telegram username to retrieve their current ID, display name and role (login to run tool). |
+| 🌐 [Telegram Channel Scraper](https://apify.com/librevlad/telegram-channel-scraper-cheap) | Export posts, views, reactions and media of public Telegram channels to JSON/CSV without an account (paid Apify actor) |
 
 
 
