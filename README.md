@@ -3140,6 +3140,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [eucompanycheck](https://eucompanycheck.co.uk) | MCP tool for European company check in 23 countries. |
 | [Free Clutch․co Scraper](https://thewebscrapingguy.com/free-tools/clutch-scraper) | Cluthch․co  - major site for finding various services for business  (350K+ service providers in 157 countries). This simple tool allows to collect data from it into a CSV file in a couple of clicks. |
 | [SONAR Company Lookups](https://getsonar.report/tools?utm_source=cipher387-osint&utm_medium=directory&utm_campaign=directories-2026q4) | Free company lookups by name or registration number in official registers of the UK, Europe, Singapore and Brazil, plus an EU VAT number checker. No sign-up |
+| [Edgrapi](https://edgrapi.com) | US government and SEC records as JSON through an API or a remote MCP server: federal contracts and awards (SAM.gov, USAspending), grants, House STOCK Act trades, lobbying filings and SEC EDGAR insider trades, 13F holdings and company financials. Free tier. |
 
 
 
