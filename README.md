@@ -1984,6 +1984,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | --- | --- |
 | [Headlines.Sharethrough.com](https://headlines.sharethrough.com/) | analyzes headlines according to four indicators (strenghts, suggestions, engagement, impression) and gives a score from 1 to 100 |
 | [Wordtune.com](https://wordtune.com/read) | Provide a link to the text of the article or upload a PDF document. In response, the service will give a brief retelling of the main ideas of the text. |
+| [AssetFeed AI Detector](https://assetfeed.com/ai-content-detector) | Estimates how much of an English text reads as AI-written, with per-segment scores. Free check in the browser. |
 
 ### [](#sound-indefication-and-analyze)Sound indefication and analyze
 
