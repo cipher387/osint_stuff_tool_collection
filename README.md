@@ -3140,6 +3140,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [eucompanycheck](https://eucompanycheck.co.uk) | MCP tool for European company check in 23 countries. |
 | [Free Clutch․co Scraper](https://thewebscrapingguy.com/free-tools/clutch-scraper) | Cluthch․co  - major site for finding various services for business  (350K+ service providers in 157 countries). This simple tool allows to collect data from it into a CSV file in a couple of clicks. |
 | [SONAR Company Lookups](https://getsonar.report/tools?utm_source=cipher387-osint&utm_medium=directory&utm_campaign=directories-2026q4) | Free company lookups by name or registration number in official registers of the UK, Europe, Singapore and Brazil, plus an EU VAT number checker. No sign-up |
+| [RestoSignals liquor license lookup](https://restosignals.com/liquor-license-lookup/) | Free US liquor-license search in official state records (TX, CA, NY, VA, FL, OR, CO and Chicago) by business name, owner name, address or license number: license type, status and expiry date. No sign-up. |
 
 
 
