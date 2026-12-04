@@ -1862,6 +1862,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [ipvolt Proxy Checker](https://ipvolt.com/tools/proxy-checker) | Paste up to 50 HTTP, HTTPS or SOCKS5 proxies to see whether each one works, the exit IP and network type websites will see, country and city from two geolocation databases, ASN, IPv6, latency, and headers that reveal your own IP (Via, X-Forwarded-For). Free |
 | [IPDatum](https://www.ipdatum.com/) | Free IPv4/IPv6 geolocation, ASN, and 12-signal VPN/proxy/Tor/cloud/datacenter/relay/anycast/abuser lookup web tool and JSON API (1,000/day no signup, 50,000/day free key) |
 | [Sendfinery](https://sendfinery.com) | Checks a domain's SPF, DKIM, DMARC and MX records in one pass, follows every SPF include and counts the 10 DNS lookups SPF allows. Also reads email headers. Free, no signup |
+| [Broadcast MX Lookup](https://sendbroadcast.net/tools/free-mx-lookup) | Shows a domain's MX records in priority order with their IPs and the mailbox provider behind them, and flags records that stop mail arriving. Free, no signup |
 
 
 
@@ -2758,6 +2759,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [uChecker](https://uchecker.net/tools) | Bulk email list verification plus 13 free DNS tools (SPF, DKIM, DMARC, BIMI generators and checkers) without registration. |
 | [Opsis](https://useopsis.com/) | Enter an email address, username or domain and get a list of accounts linked to it, checked across 1000+ source modules. Free account with 3 searches a month, paid plans from $14.99/mo. |
 | [Hashtray](https://github.com/balestek/hashtray) | A tool for finding publicly available Gravatar profile information associated with an email address or nickname. |
+| [Broadcast Email Header Analyzer](https://sendbroadcast.net/tools/free-email-header-analyzer) | Paste email headers to see SPF, DKIM and DMARC results, alignment with the From domain, and delays between relay hops. Runs in the browser. Free, no signup |
 | [BreachDetect](https://breachdetect.net/domain-breach-check) | Free check, no signup: enter a company domain and see how many of its logins appear in stealer logs (44B+ records from 37M infected machines) and breached databases (808 dumps), which of the company's own sign-in pages they were for, and a masked sample. Full results and API are paid, for businesses only. |
 | [Have I Been Ransomed?](https://haveibeenransom.com/) | Check whether an email, phone number or company domain appears in ransomware leaks, stealer logs or traditional breaches. Free web search; the API is paid. |
 | [Noimosiny](https://noimosiny.com/) | Find profils in 250+ social media by email |
