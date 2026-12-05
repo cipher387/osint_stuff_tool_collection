@@ -2763,6 +2763,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Noimosiny](https://noimosiny.com/) | Find profils in 250+ social media by email |
 | [TraceFind](https://tracefind.info/email) | Enter an email and see which of 493 sites it is registered on, its data breaches and exposed fields, the linked Google account and whether the mailbox exists. The owner is not notified. Free preview, full report paid. |
 | [Mailfacts](https://reverseemaillookuptool.com) | Enter an email and see its mail provider (MX and disposable check), known data breaches with the types of data leaked, public Gravatar profile, linked GitHub accounts and PGP keys, each with its source. Free, 3 lookups a day without signup; paid deep lookups are waitlist-only for now. |
+| [Veille](https://www.veille.io) | Email validation API: checks deliverability, flags disposable and role-based addresses and returns a 0-100 risk score. The same API also checks domains, IP reputation, EU VAT numbers (against VIES) and IBANs. Free trial with 1,000 credits. |
 
 
 
