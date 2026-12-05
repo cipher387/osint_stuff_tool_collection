@@ -1207,6 +1207,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Instagram Pricing Calculator](https://hicreator.ai/tools/instagram-pricing-calculator) | An estimated price range for a sponsored post on any public Instagram account, with the method behind it shown.  |
 | [Share Link Extractor](https://noimosiny.com/modules) | Retrieve the user shared a reel by url containing igsh parameter. |
 | [Stories Download](https://storiesdownload.com/) | Free Instagram Story downloader. Public Reels and posts usually work in HD with no login and no watermark; Stories and highlights often need the visitor's Instagram sign-in. Private, Close Friends, and expired Stories cannot be fetched. |
+| [Instagram Reels Downloader API](https://apiwren.com/instagram-reels-api) | REST API: send a public Instagram reel, video post or carousel link and get a direct MP4 link with audio (up to 720p), thumbnail, caption, author, posting time, duration and music as JSON. Free plan of 1,000 requests a month, paid plans from $5.99 a month |
 
 
 ### [](#google)Google
