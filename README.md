@@ -519,47 +519,67 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 ⚠️ If you work in Law Enforcement, you can get access to the undisputed market leader in AI geolocation -  Raven (GeoSpy).
 
 
-### [](#tools)Tools
+
+### [](#overpass-turbo)Overpass Turbo Tools
+
+| Link | Description |
+| --- | --- |
+| [Find That Spot](http://findthatspot.io) | A tool that allows to search the map for objects that match a text description. Based on OverPass Turbo, but does not require knowledge of query language, works faster and with large areas. |
+| [OpenStreetMap (OverPass Turbo) TagInfo database](https://taginfo.openstreetmap.org/tags) | 694 tags for different objects (buildings, trees, streams etc), 5684 keys, 45 relations (routes, streets etc) |
+| [Python Overpy](https://github.com/DinoTools/python-overpy) | Old (but it's still working) and simple command line #python tool for access Overpass Turbo API. |
+| [OSM Finder](https://osm-finder.herokuapp.com/) | A tool for automate work with Overpass Turbo. Upload a photo, mark a line on the map roads, railroads, power lines and get a ready-made query to find sections of the map corresponding to the photo. |
+| [Overpass API](https://overpass-api.de/achavi/) | This simple online tool shows Open Street Map changes over a certain date range. |
+| [Bellingcat OSM Search](https://osm-search.bellingcat.com/) | A tool for locating photos and satellite images: Specify the objects you see and the distance between them (ex: a 10-story building 80 meters from a park). Select a search area (ex: a district of a city) Get a list of places that fit the description. |
+
+### [](#map-measuring)Map-measuring tools
 
 | Link | Description |
 | --- | --- |
 | 🌐  [Geodesics on the Earth](https://academo.org/demos/geodesics/) | Finding the shortest path between two points |
-| [Calculator IPVM](https://calculator.ipvm.com/) | A tool that shows how the image from an outdoor camera it will look (based on data from Google Street View). You can specify camera parameters or select a model from a list (9188 cameras). |
-| [Osmaps Radius](http://jopf.re/osmaps-radius/) | drawing circles with a certain radius on the map |
+| [Osmaps Radius](http://jopf.re/osmaps-radius/) | Drawing circles with a certain radius on the map |
 | [MeasureTool-GoogleMaps-V3](http://zhenyanghua.github.io/MeasureTool-GoogleMaps-V3/) | Measurement tool for #GoogleMaps. |
-| [ACSDG](https://www.acscdg.com/) | tool allows you to quickly mark a group of points on the map and then export their geographic coordinates to CSV. |
 | [MeasureMapOnline](https://app.measuremaponline.com/dashboard/overview) | tool for drawing rectangles, circles and complex polygons on a world map to measure their area and perimeter |
-| [Map Fight](https://mapfight.xyz/browse/) | compare size of two countries |
-| [Presto Map lead extractor](https://chrome.google.com/webstore/detail/presto-map-lead-extractor/ljnhdpilgapdpecpbpdiideeknfpkiih/related) | Converts information about labels on Google Maps to CSV or XLSX |
-| [Gmaps Extractor](https://chrome.google.com/webstore/detail/g-map-extractor/eehgalnhbmkfalhdjkeenggnniebdpgi/related) | Extract data from placemarks |
-| [GPS Visualizer](https://www.gpsvisualizer.com/) | show gpx and tcx files on map |
-| [Map Checking](https://www.mapchecking.com/) | tool for measuring the number of people in a crowd of different area and density. |
-| [OSM Finder](https://osm-finder.herokuapp.com/) | A tool for automate work with Overpass Turbo. Upload a photo, mark a line on the map roads, railroads, power lines and get a ready-made query to find sections of the map corresponding to the photo. |
-| [Find That Spot](http://findthatspot.io) | A tool that allows to search the map for objects that match a text description. Based on OverPass Turbo, but does not require knowledge of query language, works faster and with large areas. |
-| [OpenStreetMap (OverPass Turbo) TagInfo database](https://taginfo.openstreetmap.org/tags) | 694 tags for different objects (buildings, trees, streams etc), 5684 keys, 45 relations (routes, streets etc) |
-| [Python Overpy](https://github.com/DinoTools/python-overpy) | Old (but it's still working) and simple command line #python tool for access Overpass Turbo API. |
+| [Map Fight](https://mapfight.xyz/browse/) | Compare size of two countries |
+| [Map Checking](https://www.mapchecking.com/) | Tool for measuring the number of people in a crowd of different area and density. |
+| [Calcmaps](https://www.calcmaps.com/) | Simple online map tools: Calculate area (triangles, quadrilaterals and complex polygons), Calculate distance (for complex routes), Measure radius, Calculate elevation |
+| [Smappen](https://www.smappen.com/app/) | Online tool to calculate the distance a person can travel from a given point in a given time (on foot, by car, by bicycle, by train, by truck). |
 | [Mapnificent](https://www.mapnificent.net/) | Choose a city on the world map, then select an address on the map and see what places you can get to by public transport in a certain time interval (range from 1 to 90 minutes) |
-| [Cesium ion](https://cesium.com/ion/stories/viewer/?id=8be6f99c-0d4c-46ce-91a3-313e3cac62fe) | scalable and secure platform for 3D geospatial data. Upload your content and Cesium ion will optimize it as 3D Tiles, host it in the cloud, and stream it to any device |
+
+
+### [](#map-switchers)Map switchers
+
+| Link | Description |
+| --- | --- |
 | [OpenSwitchMapsWeb](https://tankaru.github.io/OpenSwitchMapsWeb/index.html) | One of the most powerful map switches I've ever seen. It allows you to see data for the same location in 160+ different services (some of them in Japanese). |
 | [OSM Smart Menu](https://chrome.google.com/webstore/detail/osm-smart-menu/icipmdhgbkejfideagkhdebiaeohfijk/related) | Google Chrome extension to switch between dozens of different types of online maps (based on #OpenStreetMap and NOT only) |
-| [Calcmaps](https://www.calcmaps.com/) | Simple online map tools: Calculate area (triangles, quadrilaterals and complex polygons), Calculate distance (for complex routes), Measure radius, Calculate elevation |
+| [Orhyginal Maps](http://map.orhyginal.fr) | Select location on map and open info about it in 400+ maps/geodata tools and services.- dozens of OSM maps -  transport/routring - meteo - history - webcams and more. |
+
+### [](#geodata-visualization)Geodata visulization
+
+| Link | Description |
+| --- | --- |
 | [Scribble maps](https://www.scribblemaps.com/) | Partly free online tool for creating infographics (images or pdf) based on maps. |
+| [FELT](https://felt.com/) | FREE online tool for creating map-based visualizations: - put labels with names and descriptions - draw lines and routes - choose from hundreds of backgrounds - download your work as PDF, image, GeoJSON or share link to online version |
+| [Atlas](http://app.atlas.co) | A free online tool for visualizing geospatial data. Add datasets from downloaded files or Atlas Data Hub, place drawings, photos, and diagrams on the map, and analyze mapped data, such as counting objects by type. |
+
+
+### [](#tools)Other tools
+
+| Link | Description |
+| --- | --- |
+| [ACSDG](https://www.acscdg.com/) | Tool allows you to quickly mark a group of points on the map and then export their geographic coordinates to CSV. |
+| [Presto Map lead extractor](https://chrome.google.com/webstore/detail/presto-map-lead-extractor/ljnhdpilgapdpecpbpdiideeknfpkiih/related) | Converts information about labels on Google Maps to CSV or XLSX |
+| [Gmaps Extractor](https://chrome.google.com/webstore/detail/g-map-extractor/eehgalnhbmkfalhdjkeenggnniebdpgi/related) | Extract data from placemarks |
+| [GPS Visualizer](https://www.gpsvisualizer.com/) | Show gpx and tcx files on map |
+| [Cesium ion](https://cesium.com/ion/stories/viewer/?id=8be6f99c-0d4c-46ce-91a3-313e3cac62fe) | Scalable and secure platform for 3D geospatial data. Upload your content and Cesium ion will optimize it as 3D Tiles, host it in the cloud, and stream it to any device |
 | [Gdal3.js.org](https://gdal3.js.org/) | One of the main problems of using geospatial data in investigations is the large number of applications for working with it, which save the result in different formats. This multifunctional online geodata converter will help to solve it. |
 | [Google Maps Timeline Exporter](https://chrome.google.com/webstore/detail/timeline-exporter/afalbippddliaaomolohcbfogogbjpkk/related) | If your Google account has once enabled collecting data about your location (link for checking https://timeline.google.com/maps/timeline), this extension will help you analyze your movement data in depth, and export it to CSV. |
-| [Overpass API](https://overpass-api.de/achavi/) | This simple online tool shows Open Street Map changes over a certain date range. |
-| [localfocus.nl/geokit](https://www.localfocus.nl/geokit/) | geographic toolkit for investigative journalists |
-| [Google Maps Scraper](https://console.apify.com/actors/nwua9Gu5YrADL7ZDj) | Enter search terms (ex "Boston museum") and scrape adresses, phone, websites and other place info from Google Maps. |
-| [FELT](https://felt.com/) | FREE online tool for creating map-based visualizations: - put labels with names and descriptions - draw lines and routes - choose from hundreds of backgrounds - download your work as PDF, image, GeoJSON or share link to online version |
-| [Bellingcat OSM Search](https://osm-search.bellingcat.com/) | A tool for locating photos and satellite images: Specify the objects you see and the distance between them (ex: a 10-story building 80 meters from a park). Select a search area (ex: a district of a city) Get a list of places that fit the description. |
-| [Smappen](https://www.smappen.com/app/) | Online tool to calculate the distance a person can travel from a given point in a given time (on foot, by car, by bicycle, by train, by truck). |
+| [localfocus.nl/geokit](https://www.localfocus.nl/geokit/) | Geographic toolkit for investigative journalists |
+| [Google Maps Scraper](https://console.apify.com/actors/nwua9Gu5YrADL7ZDj) | Enter search terms (ex "Boston museum") and scrape adresses, phone, websites and other place info from Google Maps. 
 | [Search Grid Generator](https://colab.research.google.com/github/bellingcat/open-source-research-notebooks/blob/main/notebooks/bellingcat/search-grid-generator.ipynb) | An online tool that generates a KML grid from geographic coordinates for use in Google Earth Pro to explore satellite imagery and other information about an area. |
-| [Atlas](http://app.atlas.co) | A free online tool for visualizing geospatial data. Add datasets from downloaded files or Atlas Data Hub, place drawings, photos, and diagrams on the map, and analyze mapped data, such as counting objects by type. |
 | [Maps Link Converter](https://maps.xuedo.ng/) | Free, open source online tool that converts a Google Maps link into the same place, pin, search or route in Apple Maps, and back. The open source JavaScript library and iPhone shortcut also expand maps.app.goo.gl short links. |
-| [Orhyginal Maps](http://map.orhyginal.fr) | Select location on map and open info about it in 400+ maps/geodata tools and services.- dozens of OSM maps -  transport/routring - meteo - history - webcams and more. |
 | [Bellingcat Filename Finder](https://chromewebstore.google.com/detail/bellingcat-filename-finde/fdhodjpkigpaachejkipcghppfnnfdmp) | Extension that shows the filenames of Google Maps photos. Sometimes they allow to find out the exact date of the photo, and sometimes other details like the user's name or phone model. |
 | [Google Earth Web Historical View](http://earth.google.com/web/) | Google has updated the web version of Google Earth and now there you can look at satellite images of a particular place in different years. Data from 1985. |
-| [MAPTILER](http://maptiler.com) | 1. Detailed worldwide 3D + 3D satellite +aerial photo maps 2.  A lot of additional tools (real-time weather, elevation profile etc) 3. SDK for creating your own interactive 3D maps with incredibly wide functionality |
-
 
 
 ### [](#transport)Transport
@@ -573,9 +593,6 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Openrailwaymap](https://openrailwaymap.org/) | Map of the world with information about the railroad tracks. It's possible to visualize maximum speed, electrification, track gauge, and other parameters. |
 | [Waze](https://www.waze.com/en-GB/live-map/) | Online map (+mobile app) for information about various problems on the roads (accidents, street closures, police parking, etc.) around the world. Waze especially interesting because it stores the marks users left a few days or weeks ago. |
 | [OpenStreetMap Public Transport](https://wadouk.github.io/osm-public-transports/#3/27.29/5.45) | Select an area on the map (if the square around it is green, then data for that location is available) and download data (buttons on the right) for tram, bus, metro and train routes. |
-
-
-
 
 
 
@@ -634,7 +651,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Yandex Panoramas](https://yandex.com/maps/?l=stv%2Csta&ll=2.918113%2C51.507583&z=5.44) | A map with Street View and 360-degree panoramas from around the world. The most extensive coverage is in Russia and the CIS countries. |
 | [Lookmap](https://lookmap.skzk.dev/) | Online map that load street view data from Apple Look Around service.  |
 | [Panoramax](http://panoramax.openstreetmap.fr) | A Google Street View alternative based on OpenStreetMap. |
-
+| [Calculator IPVM](https://calculator.ipvm.com/) | A tool that shows how the image from an outdoor camera it will look (based on data from Google Street View). You can specify camera parameters or select a model from a list (9188 cameras). |
 
 #### 360° panoramas map
 
@@ -655,7 +672,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 > If there isn’t enough information on Street View for a location in the investigation, try searching YouTube for panoramic videos of the area. Use YouTube geofind and the keywords "360", "VR", "tour", "walk" and "driving".
 
 
-#### Tools
+#### Street view tools
 
 | Link | Description |
 | --- | --- |
@@ -692,7 +709,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [keyhole engelsjk](https://keyhole.engelsjk.com/) | Experimental visualization tool for 1.3 million+ declassified spy satellite imagery (1960 to 1984 years). |
 | [Maxar](https://discover.maxar.com/) | Highlight an area on the world map and get dozens of satellite images of that area taken at different times (mostly 2021-2023) |
 | [Planet Gallery](https://www.planet.com/latest-satellite-imagery-gallery/) | A collection of satellite images to compare changes in specific locations before and after any significant events (fires, military actions, floods, animal migrations, etc.). Hundreds of locations around the world. |
-
+| [MAPTILER](http://maptiler.com) | 1. Detailed worldwide 3D + 3D satellite +aerial photo maps 2.  A lot of additional tools (real-time weather, elevation profile etc) 3. SDK for creating your own interactive 3D maps with incredibly wide functionality |
 
 
 ### [](#military-tracking)Military tracking
