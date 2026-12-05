@@ -326,6 +326,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Ports.com](https://ports.com/sea-route/) | online calculation of travel time between two ports (with optimal path). It's possible to select the speed from 5 to 40 knots. Shows a list of the seas through which it passes. |
 | [Live Cruise Ship Tracker](https://www.livecruiseshiptracker.com/) | Large catalogue of cruise ship research materials: - map with trackers; - timetables; - webcams on decks and in ports; - elaborate thematic news aggregator |
 | [Track Trace](https://track-trace.com/container) | A free online tool that uses a shipping container number to determine which company it belongs to and automatically redirects to company's website to track it. |
+| [Gangway AIS](https://gangwayais.com/) | live vessel chart with a free page for each port: vessels expected, vessels waiting at anchor by name and the median wait at anchor; vessel pages show particulars and recent port calls |
 
 
 ### [](#railway)Railway
