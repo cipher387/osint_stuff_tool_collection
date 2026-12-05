@@ -922,6 +922,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [YouTube Email Finder](https://hicreator.ai/tools/youtube-email-finder) | Find a creator’s business email from their YouTube profile. |
 | [YouTube Influencer Search](https://hicreator.ai/tools/youtube-influencer-search) | Discover relevant creators with AI and detailed profile filters. |
 | [YouTube Pricing Calculator](https://hicreator.ai/tools/youtube-pricing-calculator) | An estimated price range for a sponsored post on any public YouTube account, with the method behind it shown. |
+| [HuntAPI](https://www.huntapi.com) | API that returns the metadata of a public video URL (title, duration, thumbnail, channel, view and like counts) for free, and downloads the video (mp4, webm, mkv) or its audio (mp3) for 1 credit per video. 10 free credits, no credit card required. |
 
 
 
