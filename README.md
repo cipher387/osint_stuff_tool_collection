@@ -1409,6 +1409,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Stream Downloader](https://github.com/lunnlew/stream-downloader) | Download streams from different sites |
 | [Chat Downloader](https://github.com/xenova/chat-downloader) | Python tool for extracting chat messages from livestreams and broadcast. Supported sites: YouTube Twitch Reddit Zoom Facebook |
 | [Savoclip](https://savoclip.com) | download public #TikTok videos without the watermark, #Instagram Reels and photos, and #YouTube Shorts as MP4 or MP3 in the browser. Free, no sign-up |
+| [PixLasso](https://pixlasso.com/) | Chrome and Edge extension that saves every image on a page, or on all open tabs, as full-size originals in one ZIP, including lazy-loaded and CSS background images. Free up to 30 images per download; a one-time paid Pro removes the limit |
 
 
 ## [](#messengers)Messengers
