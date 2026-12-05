@@ -1931,6 +1931,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [CMLabs Tools](https://tools.cmlabs.co/en/technology-lookup) |     |
 | [Snov.io technology checker](https://app.snov.io/techcheck/main) | type name of #webdev technology (jquery, django, wordpress etc) and get the list of websites, which used it. |
 | [WhosBuilt](https://whosbuilt.com/) | Website technology and hosting lookup with source-linked clues to likely builders and owners. Anonymous preview; sign-in for full reports. |
+| [BrowserSolver Website Technology API](https://www.browsersolver.com) | API that lists the CMS, frameworks, analytics, CDN and security tooling exposed by a public URL, with confidence scores and versions. 500 free credits at sign-up, no card required. |
 
 ### [](#find-directories)Find directories
 
