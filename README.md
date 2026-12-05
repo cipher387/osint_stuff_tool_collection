@@ -1,4 +1,3 @@
-
 <div align="center">
      <h1>Cyber Detective's OSINT tools collection</h1>
      <img alt="GitHub stars" src="https://img.shields.io/github/stars/cipher387/osint_stuff_tool_collection"> 
@@ -8,7 +7,7 @@
 </div>
 
 
-Hello! On my Twitter account [@cyb_detective](https://linktr.ee/cyb_detective) I post different services, techniques, tricks and notes about OSINT and more. I collect all the links from my tweets in this collection (already 1000+ services for a wide variety of purposes).
+Hello! On my Twitter account [@cyb_detective](https://linktr.ee/cyb_detective) I post different services, techniques, tricks and notes about OSINT and more. Most of the links were collected from my tweets, but some were taken from other GitHub users’ pull requests too (already 1000+ services for a wide variety of purposes).
 
 
 Thank you for following me! [@cyb_detective](https://cybdetective.com)
@@ -54,16 +53,16 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
     - [Nature](#nature)
     - [Aviation](#aviation)
     - [Maritime](#maritime)
-    - [Seafloor](#seafloor)
-    - [Ski areas](#skiareas)
     - [Railway](#railway)
     - [Routes](#routes)
     - [Politics, conflicts and crisis](#politics-conflicts-and-crisis)
     - [Iran vs USA conflict monitoring](#iran-monitoring)
     - [Worldwide events monitoring](#worldwide-events-monitoring)
     - [Urban and industrial infrastructure](#urban-and-industrial-infrastructure)
+    - [Sport maps](#sport-maps)
     - [Culture](#culture)
     - [Worldwide street webcams](#worldwide-street-webcams)
+    - [AI Geolocation](#ai-geolocation)
     - [Tools](#tools)
     - [Transport](#transport)
     - [Communications, Internet, Technologies](#communications-internet-technologies)
@@ -111,6 +110,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
     - [OneDrive](#onedrive)
     - [Udemy](#udemy)
     - [Duolingo](#duolingo)
+    - [Soundcloud](#soundcloud)
     - [Universal](#universal)
     - [Downloaders](#downloaders)
 - [Messengers](#messengers)
@@ -120,6 +120,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
     - [Kik](#kik)
     - [Slack](#slack)
     - [Skype](#skype)
+    - [Gravatar](#gravatar)
 - [Domain/IP/Links](#domainiplinks)
     - [Dorks/Pentest/Vulnerabilities](#dorkspentestvulnerabilities)
     - [APK analysis](#apk-analysis)
@@ -145,12 +146,11 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 - [Sound indefication and analyze](#sound-indefication-and-analyze)
 - [Sound search and analyze](#sound-search-and-analyze)
 - [Video editing and analyze](#video-editing-and-analyze)
-- [Image Search and Identification](#image-search-and-identification)
+- [Image Search](#image-search)
     - [Reverse Image Search Engines and automation tools](#reverse-image-search-engines-and-automation-tools)
     - [Video search engines and tools](#video-search-engines)
     - [Image editing tools](#image-editing-tools)
-    - [Other Image Search Engines](#other-image-search-engines)
-    - [Image Analyze](#image-analyze)
+- [Image Analyze](#image-analyze)
     - [Exif Analyze and editing](#exif-analyze-and-editing)
     - [Face recognition and search](#face-recognition-and-search)
     - [Font Indenfication](#font-indenfication)
@@ -168,7 +168,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 - [IOT](#iot)
 - [Archives](#archives)
     - [Tools for working with web archives](#tools-for-working-with-web-archives)
-    - [Archives of documents/newspapers](#archives-of-documentsnewspapers)
+    - [Archives of documents/newspapers](#documentsnewspapers)
+    - [Epstein files](#epsteinfiles)
     - [Tools for working with WARC (WebARChive) files](#warc)
 - [Factchecking](#factchecking)
 - [Datasets](#datasets)
@@ -202,10 +203,10 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 - [Movies](#movies)
 - [Netflix](#netflix)
 - [TV/Radio](#tvradio)
-- [Tools collections/toolkits](#tools-collectionstoolkits)
 - [Databases and data analyzes](#databases-and-data-analyzes)
 - [Online OS Emulators](#online-os-emulators)
 - [Virtual Machines/Linux distributions](#virtual-machineslinux-distributions)
+- [Tools collections/toolkits](#tools-collectionstoolkits)
 - [My Projects](#my-projects)
 
 # [](#maps-geolocation-and-transport)Maps, Geolocation and Transport
@@ -214,11 +215,12 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
-| 🪦 [Apps.skylens.io](https://app.skylens.io/) | Posts with geotags from five social networks at once on one map (Twitter, YouTube, Instagram, Flickr, Vkontakte) |
-| 🪦 [photo-map.ru](http://photo-map.ru/) | search geotagged photos from VK.com |
-| 🪦 [Snapchat map](https://map.snapchat.com/) |     |
-| 🌐 [YouTube Geofind](https://mattw.io/youtube-geofind/) | View YouTube geottaged video on map |
-| 🌐 [Flickr Photo Map](https://www.flickr.com/map) |     |
+| 🌐  [Telegram Business Profiles Map](https://map.telesint.dev/) | Worldwide interactive map with almost 400K Telegram business profiles. Show geo coordinates, owners usernames, opening hours, addresses and IDs. |
+| 🪦  [Apps.skylens.io](https://app.skylens.io/) | Posts with geotags from five social networks at once on one map (Twitter, YouTube, Instagram, Flickr, Vkontakte) |
+| 🪦  [photo-map.ru](http://photo-map.ru/) | search geotagged photos from VK.com |
+| 🪦  [Snapchat map](https://map.snapchat.com/) |     |
+| 🌐  [YouTube Geofind](https://mattw.io/youtube-geofind/) | View YouTube geottaged video on map |
+| 🌐  [Flickr Photo Map](https://www.flickr.com/map) |     |
 | 🪦  [Flickr Common Map](http://www.whatsthatpicture.com/flickr/commons-map.php) | displays only Flickr photos distributed under a Creative Commons license (250 of the latest for each location) |
 | 🌐  [I know where your cat lives](https://iknowwhereyourcatlives.com/cat/99638e1fe0) | geottaged photo from Instagram with #cat hashtag |
 | 🪦  [Trendsmap.com](https://www.trendsmap.com/map) | Explore most popular #Twitter trends, hashtags and users on the worldmap |
@@ -234,39 +236,63 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
-| [Map View NGMDB](https://ngmdb.usgs.gov/mapview/?center=-97,39.6&zoom=4) | map for exploring some geologic maps and articles from the NGMDB (National Geologic Map Database). |
-| [WAQI](http://waqi.info) | World's Air Pollution: Real-time Air Quality Index map |
-| [GlobalFishingMap](https://globalfishingwatch.org/map/) | click on a point on the map and get the data on the current fishing effort at that location. |
-| [ncei.noaa.gov](https://www.ncei.noaa.gov/maps/hazards/) | Natural Hazards Viewer (worldwide) |
-| [Lightingmaps](https://www.lightningmaps.org/) | lightning strikes in real time and also data on thunderstorms that ended months or years ago |
-| [Light Pollution World Map](https://www.lightpollutionmap.info/) | showing the degree of light pollution in different countries. It's possible to see the data over time (since 2013) |
-| [Global Wetlands Map](https://www2.cifor.org/global-wetlands/) | Interactive map of open waters, mangroves, swamps, fens, riverines, floodswamps, marshs, wet meadows and floodplains (unfortunately, there are not all countries in the world) |
-| [Fire MAP NASA](https://firms.modaps.eosdis.nasa.gov/map/) | online map of fire hotspots around the world (data from VIIRS and MODIS satellites, last 24 hours) |
-| [Ocearch Shark Tracker](https://www.ocearch.org/tracker/) | Click on a shark on the world map and find out its name, size and travel log. |
-| [Surging Seas: Risk Zone Map](https://ss2.climatecentral.org/#12/40.7298/-74.0070?show=satellite&projections=0-K14_RCP85-SLR&level=5&unit=feet&pois=hide) | Map of points where there is a risk of significant sea level rise in the event of melting glaciers. |
-| [USA Fishermap](https://usa.fishermap.org/depth-map/) | when you click on a freshwater body of water, its detailed map opens, on which the depth at different points is marked |
-| [Mindat.org](https://www.mindat.org/countrylist.php) | mineral maps for different countries |
-| [Ventusky.com](https://www.ventusky.com/) | collection of weather map (wind, rain, temperature, air pressure, humidity, waves etc) |
-| [Wunderground](https://www.wunderground.com/history) | weather history data |
-| [Rain Alarm](http://rain-alarm.com) | shows where it is raining on the map. You can enable notification of approaching rain (in the browser and in the mobile app) |
-| [Cyclocane](https://cyclocane.com) | click on the hurricane on the map and get detailed information about it |
-| [MeteoBlue](https://www.meteoblue.com/) | Weather stats data |
-| [PastClimate](https://www.pastclimate.com/) | weather on a past date and month-by-month climate for tens of thousands of cities (ERA5 reanalysis, hourly records from 2016) |
-| [Zoom.earth](https://zoom.earth/) | Worldwide map of rains, storms, fires, heats, winds and others natural phenomenas |
-| [NGDC Bathymetry map](https://maps.ngdc.noaa.gov/viewers/bathymetry/) | worldwide detailed interactive bathymetry map |
-| [Soar.earth](https://soar.earth/) | big collection satellite, drone and ecological maps |
-| [Geodesics on the Earth](https://academo.org/demos/geodesics/) | finding the shortest path between two points |
-| [Google Earth](https://www.google.com/earth/) | 3D representation of Earth based primarily on satellite imagery |
-| [Everymountainintheworld](http://everymountainintheworld.com/) | Map of the world showing the mountains (with absolute and relative altitude and links to Peakbagger, Listsofjohn and Caltopo). |
-| [Rivermap](https://rivermap.org/map/#sprache=en) | Online map with the most detailed information on Europe's rivers (mostly central for the time being, but the data is being updated): direction and speed, water temperature, depth, slope angle, etc. |
-| [Global Biodiversity Information Facility](https://www.gbif.org/occurrence/map?q=cobra) | Enter the name of an animal, bird or plant to see a map of where it has been spotted. |
-| [Natural Hazards Map (worldwide)](https://www.fmglobal.com/research-and-resources/nathaz-toolkit/flood-map) | Enter location and assess the risk of flooding, earthquakes and hail in this place on the map. |
-| [River Runner Global](https://river-runner-global.samlearner.com/) | Click on any point on the map and trace the path that a drop of rainwater takes from current location to the world's oceans. |
-| [Macrostrat's geologic map system integrates over 290 bedrock geologic maps from around the world into a single, multiscale database (c).](https://macrostrat.org/) | Macrostrat's geologic map system integrates over 290 bedrock geologic maps from around the world into a single, multiscale database (c). |
-| [Global Flood Database (and interactive map)](http://global-flood-database.cloudtostreet.ai/) | Detailed statistics on floods over the last 15 years (worldwide): precipitation levels, flooded area, number of people affected, dates, duration in days, etc. |
-| [Gaisma](https://www.gaisma.com/en/) | A site for those who verify the location of a photo by the position of the sun. It is very much inferior in functionality to http://timeanddate.com, but its interface is much simpler. |
-| [My Ocean Pro](https://data.marine.copernicus.eu/viewer/expert) | An online map tool for exploring seas and oceans, with more than 277 datasets, including temperature, salinity, wave height, sea ice, acidity, and oxygen concentration. |
-| [INaturalist](http://inaturalist.org) | An online map that provides a huge database of observations about animals and plants around the world. 214M+ observations 3M+ observes |
+| 🔧  [Map View NGMDB](https://ngmdb.usgs.gov/mapview/?center=-97,39.6&zoom=4) | Map for exploring some geologic maps and articles from the NGMDB (National Geologic Map Database). |
+| 🌐  [WAQI](http://waqi.info) | World's Air Pollution: Real-time Air Quality Index map. |
+| 🌐  [ncei.noaa.gov](https://www.ncei.noaa.gov/maps/hazards/) | Natural Hazards Viewer (worldwide). |
+| 🌐  [Lightingmaps](https://www.lightningmaps.org/) | Lightning strikes in real time and also data on thunderstorms that ended months or years ago. |
+| 🌐  [Light Pollution World Map](https://www.lightpollutionmap.info/) | Showing the degree of light pollution in different countries. It's possible to see the data over time (since 2013). |
+| 🌐  [Fire MAP NASA](https://firms.modaps.eosdis.nasa.gov/map/) | Online map of fire hotspots around the world (data from VIIRS and MODIS satellites, last 24 hours). |
+| 🌐  [Mindat.org](https://www.mindat.org/countrylist.php) | Mineral maps for different countries. |
+| 🌐  [Soar.earth](https://soar.earth/) | Big collection satellite, drone and ecological maps. |
+| 🌐  [Everymountainintheworld](http://everymountainintheworld.com/) | Map of the world showing the mountains (with absolute and relative altitude and links to Peakbagger, Listsofjohn and Caltopo). |
+| 🌐  [Global Biodiversity Information Facility](https://www.gbif.org/occurrence/map?q=cobra) | Enter the name of an animal, bird or plant to see a map of where it has been spotted. |
+| 🪦  [Natural Hazards Map (worldwide)](https://www.fmglobal.com/research-and-resources/nathaz-toolkit/flood-map) | Enter location and assess the risk of flooding, earthquakes and hail in this place on the map. |
+| 🌐  [Macrostrat's geologic map system integrates over 290 bedrock geologic maps from around the world into a single, multiscale database (c).](https://macrostrat.org/) | Macrostrat's geologic map system integrates over 290 bedrock geologic maps from around the world into a single, multiscale database (c). |
+| 🔧  [Gaisma](https://www.gaisma.com/en/) | A site for those who verify the location of a photo by the position of the sun. It is very much inferior in functionality to http://timeanddate.com, but its interface is much simpler. |
+| 🌐  [INaturalist](http://inaturalist.org) | An online map that provides a huge database of observations about animals and plants around the world. 214M+ observations 3M+ observes. |
+
+
+#### Hydrology
+
+| Link | Description |
+| --- | --- |
+| 🌐  [GlobalFishingMap](https://globalfishingwatch.org/map/) | Click on a point on the map and get the data on the current fishing effort at that location. |
+| 🪦  [Global Wetlands Map](https://www2.cifor.org/global-wetlands/) | Interactive map of open waters, mangroves, swamps, fens, riverines, floodswamps, marshs, wet meadows and floodplains (unfortunately, there are not all countries in the world). |
+| 🌐  [Ocearch Shark Tracker](https://www.ocearch.org/tracker/) | Click on a shark on the world map and find out its name, size and travel log. |
+| 🌐  [Surging Seas: Risk Zone Map](https://ss2.climatecentral.org/#12/40.7298/-74.0070?show=satellite&projections=0-K14_RCP85-SLR&level=5&unit=feet&pois=hide) | Map of points where there is a risk of significant sea level rise in the event of melting glaciers. |
+| 🔧  [USA Fishermap](https://usa.fishermap.org/depth-map/) | When you click on a freshwater body of water, its detailed map opens, on which the depth at different points is marked. |
+| 🪦  [NGDC Bathymetry map](https://maps.ngdc.noaa.gov/viewers/bathymetry/) | Worldwide detailed interactive bathymetry map. |
+| 🌐  [Rivermap](https://rivermap.org/map/#sprache=en) | Online map with the most detailed information on Europe's rivers (mostly central for the time being, but the data is being updated): direction and speed, water temperature, depth, slope angle, etc. |
+| 🌐  [River Runner Global](https://river-runner-global.samlearner.com/) | Click on any point on the map and trace the path that a drop of rainwater takes from current location to the world's oceans. |
+| 🌐  [Global Flood Database (and interactive map)](http://global-flood-database.cloudtostreet.ai/) | Detailed statistics on floods over the last 15 years (worldwide): precipitation levels, flooded area, number of people affected, dates, duration in days, etc. |
+| 🌐  [My Ocean Pro](https://data.marine.copernicus.eu/viewer/expert) | An online map tool for exploring seas and oceans, with more than 277 datasets, including temperature, salinity, wave height, sea ice, acidity, and oxygen concentration. |
+
+
+
+#### Seafloor
+
+| Link | Description |
+| --- | --- |
+|  🌐  [Arcgis experience](https://experience.arcgis.com/experience/094f432801904cdeb1fe78495a0b4305#data_s=id%3AdataSource_2-19be67fb632-layer-36-19be67fbe2a-layer-113%3A17547%2Cid%3AdataSource_2-19bd8480022-layer-95%3A9%2Cid%3AdataSource_2-19be2132059-layer-9%3A68) | World Reef Map (with video) |
+|  🌐  [International Hydrographic Organization](https://www.ncei.noaa.gov/maps/iho_dcdb/) | Bathymetric Data Viewer (worldwide map) |
+|  🌐  [GBPlates portal](https://portal.gplates.org/cesium/?view=seabed) | Seabed Lithology Map |
+|  🌐  [Arcgis Living Atlas](https://livingatlas.arcgis.com/emu/#viewpoint=358,1934667,102100,-6700760.335,5209373.047,-6.883&camera=2,50,102100,-6720824.116,4607338.592,371299.140) | Ecological Marine Unit Explorer |
+
+
+
+
+#### Weather 
+
+| Link | Description |
+| --- | --- |
+| 🌐  [Ventusky.com](https://www.ventusky.com/) | Collection of weather map (wind, rain, temperature, air pressure, humidity, waves etc). |
+| 🌐  [Wunderground](https://www.wunderground.com/history) | Weather history data. |
+| 🌐  [Rain Alarm](http://rain-alarm.com) | Shows where it is raining on the map. You can enable notification of approaching rain (in the browser and in the mobile app). |
+| 🌐  [Cyclocane](https://cyclocane.com) | Click on the hurricane on the map and get detailed information about it |
+| 🌐  [MeteoBlue](https://www.meteoblue.com/) | Weather stats data. |
+| 🌐  [PastClimate](https://www.pastclimate.com/) | Weather on a past date and month-by-month climate for tens of thousands of cities (ERA5 reanalysis, hourly records from 2016). |
+| 🌐  [Zoom.earth](https://zoom.earth/) | Worldwide map of rains, storms, fires, heats, winds and others natural phenomenas. |
+
 
 
 ### [](#aviation)Aviation
@@ -300,27 +326,6 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Ports.com](https://ports.com/sea-route/) | online calculation of travel time between two ports (with optimal path). It's possible to select the speed from 5 to 40 knots. Shows a list of the seas through which it passes. |
 | [Live Cruise Ship Tracker](https://www.livecruiseshiptracker.com/) | Large catalogue of cruise ship research materials: - map with trackers; - timetables; - webcams on decks and in ports; - elaborate thematic news aggregator |
 | [Track Trace](https://track-trace.com/container) | A free online tool that uses a shipping container number to determine which company it belongs to and automatically redirects to company's website to track it. |
-
-
-
-### [](#seafloor)Seafloor
-
-| Link | Description |
-| --- | --- |
-| [Arcgis experience](https://experience.arcgis.com/experience/094f432801904cdeb1fe78495a0b4305#data_s=id%3AdataSource_2-19be67fb632-layer-36-19be67fbe2a-layer-113%3A17547%2Cid%3AdataSource_2-19bd8480022-layer-95%3A9%2Cid%3AdataSource_2-19be2132059-layer-9%3A68) | World Reef Map (with video) |
-| [International Hydrographic Organization](https://www.ncei.noaa.gov/maps/iho_dcdb/) | Bathymetric Data Viewer (worldwide map) |
-| [GBPlates portal](https://portal.gplates.org/cesium/?view=seabed) | Seabed Lithology Map |
-| [Arcgis Living Atlas](https://livingatlas.arcgis.com/emu/#viewpoint=358,1934667,102100,-6700760.335,5209373.047,-6.883&camera=2,50,102100,-6720824.116,4607338.592,371299.140) | Ecological Marine Unit Explorer |
-
-
-
-### [](#skiareas)Ski areas
-
-| Link | Description |
-| --- | --- |
-| [Skimap](https://skimap.org/) | Archive of over 32000 maps from around the world, with content dating back over 90 years.  |
-| [OpenSkiMap](https://openskimap.org/) | Search ski areas, lists and runs |
-
 
 
 ### [](#railway)Railway
@@ -373,7 +378,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Lanes](https://lanes.news/) | Compares how each side's press, and third-country press, report the same events in eight conflicts, and labels claims as corroborated, disputed or single-source. Free, no account. |
 | [Nawafith](https://media.nawafith.net/index-en) | Live monitor of Syrian and international media coverage of Syria, in Arabic and English. One feed, filterable by topic (military, political, humanitarian, economic, governance, security) and by time, with an option to hide state media; every headline links to its source outlet. Free, no account. |
 | [Legistar Council Meetings (Apify)](https://apify.com/publicrecords/legistar-meetings-scraper) | City council meetings, agenda items, votes and attached documents for any city that publishes on Legistar, each with a link back to the official record. Runs on Apify. |
-
+| [Street Crime Map](https://streetcrimemap.co.uk/) | Street-level police records for England, Wales and Northern Ireland counted by area and category, with coverage notes. | 
+| [H1DR4 Public Incident Map](https://h1dr4.dev/map) | Browse public incident records by location and open case files with source-linked timelines. Public map and case browsing are free; some private investigation features are paid. |
 
 ### [](#iran-monitoring)Iran vs USA conflict monitoring
 
@@ -397,7 +403,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [NearMe](https://github.com/mcasrom/nearme-osint) | A real-time geographic OSINT aggregator that combines 15 public and official data sources into a single interactive map with severity levels, continuous measurements, and customizable alerts. Spain focused. |
 | [Polyglobe](https://www.pizzint.watch/polyglobe/app) | Maps live global events, military installations, and regional hot spots directly onto an interactive 3D globe interface. |
 | [WAR ROOM Global Monitor](https://retrosheep.com/global-monitor) | Publicly sourced data, 24/7 real-time monitoring, 6 OSINT data categories, 28 live feeds. Paid. |
-
+| [WARNPOINT](https://warnpoint.com/map) | Live global conflict & incident map from 1,000+ graded sources, with satellite before/after imagery and heat detected from space. |
 
 
 ### [](#culture)Culture
@@ -431,6 +437,53 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [ArchiveGrid](https://researchworks.oclc.org/archivegrid/) | - Worldwide map of 1400+ archives (libraries, universities, museums etc) with contact info - Search by 7M+ archival materials records |
 
 
+
+### [](#Sport)Sport maps
+
+#### Skiing
+
+| Link | Description |
+| --- | --- |
+| [Skimap](https://skimap.org/) | Archive of over 32000 maps from around the world, with content dating back over 90 years.  |
+| [OpenSkiMap](https://openskimap.org/) | Search ski areas, lists and runs |
+| [SkiResort](https://www.skiresort.com/en/ski-resorts/) | List  and map  of all 6113 ski resorts worldwide. |
+
+#### Football
+
+| Link | Description |
+| --- | --- |
+|[Football Clubs Map](https://footballclubsmap.com/) | Interactive world map of football clubs. 40K+ teams. |
+|[MAP11](https://map11.net/) | A free, community-built map of 18,000+ football clubs and their stadiums. |
+|[Football Logos](https://football-logos.cc/map/) | Interactive map of 4600+ football clubs in 110+ countries. |
+
+
+#### Basketball
+
+| Link | Description |
+| --- | --- |
+|[Courts of the world](https://www.courtsoftheworld.com/map/) | ‎70,000 basketball courts across 200+ countries and 6 continents. |
+|[Basketball Map](https://www.basketballmap.com/) |  1,200+ Players. 350+ Courts. 15+ Countries. |
+
+
+
+#### Cricket
+
+| Link | Description |
+| --- | --- |
+|[Cricket Map](https://www.cricketgroundmap.com/) | 972 grounds from all over the world |
+
+
+
+#### Tennis/pickeball/padel
+
+| Link | Description |
+| --- | --- |
+|[OpenTennisMap](https://opentennismap.org/?lat=51.29930&lon=9.49100&z=11.00) | Search 500000+ tennis courts mapped from OpenStreetMap, with surfaces, floodlights, indoor courts. |
+|[RacketMaps](https://racketmaps.com/en) | 10,000+ clubs worldwide, 25,000+ courts mapped, 100+ countries covered|
+|[GrandCourts](https://www.grandcourts.com/) |2 5,000+ players. 1,200+ courts mapped worldwide |
+
+
+
 ### [](#worldwide-street-webcams)Worldwide street webcams
 
 | Link | Description |
@@ -451,12 +504,26 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [WEBCAM CSE](https://cipher387.github.io/webcamcse/) | Google Custom Search Engine for search in 10 online street webcam catalogs |
 
 
+### [](#ai-geolocation)AI Geolocation
+
+| Link | Description |
+| --- | --- |
+| [Oceanir](https://oceanir.ai/) | Estimates where a photo or video frame was taken from what is visible in it (signs, buildings, roads, terrain), when there is no GPS data. Shows candidate places and the clues behind each so you can check them on a map. Partly free. |
+| [Picarta](https://picarta.ai/) | Finds where any photo was taken in the world using Artificial Intelligence. |
+| [GeoSeer](https://geoseeer.com/) | AI-powered agentic geolocation from images, or video |
+| [GeoLocator](https://geolocator.app/) |  Reaches 91.2% country accuracy on our own 478-photo benchmark of outdoor photographs, and returns city-level coordinates — a 2.8 km median error for photos taken near a town, 36.7 km across the whole outdoor set. Upload a photo and get a ranked location with the evidence behind it in about 9 seconds.  |
+| [GeoAxis](https://geoaxis.ai/) | Upload any photo. GeoAxis returns ranked locations with confidence scores and the evidence behind each one - meter-level in 2,300+ cities, no GPS or EXIF needed. |
+| [FindPicLocation](https://findpiclocation.com/en) | Location finder reads landmarks, signage, terrain and shadow to identify where a picture was taken — usually within a city block.  | 
+| [WhereMatch](https://wherematch.com/) | Estimates where a photo was taken from what is visible in it (buildings, signs, roads, vegetation, terrain), with no EXIF or GPS data needed. Returns country, city and spot with a confidence for each, the clues it used and up to three alternative places. Free while in testing, five photos a day, no account. Treat the result as a lead to verify. |
+
+⚠️ If you work in Law Enforcement, you can get access to the undisputed market leader in AI geolocation -  Raven (GeoSpy).
 
 
 ### [](#tools)Tools
 
 | Link | Description |
 | --- | --- |
+| 🌐  [Geodesics on the Earth](https://academo.org/demos/geodesics/) | Finding the shortest path between two points |
 | [Calculator IPVM](https://calculator.ipvm.com/) | A tool that shows how the image from an outdoor camera it will look (based on data from Google Street View). You can specify camera parameters or select a model from a list (9188 cameras). |
 | [Osmaps Radius](http://jopf.re/osmaps-radius/) | drawing circles with a certain radius on the map |
 | [MeasureTool-GoogleMaps-V3](http://zhenyanghua.github.io/MeasureTool-GoogleMaps-V3/) | Measurement tool for #GoogleMaps. |
@@ -557,21 +624,56 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 ### [](#street-view)Street View
 
+#### Maps with street view
+
 | Link | Description |
 | --- | --- |
-| [Show My Street](http://showmystreet.com) | simple tool that simplifies and speeds up your research work with Google Street View. Just click on the map and see street panoramas |
-| [Mapillary](https://www.mapillary.com/app/) | street panoramas over the world |
-| [360cities.net/map](https://360cities.net/map) | world map of panoramic (360 degrees) images |
-| [Earthviewer360.com](http://earthviewer360.com) | Click on a point on the map to see a 360 degree video panorama (it's possiblle to pause to see some areas in more detail) |
-| [Maps Video](https://maps.video/) | Google street view alternative. Online YouTube video driving map for different routes. Worldwide, but most videos in the USA and Europe. |
+| [Mapillary](https://www.mapillary.com/app/) | Street panoramas over the world. |
+| [Baidu Total View](https://map.baidu.com/) | China largest cities street view |
+| [Neshan Maps](https://neshan.org/maps) | Iran online maps with satellite view, street view, user reviews and lot of photos. |
+| [Yandex Panoramas](https://yandex.com/maps/?l=stv%2Csta&ll=2.918113%2C51.507583&z=5.44) | A map with Street View and 360-degree panoramas from around the world. The most extensive coverage is in Russia and the CIS countries. |
+| [Lookmap](https://lookmap.skzk.dev/) | Online map that load street view data from Apple Look Around service.  |
 | [Panoramax](http://panoramax.openstreetmap.fr) | A Google Street View alternative based on OpenStreetMap. |
+
+
+#### 360° panoramas map
+
+| Link | Description |
+| --- | --- |
+| [360cities.net/map](https://360cities.net/map) | World map of panoramic (360 degrees) images. |
+| [Earthviewer360.com](http://earthviewer360.com) | Click on a point on the map to see a 360 degree video panorama (it's possiblle to pause to see some areas in more detail) |
+
+
+#### YouTube driving videos
+
+| Link | Description |
+| --- | --- |
+| [Maps Video](https://maps.video/) | Google street view alternative. Online YouTube video driving map for different routes. Worldwide, but most videos in the USA and Europe. |
+
+
+> [!NOTE]
+> If there isn’t enough information on Street View for a location in the investigation, try searching YouTube for panoramic videos of the area. Use YouTube geofind and the keywords "360", "VR", "tour", "walk" and "driving".
+
+
+#### Tools
+
+| Link | Description |
+| --- | --- |
+| [Show My Street](http://showmystreet.com) | Simple tool that simplifies and speeds up your research work with Google Street View. Just click on the map and see street panoramas. |
 | [EarthKit Agent](http://agent.earthkit.app) | A tool for identifying locations by combining GeoClip results with Google Lens analysis, then comparing the findings and displaying the result in Google Street View. |
 | [Street View Tracker](https://chromewebstore.google.com/detail/street-view-tracker/nlngoiabgfhbklfnidbhhcaakkojcocf) | A simple extension to create KML files of routes using Google Street View. They can be used both for visualizing investigative data and for planning walks/travels. |
+| [Google Street View Pano Date Resolver](https://pano-date.emily.bz/) | A free online tool for determining the exact time a photo was taken on Google Street View. Just copy paste link to panorama.  |
+| [Instant Street View](https://www.instantstreetview.com/) | Instantly see a Google Street View of any supported location.  |
+| [StreetView Python Package](https://github.com/robolyst/streetview) | Light module for downloading photos from Google street view. |
+
+
 
 ### [](#satelliteaerial-imagery)Satellite/aerial imagery
 
 | Link | Description |
 | --- | --- |
+| [Google Earth](https://www.google.com/earth/) | 3D representation of Earth based primarily on satellite imagery |
+| [Historical satellite](https://historical-satellite.iconem.com) | A free online tool for comparing satellite images from different time periods and sources: Google Earth, Bing Single, ESRI Wayback, EOX Sentinel and 2NASA HLS. |
 | [Observer](http://observer.farearth.com/observer/) | service allows you to watch data from different orbiting satellites in the record. The data is available in 15-30 minutes after recording. |
 | [USGS Earth Explorer](https://earthexplorer.usgs.gov/) | more than 40 years old collection of satellite imagery |
 | [Landviewer](https://eos.com/products/landviewer/) | satellite observation imagery tool that allows for on-the-fly searching, processing and getting valuable insights from satellite data to tackle real business issues |
@@ -590,7 +692,6 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [keyhole engelsjk](https://keyhole.engelsjk.com/) | Experimental visualization tool for 1.3 million+ declassified spy satellite imagery (1960 to 1984 years). |
 | [Maxar](https://discover.maxar.com/) | Highlight an area on the world map and get dozens of satellite images of that area taken at different times (mostly 2021-2023) |
 | [Planet Gallery](https://www.planet.com/latest-satellite-imagery-gallery/) | A collection of satellite images to compare changes in specific locations before and after any significant events (fires, military actions, floods, animal migrations, etc.). Hundreds of locations around the world. |
-
 
 
 
@@ -613,9 +714,6 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Open Source Munitions Portal](https://github.com/eremit4/favihunter) | Archive of verified images from conflict zones. Search by munition category, condition, characteristics, shapem, mechanical features, wall (thickness) |
 
 
-
-
-
 ### [](#military-visalisation)Military visualisation
 
 | Link | Description |
@@ -636,7 +734,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [European World Translator](https://ukdataexplorer.com/european-translator/) | Enter the word in English to see its translation into different European languages on the map. |
 | [Apple Maps Online](http://beta.maps.apple.com) | Apple Maps is available on the web. It can provide additional information about places, including Getty Images photos and Wikipedia content for some locations. |
 
-[](#social-media)Social Media
+## [](#social-media)Social Media
 
 ### [](#twitter)Twitter
 
@@ -706,6 +804,17 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Twitter Tools](http://twitter.lolarchiver.com) | A partly free tool for viewing the username, display-name, and bio history of Twitter users. Results may be incomplete or inaccurate. |
 | [Deleted Tweet Finder V1.7](https://cache.digitaldigging.org) | A tool that searches sources such as Google Cache, the Wayback Machine, Archive.is, Ghost Archive, and UserSearch for archived copies of deleted tweets. |
 | [XCircle](https://xcircle.me) | Free web tool that visualizes recent public X (Twitter) interactions as an avatar circle and exports a PNG. No X login; does not show private activity or follower relationships. |
+| [Free Twitter / X Video Downloader](https://hicreator.ai/tools/twitter-video-downloader) | Save public Twitter / X videos without a watermark. Free, unlimited, no sign-up. |
+| [Anonymous Twitter / X Viewer](https://hicreator.ai/tools/twitter-viewer) | Browse a public Twitter / X profile and its posts without logging in.  |
+| [Twitter / X Image Search](https://hicreator.ai/tools/twitter-image-search) | Upload a profile picture to find matching public Twitter / X accounts. Review the closest matches in one simple search.  |
+| [Twitter / X Follower Count](https://hicreator.ai/tools/twitter-follower-count) | Type any handle and get its live follower count and engagement rate — nothing to install.  |
+| [Twitter / X Audit](https://hicreator.ai/tools/twitter-audit) | Profile stats, engagement grade and audience-quality signals for any public Twitter / X account, from a single lookup.  |
+| [Twitter / X Engagement Calculator](https://hicreator.ai/tools/twitter-engagement-calculator) | Automatically samples recent content, calculates engagement rate and benchmarks it against same-size accounts — know in seconds whether an account is worth the conversation. |
+| [Compare Twitter / X Influencers](https://hicreator.ai/tools/twitter-compare-influencers) | Put two public Twitter / X accounts side by side on audience size, engagement rate and average post performance. |
+| [Twitter / X Influencer Search](https://hicreator.ai/tools/twitter-influencer-search) | Discover relevant creators with AI and detailed profile filters. |
+
+
+
 
 
 ### [](#youtube)YouTube
@@ -739,8 +848,6 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 
 
-
-
 #### Transcript and subtitles
 
 | Link | Description |
@@ -757,6 +864,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [ReelTime AI](https://reeltime-ai.web.app) | Search inside YouTube transcripts by keyword. Instantly jump to timestamps where your topic appears. |
 | [YtGrep](https://pypi.org/project/ytgrep/) | A tool for quick text search of subtitles in YouTube videos. Supports regular expressions and searching across multiple videos. |
 | [Eightify](https://chrome.google.com/webstore/detail/eightify-ai-youtube-summa/cdcpabkolgalpgeingbdcebojebfelgb/related) | ChatGPT YouTube summary |
+| [GetYouTubeTranscript](https://getyoutubetranscript.com) | Paste a YouTube link to get the transcript with timestamps. Export as SRT, VTT, JSON, CSV, Markdown or TXT. Also has an API. Free account with 100 credits (one-time), paid plans from $5/month |
 
 
 #### Comments
@@ -781,6 +889,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [YouTube Comment Finder And AI Analysis](https://www.youtubecommentfinder.com) | Search, Filter, Download & Analyze YouTube Comments |
 | [YouTube Comments Search](http://youtube-comments.io) | Paste a YouTube video link to search its comments by keyword and sort them by likes, replies, or date. |
 | [First YouTube Comment Finder](https://tubepilot.ai/tools/first-comment-finder/) | Free online tool, show exact time and author nickname. The first comments on posts and videos are often left by the author's close friends. Therefore, finding them can be useful for investigations on all social networks.  |
+| [AI Comment Exporter](https://aicommentexporter.com/youtube-comment-exporter/) | Paste a YouTube video link to read, search and filter its first 500 comments for free without login, then export all comments and replies to Excel-ready CSV or JSON. Also works for TikTok, Instagram, X and Reddit. Paid per exported row, from $10 top-up |
 
 
 #### Other tools
@@ -806,6 +915,14 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Youtube Lookup](https://youtube-lookup.vercel.app/) | Simple tool for gathering info about video: Content details, Snippet details, Statistics, Status, Thumbnails |
 | [YouTube_Tool](https://github.com/nlitsme/youtube_tool) | #Python library for: - extracting subtitles by video ID or link (in different languages); - list all the video's contained in playlist; - list all video's from a channel; - get info about video by ID; - proxy support; and more. |
 | [OSINT Tube](https://github.com/rdWei/OsintTube) | #Python tool to automate the collection of YouTube channel info by ID: date of registration, number of views/subscribers/videos, earnings and other details. Use in combination with XARGS and other Python tools for YouTube #osint. |
+| [YouTube Video Downloader](https://hicreator.ai/tools) | Paste a public YouTube link and save the clip as an MP4 — every resolution the post carries, with its file size. |
+| [YouTube Follower Count](https://hicreator.ai/tools/youtube-follower-count) | Type any handle and get its live follower count and engagement rate — nothing to install. |
+| [YouTube Fake Follower Check](https://hicreator.ai/tools/youtube-fake-follower-check) | Paste a profile link and audit follower authenticity and engagement quality in one click — see real influence before quoting, and never pay for bots. |
+| [YouTube Audit](https://hicreator.ai/tools/youtube-audit) | Profile stats, engagement grade and audience-quality signals for any public YouTube account, from a single lookup. |
+| [YouTube Engagement Calculator](https://hicreator.ai/tools/youtube-engagement-calculator) | Automatically samples recent content, calculates engagement rate and benchmarks it against same-size accounts — know in seconds whether an account is worth the conversation. |
+| [YouTube Email Finder](https://hicreator.ai/tools/youtube-email-finder) | Find a creator’s business email from their YouTube profile. |
+| [YouTube Influencer Search](https://hicreator.ai/tools/youtube-influencer-search) | Discover relevant creators with AI and detailed profile filters. |
+| [YouTube Pricing Calculator](https://hicreator.ai/tools/youtube-pricing-calculator) | An estimated price range for a sponsored post on any public YouTube account, with the method behind it shown. |
 
 
 
@@ -828,8 +945,21 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [TKMetrics](https://tkmetrics.com/) | public TikTok profile stats reports (engagement rate, average plays, posting times, top videos, hashtags) and a money calculator that fills in followers and average views for accounts in its database and estimates Creator Rewards and brand-deal ranges. Reports and calculator need no login; the influencer finder is paid |
 | [TikTok Comment Viewer (LurkAPI)](https://lurkapi.com/free-tools/tiktok-comment-viewer) | Paste a TikTok video link to read and search its comments and replies, see which the creator pinned, and export them to CSV, without the app. Free, 5 tries a day without signing up; runs on the paid LurkAPI API |
 | [TTAnon](https://ttanon.com/) | Paste a TikTok profile or video link to check account creation dates, plot follower history over time, and export date-filtered video lists to CSV. Also pulls speech transcripts, technical video metadata (resolution, FPS, region, language), and comments without the app. Free |
-
 | [TikTok Scraper (Apify)](https://apify.com/harshmaur/tiktok-scraper) | Export TikTok videos, profiles, comments and follower lists as structured rows with dates and engagement statistics. No TikTok login. Paid per result on Apify. |
+| [VidQuark](https://vidquark.com/) | Free browser tool to download an individual public TikTok video as MP4 video or MP3 audio, with file-saving guides for iPhone, Android and desktop. No account required. |
+| [HiCreators TikTok Video Downloader](https://hicreator.ai/tools/tiktok-video-downloader)| Save public TikTok videos without a watermark. Free, unlimited, no sign-up. |
+| [Anonymous TikTok Viewer](https://hicreator.ai/tools/tiktok-viewer) | Browse a public TikTok profile and its posts without logging in. |
+| [TikTok Image Search](https://hicreator.ai/tools/tiktok-image-search) | Upload a profile picture to find matching public TikTok accounts. Review the closest matches in one simple search. |
+| [TikTok Follower Count](https://hicreator.ai/tools/tiktok-follower-count) | Type any handle and get its live follower count and engagement rate — nothing to install. |
+| [TikTok Fake Follower Check](https://hicreator.ai/tools/tiktok-fake-follower-check) | Paste a profile link and audit follower authenticity and engagement quality in one click — see real influence before quoting, and never pay for bots.  |
+| [TikTok Audit](https://hicreator.ai/tools/tiktok-audit) | Profile stats, engagement grade and audience-quality signals for any public TikTok account, from a single lookup.  |
+| [Compare TikTok Influencers](https://hicreator.ai/tools/tiktok-compare-influencers) | Put two public TikTok accounts side by side on audience size, engagement rate and average post performance. |
+| [TikTok Email Finder](https://hicreator.ai/tools/tiktok-email-finder) | Find a creator’s business email from their TikTok profile. |
+| [TikTok Influencer Search](https://hicreator.ai/tools/tiktok-influencer-search) | Discover relevant creators with AI and detailed profile filters.  |
+| [TikTok Share Link Extractor](https://noimosiny.com/modules) | Retrieve the user shared video link(log in to run the tool). |
+
+
+
 
 ### [](#protonmail)Protonmail
 
@@ -850,8 +980,10 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Facebook Latest Posts Scraper](https://console.apify.com/actors/EtZ9lsiipPgKrQIi6) | Scrape #Facebook posts with comments from one or multiple page URLs. Get post and comment texts, timestamps, post URLs, likes, shares, comments count, author ID. |
 | [Facebook Latest Comments Scraper](https://console.apify.com/actors/w8bYllu7Jq18uWz99) | Enter link to the #Facebook post and get comments comments to it (text, timestamp and other info). |
 | [Facebook Friend List Scraper](https://github.com/narkopolo/fb_friend_list_scraper) | Scrape names and usernames from large friend lists on Facebook, without being rate limited" |
-
 | [Facebook Ads Library Scraper](https://apify.com/harshmaur/facebook-ads-library-scraper) | Collect public Meta ads with ad text, media links, advertiser details and dates. Includes reach and spend where Meta discloses them. No Facebook login; paid per ad on Apify. |
+| [HiCreators Facebook Video Downloader](https://hicreator.ai/tools/facebook-video-downloader) | Paste a public Facebook link and save the clip as an MP4 — every resolution the post carries, with its file size. |
+
+
 
 ### [](#clubhouse)Clubhouse
 
@@ -873,7 +1005,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Recruitin.net](https://recruitin.net/) | easily use Google to search profiles on LinkedIn |
 | [LinkedIn Profile Viewer (LurkAPI)](https://lurkapi.com/free-tools/linkedin-profile-viewer) | Paste a linkedin.com/in/ link to see what logged-out visitors see (about, experience, education, posts) without signing in, so you don't appear in their profile views. Free, 5 tries a day without signing up; runs on the paid LurkAPI API |
 | [Linkedin Profile Viewer](https://nubela.co/proxycurl/demo/linkedin-profile-viewer) | Free shows profile picture and description in full + some information about experience and education. Useful for those who do not have a Linkedin account. |
-
+| [GoMapEnum](https://github.com/nodauf/GoMapEnum) | Gather emails on Linkedin (via Linkedin and via Google) + User enumeration and password bruteforce on Azure, ADFS, OWA, O365 (this part seems to be still in development) |
 
 
 ### [](#xing)Xing
@@ -1006,6 +1138,9 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Discord History Tracker](https://dht.chylex.com) | A tracking script will load messages from the selected channel and save them in .txt file. |
 | [Serverse](https://extraction.team/serverse) | Search for Discord servers by keyword. |
 | [Disboard](http://disboard.org) | Discord servers search engine. Search across a few hundred thousand servers. |
+| [Discord Profile Viewer](https://hicreator.ai/tools/discord-profile-viewer) | Look up a public profile in seconds. Paste a profile link, username, or supported public ID to see the details that are available to everyone. |
+| [Discord Invite Link Decoder](https://noimosiny.com/modules) | A tool that decodes Discord invite links to extract information about the link creator. |
+
 
 
 ### [](#mastodon)Mastodon
@@ -1061,7 +1196,17 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [ExportGram](https://exportgram.net) | An online tool for exporting Instagram post comments, usernames, and like counts to CSV, Excel, or JSON. Up to 100 comments are free. |
 | [iStoryTracker](https://istorytracker.com/) | Enter a public Instagram username to view its currently available Stories (and public posts) without logging in to Instagram or connecting an account; available Story media can be downloaded. Public accounts only; free searches with usage limits, paid plans add hourly tracking of one account with a Story archive and email alerts |
 | [PicMany](https://picmany.com/) | Inspects public Instagram accounts to track follower changes on a graph, calculate posting intervals, and map out connections through tagged handles, collaborations, and related profiles. Also browses story highlights and reels without logging in. Free |
-
+| [Free Instagram Video Downloader](https://hicreator.ai/tools/instagram-video-downloader) | Save public Instagram videos without a watermark. Free, unlimited, no sign-up. |
+| [Anonymous Instagram Viewer](https://hicreator.ai/tools/instagram-story-viewer) | Browse a public Instagram profile and its posts without logging in. |
+| [Instagram Follower Count Checker](https://hicreator.ai/tools/instagram-follower-count) | Look up the available follower count and public profile statistics for any Instagram account — no install needed. |
+| [Instagram Fake Follower Checker](https://hicreator.ai/tools/instagram-fake-follower-check) | Review public engagement patterns, audience-quality signals, and an estimated fake follower percentage for a Instagram account — no install needed.  |
+| [Instagram Account Audit](https://hicreator.ai/tools/instagram-audit) | Run a full check on a public Instagram account — profile stats, engagement rate benchmarked against similar accounts, and the audience-quality signals available for it. |
+| [Compare Instagram Influencers](https://hicreator.ai/tools/instagram-compare-influencers) | Put two public Instagram accounts next to each other and compare follower counts, engagement rates, and average performance per post in one lookup. |
+| [Instagram Email Finder](https://hicreator.ai/tools/instagram-email-finder) | Find a creator’s business email using their Instagram username or profile link. |
+| [Free Instagram Influencer Search](https://hicreator.ai/tools/instagram-influencer-search) | Describe your ideal Instagram creators. Let AI find relevant profiles, then refine your matches with detailed creator filters. |
+| [Instagram Pricing Calculator](https://hicreator.ai/tools/instagram-pricing-calculator) | An estimated price range for a sponsored post on any public Instagram account, with the method behind it shown.  |
+| [Share Link Extractor](https://noimosiny.com/modules) | Retrieve the user shared a reel by url containing igsh parameter. |
+| [Stories Download](https://storiesdownload.com/) | Free Instagram Story downloader. Public Reels and posts usually work in HD with no login and no watermark; Stories and highlights often need the visitor's Instagram sign-in. Private, Close Friends, and expired Stories cannot be fetched. |
 
 
 ### [](#google)Google
@@ -1069,8 +1214,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | Link | Description |
 | --- | --- |
 | [GHunt](https://github.com/mxrch/GHunt) | google account investigation tool |
-| [Ghunt Online Version](https://gmail-osint.activetk.jp/) | Get info about Google account by email: - name - default profile  and cover pictures; - calendar events and timezone; - Google Maps reviews; - Google Plus and Google Chat data;
- |
+| [Ghunt Online Version](https://gmail-osint.activetk.jp/) | Get info about Google account by email: - name - default profile  and cover pictures; - calendar events and timezone; - Google Maps reviews; - Google Plus and Google Chat data; |
 
 ### [](#patreon)Patreon
 
@@ -1111,8 +1255,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Open Source Software Insight](https://ossinsight.io/) | Amazing service that allows to analyze developers and repositories data based on more than 5 billion (!) Github Events. |
 | [Map of Github](https://anvaka.github.io/map-of-github/) | Enter the name of the repository, see its links to other projects, and its place on the map of all Github repositories. Notice how small 1337 island is. |
 | [Github Release Stats](https://tooomm.github.io/github-release-stats/) | Estimate popularity of Github repo. Tool displays the number of downloads for each project release + some additional information. |
-
-
+| [Github Username to Email](https://noimosiny.com/modules) | Discover email addresses associated with a GitHub username. |
 
 ### [](#wikipedia)Wikipedia
 
@@ -1200,6 +1343,18 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | --- | --- |
 | [duolingOSINT](https://github.com/ajuelosemmanuel/duolingOSINT) | The language learning platform Duolingo has more than 570 million+ users worldwide. This tool collects information about Duolingo users by nickname or email. |
 
+
+
+### [](#souncloud)Soundcloud
+
+| Link | Description |
+| --- | --- |
+| [SoundScrape](https://github.com/Miserlou/SoundScrape) | Download tracks and playlists from SoundCloud, Bandcamp, MixCloud, Audiomack, Hive com. |
+| [SCloudConvert](https://scloudconvert.com/) | Free SoundCloud to MP3 converter. Download a track as MP3 or M4A with title, artist and cover art, or a whole playlist as one ZIP. No sign-up. |
+| [SoundCloud Username Lookup](https://osint.ly/modules/soundcloud) | Extracts public SoundCloud profile data—including username, display name, bio, avatar, location, follower and track counts, verification status, and account creation date  |
+
+
+
 ### [](#universal)Universal
 
 | Link | Description |
@@ -1223,6 +1378,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [The Visualized](https://thevisualized.com/) | visualize profile tweets to see the most popular from the last month; get info about the use of a particular hashtag (popular tweets, related hashtags, profiles that frequently use this hashtag); lists of #Twitter and #YouTube trends by country; |
 | [CommentPicker](https://commentpicker.com/) | Facebook profiles/posts ID finder Export Facebook like and comments YouTube Tag Extractor Instagram profile analyzer Twitter account data export |
 | [APIFY social media scrapers](http://console.apify.com/store-search?category=SOCIAL_MEDIA) | 400+ online tools (actors) for scraping data from Instagram, Twitter, Facebook, TikTok, YouTube and other social media. Free trial |
+| [okdata](https://okdata.online/) | API and MCP server for public posts, comments, accounts, transcripts and hot-search boards on Douyin, Xiaohongshu (RedNote), Weibo, WeChat, Bilibili, Kuaishou, TikTok, X, YouTube, Instagram and Reddit. Pay per call, free trial credit. |
 
 [](#downloaders)Downloaders
 
@@ -1251,9 +1407,9 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Slideshare Downloader](https://github.com/mohan3d/slideshare-go) | A very simple and fast tool for downloading Slideshare presentations in PDF format (recommend to choose High quality at once) |
 | [Megatools](https://megous.com/git/megatools) | The [http://Mega.nz](http://Mega.nz) file exchange contains links to many files, including various databases of leaked data. You can use the megatools command-line tool to automate your work with this file-sharing service. |
 | [You Get](https://github.com/soimort/you-get) | Universal content downloader: - download video from popular sites like #YouTube or #TikTok - scrape webpages and download images - download binary files and other non-html content from sites |
-| [SoundScrape](https://github.com/Miserlou/SoundScrape) | Download tracks and playlists from SoundCloud, Bandcamp, MixCloud, Audiomack, Hive com. |
 | [Stream Downloader](https://github.com/lunnlew/stream-downloader) | Download streams from different sites |
 | [Chat Downloader](https://github.com/xenova/chat-downloader) | Python tool for extracting chat messages from livestreams and broadcast. Supported sites: YouTube Twitch Reddit Zoom Facebook |
+| [Savoclip](https://savoclip.com) | download public #TikTok videos without the watermark, #Instagram Reels and photos, and #YouTube Shorts as MP4 or MP3 in the browser. Free, no sign-up |
 
 
 ## [](#messengers)Messengers
@@ -1278,6 +1434,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | 🌐 [DarkNyx](https://darknyx.com/) | Ransomware activity Telegram search |
 | 🌐 [DeadDrop](https://deaddrop.theosintconsultants.com/) | Telegram posts search tool. 175,000,000+ posts. 2,000,000+ channels. Data range from 2026-03-09 (for free search)  |
 | 🌐 [TraceOne](https://traceon.re/dashboard) | Search across 90M+ Telegram messages in real time.  |
+| 🌐 [TGScope](https://tgscope.io/) | Search 3M+ public Telegram channels by topic and language: describe what you need in any language and get matching channels with subscriber counts. No login. |
 
 
 
@@ -1289,13 +1446,13 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | 🌐 [Telemetr](https://telemetr.io/en/catalog/global) | One of largest database of Telegram channels around the world + channel analyzing tool |
 | 🌐 [Tgstat](https://tgstat.com) | one of the largest directories of Telegram channels, which has detailed information about the growth of the audience, its engagement and mentions of a particular channel in various sources. |
 | 🌐 [Telegramchannels.me](https://telegramchannels.me/list/biggest?language=en) | Ratings of the 100 largest (by number of subscribers) #Telegram channels for different languages |
-| 🌐 [Telegram group](https://telegram-group.com/en/) | 2,805 groups, 43 categories, 7 languages  |
+| 🌐 [Telegram group](https://telegram-group.com/en/) | 2,805 groups, 43 categories, 7 languages.  |
 | 🌐 [TelegramChannels](https://telegramchannels.me/) | More than 12,380 active channels, groups, bots, and stickers in English, updated daily and reviewed for quality. |
 | 🌐 [Telegram Directory](https://tdirectory.me/) | Discover the most searched and trending Telegram channels, groups, and bots all in one place. |
-| 🌐 [TlgramEU](https://tlgrm.eu/channels) | Discover interesting channels for your Telegram |
+| 🌐 [TlgramEU](https://tlgrm.eu/channels) | Discover interesting channels for your Telegram. |
 | 🌐 [DirectoryTG](https://directorytg.com/en/) | Channels, groups, bots and mini apps, organized by category and language.  |
-| 🌐 [Combot](https://combot.org/top/telegram/groups) | Rating and keyword search. 37K+ Telegram groups |
-
+| 🌐 [Combot](https://combot.org/top/telegram/groups) | Rating and keyword search. 37K+ Telegram groups. |
+| 🌐 [ChatCrawler](https://chatcrawler.app) | 37M+ channels. 11M+ groups.   |
 
 #### Bots directories
 
@@ -1347,6 +1504,12 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | 🌐 [TgCollector](https://www.tgcollector.com/) | TG collector (TGC) is a browser based graphical user interface for collecting Telegram messages from the channels |
 | 🌐 [ShareTrace](https://share.whopostedwhat.com/) | Displays information about the user on various platforms who shared the link (TikTok, Pinterest, Claue, Discord, Telegram, SharePoint, Susbtack, Suno, Perplexity) |
 | 🌐 [OpenMeasures](https://public.openmeasures.io/) | Free online tool to analyse keyword post statistics across social media platforms  (BlueSky, 4chan, Fediverse, Telegram, VK, Rutube, Rumble Video and others). |
+| 🌐 [Telegram User Lookup](https://noimosiny.com/modules) | Get information including historical names, usernames and groups about user by id or username (login to run tool). |
+| 🌐 [Telegram Invite Link Decoder](https://noimosiny.com/modules) | A tool that decodes Telegram invite links to extract information about the target chat/channel (login to run tool) . |
+| 🌐 [Telegram Username to ID](https://noimosiny.com/modules) | Convert a Telegram username to retrieve their current ID, display name and role (login to run tool). |
+| 🌐 [Telegram Channel Scraper](https://apify.com/librevlad/telegram-channel-scraper-cheap) | Export posts, views, reactions and media of public Telegram channels to JSON/CSV without an account (paid Apify actor) |
+
+
 
 #### Chats analyze
 
@@ -1367,6 +1530,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Watools.io](https://watools.io/download-profile-picture) | download whatsapp profile picture |
 | [WAGSCRAPER](https://github.com/riz4d/WaGpScraper) | Scraps Whatsapp Group Links From Google Results And Gives Working Links (with group names and images) |
 | [WhatsApp Checker](http://2chat.co/tools/whatsapp-checker) | An online tool and API that claims to retrieve a WhatsApp profile image using a phone number.|
+| [CheckLeaked WhatsApp Checker](https://whatsapp.checkleaked.cc/) | Enter a phone number to see whether it is registered on WhatsApp, plus the public profile picture, display name, about/status text and personal/business flag. The number is not messaged or notified. Free account with a limited number of lookups; paid credits and an API for bulk |
 
 
 ### [](#wechat)WeChat
@@ -1396,6 +1560,12 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [SkypeHunt](https://github.com/8C/skypehunt) | A tool for finding Skype users by nickname. Shows a list of users with date of birth, year of account creation, country, avatar link, and other information. |
 
 
+### [](#gravatar)Gravatar
+
+| Link | Description |
+| --- | --- |
+| [Gravatar check](https://en.gravatar.com/site/check/) | Just enter email and see what the person's Gravatar avatar looks like. |
+| [Unavatar](https://unavatar.io/john) | Simple free online tool for finding avatars. Replace john in link to nickname, email or domain name. |
 
 
 [](#domainiplinks)Domain/IP/Links
@@ -1503,6 +1673,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [GoGetCrawl](https://github.com/karust/gogetcrawl) | Search and download archived web pages and files from Common Crawl and Wayback Machine. |
 | [ASSAY](https://d09r.github.io/assay-url-inspection-tools/) | URL inspection toolkit: live web requests monitor, subdomains/connected domains, scam, phishing, malware detection, WHOIS, Geo IP, SafeFrame view and more. |
 | [Monolith](https://github.com/Y2Z/monolith) | A Rust tool for saving a web page along with its associated JavaScript, CSS, images, and other files. |
+| [List & Table Scraper](https://chromewebstore.google.com/detail/list-table-web-scraper-ex/jikilncomjfjaphhffkghehnackohggf) | Browser extension (Chrome, also on Firefox: https://addons.mozilla.org/firefox/addon/list-table-scraper/) that finds the table or list on a page and exports it to CSV, Excel or JSON. Follows Next pages: 3 free, up to 500 with Pro. |
 
 
 
@@ -1596,6 +1767,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [DPulse](https://github.com/OSINT-TECHNOLOGIES/dpulse) | A Python tool that gathers domain information and generates PDF or XLSX reports covering WHOIS, social media links, subdomains, DNS, SSL certificates, internet database results, and website technologies. |
 | [Robofinder](https://github.com/Spix0r/robofinder) | A tool to analyze the history of robots.txt. It analyzes all versions of the file from the wayback machine and displays a list of all found directories. |
 | [Shodan Spider](https://github.com/shubhamrooter/ShodanSpider) | Very simple #bash tool that automate Shodan search and save results to txt files. NOT login or API key required! |
+| [TryTheHandle](https://trythehandle.eu/) | External security scan of a website or server as seen from the Internet: TLS, HTTP security headers, DNS, SPF/DKIM/DMARC, exposed files and software versions. Report scored out of 100 with a fix for each issue, downloadable as PDF. Free; the full scan (160+ checks) requires proof of ownership of the target. |
 
 
 ### [](#favicon-search)Favicon search
@@ -1659,6 +1831,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Ip Investigation Toolbox](https://cipher387.github.io/domain_investigation_toolbox/ip.html) | type ip-adress once and gather information about it with 13 tools |
 | [Crab](https://github.com/N0tA1dan/Crab) | Well done and well designed port scanner, host info gatherer (include whois). |
 | [CC.LA](https://cc.la) | Free domain research toolkit: WHOIS, RDAP, DNS records, IP WHOIS, nameserver history, SSL certificates, ping/traceroute/MTR diagnostics, expiring domain calendars, and TLD library. No sign-up required. |
+| [IPWHOIS.net](https://ipwhois.net/) | Free IP lookup with WHOIS, ASN, geolocation, reverse DNS and a community IP blacklist |
 | [MayorSecDNSScan](https://github.com/dievus/msdnsscan) | Identify DNS records for target domains, check for zone transfers and conduct subdomain enumeration. |
 | [Cert4Recon](https://github.com/mathis2001/Cert4Recon) | Very quick and simple subdomain enumeration using [http://crt.sh](http://crt.sh). |
 | [Miteru](https://github.com/ninoseki/miteru) | Experimental phishing kit detection tool. It collects phishy URLs from phishing info feeds and checks each phishy URL whether it enables directory listing and contains a phishing kit (compressed file) or not |
@@ -1683,7 +1856,18 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Profundis](https://profundis.io/tools/subdomains) | Find subdomains from indexed DNS records and export the results. Free web tier; API access requires a paid plan or purchased credits. |
 | [Warnwell](https://warnwell.com/) | Bulk domain health check: SPF, DKIM, DMARC, spoofing risk, DNSSEC, expiry dates, SSL certificates and parked domains for many domains at once. Free, no signup |
 | [IPGeolocation.io](https://ipgeolocation.io/) | IP lookup API: geolocation, ASN, time zone and abuse contact, plus VPN, proxy, Tor and bot detection with a threat score. Partly free (1,000 requests a day; security data on paid plans) |
+| [IP2Location.io](https://www.ip2location.io/) | IP lookup API: geolocation, ASN and time zone, plus proxy, VPN and Tor flags on paid plans. Free plan of 50,000 queries a month, or 1,000 a day without a key. Also a [Chrome extension](https://chromewebstore.google.com/detail/ip2location/hkccjlilianihdjogdpflgmeegaomloj) |
 | [VPNDetection](https://vpndetection.io/) | Checks whether an IP is a VPN, proxy, Tor exit or hosting address, with its country and network. Free, no signup. Also a [Chrome extension](https://chromewebstore.google.com/detail/vpndetection-ip-address-l/kfljannoobgfmbcjobeionephndlnhgi) that looks up an IP you select on any page |
+| [ip-api.io ASN Lookup](https://ip-api.io/asn-lookup) | Free ASN lookup by IP address or AS number: owner, network range, announced prefixes, country and whether the range is a datacenter. Free in the browser, no signup; the JSON API needs a key |
+| [InternetData](https://internetdata.io/) | Looks up an IP's location, network and company, and whether it's Tor or a privacy relay. Free, no signup. Also a [Chrome extension](https://chromewebstore.google.com/detail/internetdata-ip-address-l/gmhignbphnhicmfpcfnbcjebkjinjdel) that looks up an IP you select on any page |
+| [The Network Tools](https://thenetworktools.com/) | Ad-free DNS, MX, SPF/DKIM/DMARC email security, SSL certificate, HTTP security headers, BGP/IP, DNSBL blacklist, subdomain CT, and ICANN RDAP lookup suite (47+ free web tools, no signup) |
+| [ipvolt Proxy Checker](https://ipvolt.com/tools/proxy-checker) | Paste up to 50 HTTP, HTTPS or SOCKS5 proxies to see whether each one works, the exit IP and network type websites will see, country and city from two geolocation databases, ASN, IPv6, latency, and headers that reveal your own IP (Via, X-Forwarded-For). Free |
+| [IPDatum](https://www.ipdatum.com/) | Free IPv4/IPv6 geolocation, ASN, and 12-signal VPN/proxy/Tor/cloud/datacenter/relay/anycast/abuser lookup web tool and JSON API (1,000/day no signup, 50,000/day free key) |
+| [Sendfinery](https://sendfinery.com) | Checks a domain's SPF, DKIM, DMARC and MX records in one pass, follows every SPF include and counts the 10 DNS lookups SPF allows. Also reads email headers. Free, no signup |
+| [Broadcast MX Lookup](https://sendbroadcast.net/tools/free-mx-lookup) | Shows a domain's MX records in priority order with their IPs and the mailbox provider behind them, and flags records that stop mail arriving. Free, no signup |
+| [SecureXcel Lookalike Domain Finder](https://securexcel.com/tools/lookalike-domain-finder) | Generates up to 200 typo and look-alike names for a domain (missing, swapped or doubled letters, neighboring keys, rn/m-style look-alikes, other endings) and shows which are registered and which accept mail, with a WHOIS link for each. Free, no signup |
+
+
 
 
 ### [](#subdomains-scanbrute)Subdomains scan/brute
@@ -1722,6 +1906,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [GetDomainLists](https://getdomainlists.com/tld/?ref=awesome-cipher387) | (PAID) plain-text lists of registrable domain names and subdomains, one name per line, sold once per release. Free samples on each TLD page and free Python scripts in [getdomainlists/dataset](https://github.com/getdomainlists/dataset). |
 | [NetAPI](https://netapi.com/) | Lists of registered domains for 1,500+ TLDs with nameservers, IP, hostname and WHOIS dates, daily lists of newly registered and deleted domains, domain and reverse IP lookup, free feeds of compromised domains and IPs. API and MCP server |
 | [PendingDelete.net](https://pendingdelete.net/) | Free daily lists of domains in redemption and pending delete, with drop times confirmed by the registry for .com, .net and most extensions. WHOIS and RDAP lookups, free CSV/TXT/JSON downloads, no signup |
+| [SpecStream Open Web Authority 100K](https://github.com/Specstreamai/open-web-authority) | Free CSV and Parquet download of the 100,000 most linked commercial domains, ranked by the link graph of a 223.9M domain web index, with authority score, global rank, server platform and country for each domain. CC BY 4.0, no sign up |
 
 ### [](#website-traffic-look-up)Website traffic look up
 
@@ -1797,6 +1982,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Urlxray](http://urlxray.com/) |     |
 | [Unshorten.it](https://unshorten.it/) |     |
 | [Peekray](https://peekray.com) | Shows where a short or redirecting link really ends up, following up to 4 redirects on its server, and flags known phishing links. Free website and Chrome extension, no account. |
+| [Scanify Link Expander](https://scanify.to/link-expander) | Paste a short or redirecting link and see every hop and the final destination, followed on its servers so you never visit it. Flags cross-domain hops. Free, no account. |
 
 ### [](#text-analyze)Text Analyze
 
@@ -1804,6 +1990,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | --- | --- |
 | [Headlines.Sharethrough.com](https://headlines.sharethrough.com/) | analyzes headlines according to four indicators (strenghts, suggestions, engagement, impression) and gives a score from 1 to 100 |
 | [Wordtune.com](https://wordtune.com/read) | Provide a link to the text of the article or upload a PDF document. In response, the service will give a brief retelling of the main ideas of the text. |
+| [AssetFeed AI Detector](https://assetfeed.com/ai-content-detector) | Estimates how much of an English text reads as AI-written, with per-segment scores. Free check in the browser. |
 
 ### [](#sound-indefication-and-analyze)Sound indefication and analyze
 
@@ -1846,44 +2033,116 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 
 
-## [](#image-search-and-identification)Image Search and Identification
+## [](#image-search-and-identification)Image Search 
 
-### [](#reverse-image-search-engines-and-automation-tools)Reverse Image Search Engines and automation tools
+
+#### Universal
 
 | Link | Description |
 | --- | --- |
-| [News Myseldon](https://news.myseldon.com/en/) | from the photo looks for famous and little-known (like minor officials) people |
-| [Ascii2d.net](http://ascii2d.net) | Japanese reverse image search engine for anime lovers expose image properties, EXIF data, and one-click download |
-| [Searchbyimage.app](https://searchbyimage.app/) | search clothes in online shops |
-| [Aliseeks.com](https://www.aliseeks.com/search) | search items by photo in AliExpress and Ebay |
-| [lykdat.com](https://lykdat.com/) | clothing reverse image search services |
-| [IQDB.org](https://iqdb.org/) | reverse image search specially for anime art |
-| [pic.sogou.com](https://pic.sogou.com/) | chinese reverse image search engine |
-| [Same Energy](https://same.energy/) | reverse image search engine for finding beautiful art and photos in the same style as the original picture |
-| [Revesearch.com](https://revesesearch.com) | allows to upload an image once and immediately search for it in #Google, #Yandex, and #Bing. |
-| [Image Search Assistant](https://chrome.google.com/webstore/detail/image-search-assistant/kldhhobmmejaeaiilomaibhjlcfpceac/related) | searches for a picture, screenshot or fragment of a screenshot in several search engines and stores at once |
-| [Reverse Image Search Anywhere](https://reverseimage.app/) | Free Chrome, Edge and Firefox extension for searching images across Google Lens, Yandex, Bing and TinEye from a right-click, including images on sites such as Instagram. |
-| [Pixsy](https://pixsy.com) | allows to upload pictures from computer, social networks or cloud storages, and then search for their duplicates and check if they are copyrighted |
-| [EveryPixel](https://www.everypixel.com/) | Reverse image search engine. Search across 50 leading stock images agencies. It's possible to filter only free or only paid images. |
-| [openi.nlm.nih.gov](https://openi.nlm.nih.gov/gridquery) | Reverse image search engine for scientific and medical images |
-| [DepositPhotos Reverse Image Search](https://ru.depositphotos.com/search/by-images.html) | tool for reverse image search (strictly from DepositPhoto's collection of 222 million files). |
-| [Portrait Matcher](http://zeus.robots.ox.ac.uk/portraitmatcher/index?error=agree) | Upload a picture of a face and get three paintings that show similar people. |
-| [Image So Search](https://image.so.com/) | Qihoo 360 Reverse Images Search |
-| [GORIS](https://github.com/tanaikech/goris) | Command line tool for Google reverse image search automation. It can find links to similar pictures by URL or by file. |
-| [Pill Identifier](https://www.webmd.com/pill-identification/default.htm) | How to know which pill drug is pictured or accidentally found on the floor of your home? Use a special online identifier that suggests possible variations based on colour, shape and imprint. |
-| [Logobook](http://www.logobook.com/) | help to see which companies have a logo that looks like a certain object. You can use the suggested variants to geolocate photo. |
-| [Immerse Zone](http://immerse.zone) | Reverse Image Search Engine. Search by uploaded image or URl; Search by sketch (it can be drawn directly in the browser); Search by quote (can be selected from the catalog) |
-| [Lexica](https://lexica.art/) | Download the image to find thousands Stable Diffusion AI artworks that are as similar to it as possible. You can also search by description and keywords. |
-| [Numlookup Reverse Image Search](https://www.numlookup.com/reverse-image-search) | The results are very different from Yandex Images and Google Lens search results, as the service only searches for links to exact matches with the original picture. |
-| [Google Reverse Image Search Fix](https://googlelens.imagesniper.eu/) | Google lens is not too user friendly for investigations. But this tool will help you get back to the old Google Image Search. (in case of problems, upload images to http://Postimages.org) |
-| [LingoLens](https://github.com/OSINT-mindset/lingolens) | Simple based on Streamlit self-hosted web app to automate the download of Google Lens results for different languages and countries (results may vary greatly depending on location settings). |
-| [CopySeeker](https://copyseeker.net/discovery) | A reverse image search tool that looks for exact copies of an image and may help identify when it first appeared online. |
-| [Search by Image](https://github.com/dessant/search-by-image) | A browser extension for Chrome, Edge, and Safari that lets you search using a screen capture, image URL, or file across 45 reverse image search engines. |
-| [MEMERY](https://github.com/deepfates/memery) | Very easy to install and use #python tool (with GUI) for text search of images in a local directory on your computer or server. |
+| 🌐 [Lenso](https://lenso.ai/en) | AI Reverse Image Search. Find places, people, duplicates, and more.  |
+| 🌐 [Bing Visual Image Search](https://explore.microsoft.com/en-gb/bing/visual-search/) |  |
+| 🌐 [TinEye](https://tineye.com/) | Search over 86.7 billion images and find where images appear online. Using TinEye is private and we do not save your search images.  |
+| 🌐 [pic.sogou.com](https://pic.sogou.com/) | Chinese reverse image search engine. |
+| 🌐 [Image So Search](https://image.so.com/) | Qihoo 360 Reverse Images Search |
+| 🌐 [Yandex Images](https://yandex.com/images) | Russian reverse image search (good for Telegram reverse image search). |
+| 🌐 [PicDetective](https://picdetective.com/) | Upload any photo to find its original source, discover who else is using it, or locate higher resolution versions. Free, fast, and no account needed. |
+| 🌐 [CopySeeker](https://copyseeker.net/discovery) | A reverse image search tool that looks for exact copies of an image and may help identify when it first appeared online. |
+| 🔧  [Numlookup Reverse Image Search](https://www.numlookup.com/reverse-image-search) | The results are very different from Yandex Images and Google Lens search results, as the service only searches for links to exact matches with the original picture. |
+| 🪦 [Immerse Zone](http://immerse.zone) | Reverse Image Search Engine. Search by uploaded image or URl; Search by sketch (it can be drawn directly in the browser); Search by quote (can be selected from the catalog) |
+
+
+#### Face search
+
+| Link | Description |
+| --- | --- |
+| 🌐 [FaceSeek](https://www.faceseek.online/face-search) | Upload a photo and find where that face appears across the public web and social media. Free daily searches, no account, no credits. |
+| 🌐 [PimEyes](https://pimeyes.com/en) | Face Search And Reverse Image Search Engine. |
+| 🌐 [FaceCheckID](https://facecheck.id/) | Find People Online by Photo  |
+| 🌐 [Search4faces](https://search4faces.com/) | Search4faces is a reverse face search engine that can help you to find photos of a person all across the web. We use facial recognition, artificial intelligence and machine learning to perform a reverse image search. You can find the right person or someone very similar to him in a few seconds. The result is a link to the profile of the found person in the social network vk.com, ok.ru and others. |
+| 🌐 [PicTriev](https://www.pictriev.com/) | Searching faces on the web. |
+| 🪦 [Faceagle](https://faceagle.com) | A face-search service that claims to compare an uploaded photo against a database of 4,190,655 face images.|
+| 🪦 [SN Radar VK Photo Search](https://snradar.azurewebsites.net/) |  Vkontakte photos search   |
+| 🪦 [News Myseldon](https://news.myseldon.com/en/) | Search photo looks for famous and little-known (like minor officials) people. |
+| 🌐 [Surface](https://surfface.com/) | >10 billion indexed images, >250 million social profiles, U.S. public records, >22 million mugshots and criminal records, >700,000 registered sex offenders |
+
+
+#### Clothing/shopping
+
+| Link | Description |
+| --- | --- |
+| 🌐 [lykdat.com](https://lykdat.com/) | Сlothing reverse image search services. |
+| 🪦 [Aliseeks.com](https://www.aliseeks.com/search) | Search items by photo in AliExpress and Ebay. |
+| 🪦 [Searchbyimage.app](https://searchbyimage.app/) | Search clothes in online shops. |
+
+
+#### Anime/art
+
+| Link | Description |
+| --- | --- |
+| 🌐 [Ascii2d.net](http://ascii2d.net) | Japanese reverse image search engine for anime lovers expose image properties, EXIF data, and one-click download. |
+| 🌐 [Lexica](https://lexica.art/) | Download the image to find thousands Stable Diffusion AI artworks that are as similar to it as possible. You can also search by description and keywords. |
+| 🔧 [IQDB.org](https://iqdb.org/) | Reverse image search specially for anime art |
+| 🌐 [Same Energy](https://same.energy/) | reverse image search engine for finding beautiful art and photos in the same style as the original picture |
+| 🪦 [Portrait Matcher](http://zeus.robots.ox.ac.uk/portraitmatcher/index?error=agree) | Upload a picture of a face and get three paintings that show similar people. |
+
+
+
+#### Stocks
+
+| Link | Description |
+| --- | --- |
+| 🌐 [DepositPhotos Reverse Image Search](https://ru.depositphotos.com/search/by-images.html) | tool for reverse image search (strictly from DepositPhoto's collection of 222 million files). |
+| 🌐 [Pixsy](https://pixsy.com) | Allows to upload pictures from computer, social networks or cloud storages, and then search for their duplicates and check if they are copyrighted. |
+| 🪦 [EveryPixel](https://www.everypixel.com/) | Reverse image search engine. Search across 50 leading stock images agencies. It's possible to filter only free or only paid images. |
+| 🌐 [MotionElements](https://www.motionelements.com/) | Royalty-free stock footage, music, templates for video creators. |
+
+#### Medecine
+
+| Link | Description |
+| --- | --- |
+| 🔧 [openi.nlm.nih.gov](https://openi.nlm.nih.gov/gridquery) | Reverse image search engine for scientific and medical images. |
+| 🌐 [Pill Identifier](https://www.webmd.com/pill-identification/default.htm) | How to know which pill drug is pictured or accidentally found on the floor of your home? Use a special online identifier that suggests possible variations based on colour, shape and imprint. |
+
+
+#### Trademarks/brands/logos
+
+| Link | Description |
+| --- | --- |
+| 🌐 [Logobook](http://www.logobook.com/) | Help to see which companies have a logo that looks like a certain object. You can use the suggested variants to geolocate photo. |
+
+
+### [](#news-image-search-engines)News/fact checking
+
+| Link | Description |
+| --- | --- |
+| 🌐 [FactCheckDB](https://imagewhisperer.org/factcheck-db/) | 932 debunked images from fact-checkers worldwide (Reuters, Snopes, PolitiFact, AFP, BOOM Live, Lead Stories, Full Fact and 100+ others). Search by description, person, place and event. |
+| 🪦 [BBC News Visual Search](http://zeus.robots.ox.ac.uk/bbc_search/) | Enter the name of the item and the service will show in which news stories and at what time interval it appeared |
+
+
+#### Tools
+
+| Link | Description |
+| --- | --- |
+| >_ [GORIS](https://github.com/tanaikech/goris) | Command line tool for Google reverse image search automation. It can find links to similar pictures by URL or by file. |
+| >_ [LingoLens](https://github.com/OSINT-mindset/lingolens) | Simple based on Streamlit self-hosted web app to automate the download of Google Lens results for different languages and countries (results may vary greatly depending on location settings). |
+| >_ [Search by Image](https://github.com/dessant/search-by-image) | A browser extension for Chrome, Edge, and Safari that lets you search using a screen capture, image URL, or file across 45 reverse image search engines. |
+| >_ [MEMERY](https://github.com/deepfates/memery) | Very easy to install and use #python tool (with GUI) for text search of images in a local directory on your computer or server. |
+| >_ [Bulk Bing Image Downloader](https://github.com/ostrolucky/Bulk-Bing-Image-downloader) | A simple and fast tool to automate loading images from Bing Images search results  (limit 5 is used for the example, but larger limits can be used). |
+| 🧩 [Fatkun Image Search](https://chrome.google.com/webstore/detail/image-search-assistant/kldhhobmmejaeaiilomaibhjlcfpceac/related) | Searches for a picture, screenshot or fragment of a screenshot in several search engines and stores at once. |
+|  🌐🧩 [Reverse Image Search Anywhere](https://reverseimage.app/) | Free Chrome, Edge and Firefox extension for searching images across Google Lens, Yandex, Bing and TinEye from a right-click, including images on sites such as Instagram. |
+| 🔧 [Revesearch.com](https://revesesearch.com) | allows to upload an image once and immediately search for it in #Google, #Yandex, and #Bing. |
+| 🪦 [Google Reverse Image Search Fix](https://googlelens.imagesniper.eu/) | Google lens is not too user friendly for investigations. But this tool will help you get back to the old Google Image Search. (in case of problems, upload images to http://Postimages.org) |
+| 🌐 [Verifier Pro Reverse Image Search Tool](https://verifierpro.com/tools/reverse-image-search/) | Upload an image or paste a URL — instantly search Google Images, Google Lens, Bing, Yandex, TinEye and Pinterest simultaneously. |
+
+#### Local image search
+
+| Link | Description |
+| --- | --- |
+| >_ [MEMERY](https://github.com/deepfates/memery) | Search over large image datasets with natural language and computer vision. |
 
 
 ### [](#video-search-engines)Video search engines and tools
-
 
 | Link | Description |
 | --- | --- |
@@ -1906,14 +2165,9 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Pic2Vector](https://pic2vector.com/) | Free browser-based PNG/JPG/WebP to layered SVG converter. Classical spline tracing (vtracer) runs locally in WebAssembly; images are never uploaded. No account required. |
 | [Image Upscaler (Apify)](https://apify.com/plainrecordlabs/image-upscaler) | Upscales photos 2x, 3x or 4x with Real-ESRGAN running on CPU. Paid on Apify per image and per output megapixel. |
 
-### [](#other-image-search-engines)Other Image Search Engines
 
-| Link | Description |
-| --- | --- |
-| [SN Radar VK Photo Search](https://snradar.azurewebsites.net/) |     |
-| [BBC News Visual Search](http://zeus.robots.ox.ac.uk/bbc_search/) | Enter the name of the item and the service will show in which news stories and at what time interval it appeared |
 
-### [](#image-analyze)Image Analyze
+## [](#image-analyze)Image Analyze
 
 | Link | Description |
 | --- | --- |
@@ -1934,6 +2188,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Plate Recognizer](https://platerecognizer.com/) | Online tool to recognise number plates on blurred pictures. Sometimes it may not work accurately, but it is valuable for identifying the country when the flag is not visible. |
 | [Street clip](https://www.plugger.ai/models/street-clip) | AI, which determines from a photo the likelihood that it was taken in a particular country. (don't forget to change the list of countries for each photoâ ï¸) |
 | [Sealed Rose](https://sealedrose.com/verify-image) | AI-generated image, video deepfake, and audio voice-clone forensic analyzer (EXIF metadata, C2PA provenance, spectral frequency analysis, and reverse face search) |
+| [AI Image Detection](https://aiimagedetection.app/) | Check if a photo, screenshot or image link was likely made by AI. Reads Content Credentials (C2PA) and metadata in the browser first, then runs a detection model; answers Likely AI, Likely real, Can't tell or Edited with AI, with a likelihood range and reasons. 3 free checks a day, no sign-up. |
 | [GeoInfer](https://geoinfer.com/) | AI that predicts where a photo was taken from its visual content (landmarks, architecture, terrain), no EXIF needed. Free daily trial and API. |
 | [Florence-2](https://huggingface.co/spaces/gokaygokay/Florence-2) | A free online tool for recognizing handwritten text. Select “More detailed caption” for handwriting recognition. |
 | [ZEROX OCR](https://github.com/getomni-ai/zerox) | A quality open source text recognition tool that works very well with complex infographics.|
@@ -1961,17 +2216,21 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Narqo Photo Metadata](https://narqo.com/tools/photo-metadata) | View, edit or remove EXIF, GPS and camera data of a photo. Runs in the browser, nothing is uploaded, no account |
 | [CreatorPrivacyKit](https://creatorprivacykit.com) | Open-source (MIT) browser tools to view and remove EXIF/GPS/XMP/C2PA metadata from photos, videos and PDFs locally, no upload; image-by-URL fetch and AI-image verify use its server API ([repo](https://github.com/ggggghhhhyyyy/creatorprivacykit-public)) |
 | [Metadata Remover AI (metadataremoverai.com)](https://metadataremoverai.com/exif-viewer) | View and strip EXIF, GPS, XMP, IPTC and C2PA metadata in JPEG, PNG, WebP, HEIC, AVIF, TIFF, MP4 and MOV in the browser without re-encoding; nothing is uploaded, no account. Open-source engine (MIT, [repo](https://github.com/fazal-bhinder/lossless-metadata)) |
+| [WhatsInMyFile](https://whatsinmyfile.com/) | Free in-browser checker for hidden file data: photo GPS and EXIF, author names in Word and PDF files, hidden text in PDFs and C2PA/AI labels in images and audio. Files are not uploaded, no account |
+| [BatchSet EXIF Viewer](https://batchset.com/tools/exif-metadata) | Free in-browser EXIF viewer and remover. Shows camera, lens, date and GPS location tags (with a map) for JPG, PNG, WebP, TIFF and HEIC photos, and saves a copy with the metadata stripped. Runs locally, nothing is uploaded, no account. |
+| [Photo Location Checker](https://freegpsmapcamera.com/tools/photo-location-checker) | Shows whether a photo holds GPS data: coordinates in decimal and DMS, altitude, camera facing, date taken and camera model, with links to the spot in Google Maps and OpenStreetMap. Reads JPEG, HEIC, PNG, WebP, AVIF and TIFF in the browser; nothing is uploaded, no account. |
+| [Destiny Watermark & C2PA Inspector](https://nandai.org/tools/watermark-inspector) | Free in-browser binary inspector for PNG (caBX, iTXt, eXIf, CRC-32), JPEG (APP11 JUMBF C2PA, APP1), and WebP RIFF EXIF/XMP headers plus invisible ZWSP/Plane-14 watermarks. Nothing is uploaded, no account. |
+| [myonlineimages.top EXIF & Metadata Cleaner](https://myonlineimages.top/tools/remove-image-metadata/) | Free browser-local EXIF, GPS, camera, and lens metadata viewer and scrubber (alongside WASM-EXIF, Image Data Cleaner, and Resemble.js visual diff). Runs locally in your browser; nothing is uploaded, no account required. |
 
-### [](#face-recognition-and-search)Face recognition and search
+### [](#face-recognition-and-search)Face recognition and detection
 
 | Link | Description |
 | --- | --- |
 | [Face Recognition](https://github.com/ageitgey/face_recognition) | facial recognition api for Python and the command line |
 | [Facial composite (identikit) maker](http://facemaker.uvrg.org/) |     |
-| [Search4faces.com](https://search4faces.com/) | search people in VK, Odnoklassniki, TikTok and ClubHouse by photo or identikit |
-| [Telegram Facemath bot](https://t.me/facematch_bot) | searching for a face among the archive of photographs from public events in Kazakhstan |
-| [Faceagle](https://faceagle.com) | A face-search service that claims to compare an uploaded photo against a database of 4,190,655 face images.|
 | [Face Detection and comprasion](https://6mzld2.csb.app/) | Sometimes it can be difficult to determine if photos taken at different ages belong to the same person. In such a situation, this tool will help.  | 
+| [FaceOnLive](https://faceonlive.com/) | Passive Face Liveness Detection and Face Recognition SDKs. |
+
 
 ### [](#font-indenfication)Font Indenfication
 
@@ -2004,6 +2263,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [CryptoStrapon Scam Detector](https://cryptostrapon.com/scam-detector) | Free web tool, no sign-up: paste a wallet or token address, a link or a suspicious message and it checks for scam signals such as addresses flagged for theft or phishing, honeypot tokens and phishing or drainer sites. |
 | [FreezeRadar](https://freezeradar.com/) | Free, no sign-up: check whether a wallet address was frozen/blacklisted by a stablecoin issuer (USDT, USDC, PAXG, XAUt) and see sanctions exposure and freeze/release history |
 | [XMRList](https://xmrlist.com/) | Free, no sign-up: look up a service that accepts Monero (XMR) before paying it, with its KYC policy, .onion address, uptime, scam warnings and user reports |
+| [USDT Checker](https://www.usdtchecker.io/) | Free, no sign-up: check whether a USDT address (TRON TRC20 or Ethereum ERC20) is frozen/blacklisted by Tether, with freeze time and amount; live list of frozen addresses and freeze statistics |
+| [Hopline](https://forensicworks.github.io/hopline/index.html) | Browser-based Bitcoin forensics tool: follow the money, flag patterns with reasons, label wallets, and write verifiable reports. Fully local-first |
 
 
 # [](#code)Code
@@ -2127,11 +2388,13 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 ### [](#darknetdeepweb-search-tools)Darknet/deepweb tools
 
+⚠️ This list does not include services in the .onion domain, as GitHub blocked OSINT researchers’ accounts for mentioning such links. You can read more about this in the Indicator Media newsletter by Craig Silverman.
+
 #### Search engines
 
 | Link | Description |
 | --- | --- |
-| [Onion Search Engine] (https://onionsearchengine.com/) | Search the Tor network & dark web — no logs, no cookies, no trace    |
+| [Onion Search Engine](https://onionsearchengine.com/) | Search the Tor network & dark web — no logs, no cookies, no trace    |
 
 
 #### Tor technical services
@@ -2146,13 +2409,13 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 
 
-
 #### Command line tools
 
 
 | Link | Description |
 | --- | --- |
 | [DARKNET MCP SERVER](https://github.com/badchars/darknet-mcp-server) | 66 dark web & threat intelligence tools for AI agents. |
+| [OpenTor](https://github.com/vichhka-git/OpenTor) | Tor/Dark Web access skill for AI agents (OpenCode & Claude Code). Search 12 dark web engines, spider .onion sites, extract IOCs. |
 | [TorBot](https://github.com/DedSecInside/TorBot) | Open Source Intelligence Tool for the Dark Web.  |
 | [Onion Search](https://github.com/megadose/OnionSearch) | Script that scrapes urls on different .onion search engines.  |
 | [TheDevilsEye](https://github.com/rlyonheart/thedevilseye) | Search links in #darknet (.onion domain zone) from command line without using a Tor network. |
@@ -2258,6 +2521,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [XGS](https://github.com/XAMFRA/XGS) | allows you to search for links to onion sites using Google Dorks (site:[http://onion.cab](http://onion.cab), site:[http://onion.city](http://onion.city) etc) |
 | [Google Email Extractor](https://chrome.google.com/webstore/detail/google-email-extractor/aabpdmlmkpedpigeignclfmodjhplllj/related) | Extract emails from Google Search Results |
 | [SEQE.me](https://seqe.me/) | online #tool for constructing search queries using advanced search operators simultaneously for five search engines |
+| [Sourcepick](https://sourcepick.toolnjoy.com/) | free web app and browser extension that turns 69 groups of sources (793 sites: forums, Reddit, docs, papers, Q&A) into site: filters for Google, Bing, DuckDuckGo and Brave, trimmed to each engine's limit of site: operators. No account, no tracking |
 | [Bright Local Search Result Checker](https://www.brightlocal.com/local-search-results-checker/) | shows what #Google search results look like for a particular query around the world (by exact address) |
 | [Auto Searcher](https://chrome.google.com/webstore/detail/auto-searcher/hhggekcjcdgenbgejmkhineppclnkbkn/related) | One by one types words from a given list into the search bar of #Google, #Bing, or another search engine |
 | [2lingual.com](https://2lingual.com/) | google search in two languages simultaneously in one window |
@@ -2269,7 +2533,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Google Word Sniper](https://googlewordsniper.eu/) | Simple tool to make easier Google queries with the advanced search operator AROUND(). |
 | [OMAIL](https://omail.io/) | An online tool that extracts and validates emails from Google and Bing search results (by keyword or domain). Partly free (200 extracts per search) |
 | [Search Whisperer Beta](http://searchwhisperer.ai) | A free AI tool that suggests search queries based on what you want to find, with explanations on how to compose them. |
-
+| [ResearchBuzz](https://researchbuzz.github.io/) | Google Sinker Search queries constructor (view pic), Google News Search queries constructor, Quick twitter account historical navigation in http://archive.org, Blogspace Time Machine and more tools |
 
 
 ### [](#iot)IOT (IP search engines)
@@ -2285,6 +2549,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [FullHunt](https://fullhunt.io/) | Attack surface database of the entire Internet.  Search info by domain, ip, technology, host, tag, port, city and more. |
 | [Hunter](https://hunter.how/) | Search engine for security researchers (analog Shodan, Censys, Netlas). Search by domain, page title, protocol, location, certificates, http headers, ASN, product name and more. |
 | [Whatoblock](https://whatoblock.com/) | Threat intelligence search engine built on honeypot data. Search scanners, botnet C2 servers, abusive proxies, Tor exit nodes and DDoS sources by IP, port, ASN and country. |
+| [OffSeq Mirage Feed](https://feeds.offseq.com/) | Free daily lists of IPs that attacked a honeypot fleet, plus payload/C2 URLs and exploited CVEs (CC BY 4.0). Look up any IPv4/IPv6 address to see whether it is listed and why. |
 | [ODIN](http://search.odin.io) | IP search engine. Search by ip, domain name, ASN, geolocation, BGP prefix, ASN number, WHOIS updated date and other parameters. |
 
 
@@ -2354,7 +2619,7 @@ You also may interested [Awesome IP Search Engines Github repo](https://github.c
 | [har2warc](https://github.com/webrecorder/har2warc) | Convert HTTP Archive (HAR) → Web Archive (WARC) format|
 
 
-### [](#archives-of-documentsnewspapers)Archives of documents/newspapers
+### [](#documentsnewspapers)Documents and newspapers
 
 | Link | Description |
 | --- | --- |
@@ -2377,8 +2642,19 @@ You also may interested [Awesome IP Search Engines Github repo](https://github.c
 | [FEDERAl TRADE COMMISSION DATABASE](http://ftc.gov/legal-library/browse/cases-proceedings) | A lot of PDF documents that uncover fraud, scams, and deceptive practices by companies in USA🇺🇸 Search by company name or keyword. |
 | [Scribd](https://www.scribd.com/) | 195 million+ PDF documents library |
 | [Slideshare](https://www.slideshare.net/) | 28M+ PDF files library |
+| [one-plus.github.io/DocumentSearch](https://one-plus.github.io/DocumentSearch) | Document Search osint Toolkit |
 
 
+
+### [](#epsteinfiles)Epstein files
+
+| Link | Description |
+| --- | --- |
+| [Epstein Files Text Archive](https://epsteind.com/) | Full-text search of 930,000+ documents from the DOJ Epstein Library. Search by word, exact phrase or EFTA number. Every page links to the original PDF. |
+| [Epstein Library](https://www.justice.gov/epstein) | Official US Department of Justice site. |
+| [Epstein Archive](https://epstein-docs.github.io/) | Browse 8175 processed documents.  |
+| [Epstein files](https://epstein-files.org/) | 33,891 documents processed with AI. |
+| [Google Journalist Studio Epstein files Pinpoint](https://journaliststudio.google.com/pinpoint/search?collection=c109fa8e7dcf42c1) | Database of US Justice Department's Epstein Files. |
 
 
 
@@ -2471,7 +2747,6 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [MailBoxLayer API](https://mailboxlayer.com/) | free api for email adress checking |
 | [EmailHippo](https://tools.emailhippo.com/email/) | Simple free online tool for check the existence of a particular email address and evaluate its reliability on a 10-point scale. |
 | [Spycloud.com](https://spycloud.com/check-your-exposure/) | check for a particular email in data leaks. Shows how many addresses registered on a particular house have been scrambled |
-| [Gravatar check](https://en.gravatar.com/site/check/) | Just enter email and see what the person's Gravatar avatar looks like. |
 | [Email Permutator](https://docs.google.com/spreadsheets/d/17URMtNmXfEZEW9oUL_taLpGaqTDcMkA79J8TRw4xnz8/edit#gid=0) | Google Sheet table that generate 46 variants of user email by first name, last name and domain |
 | [Have I Been Sold?](https://haveibeensold.app/) | The service checks if the e-mail address is included in one of the databases, which are sold illegally and are used for various illegal activities such as spamming. |
 | [Hudson Rock](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) | Free cybercrime intelligence toolset that can indicate with a specific email address was compromised in global Infostealer attacks. 
@@ -2488,9 +2763,15 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [uChecker](https://uchecker.net/tools) | Bulk email list verification plus 13 free DNS tools (SPF, DKIM, DMARC, BIMI generators and checkers) without registration. |
 | [Opsis](https://useopsis.com/) | Enter an email address, username or domain and get a list of accounts linked to it, checked across 1000+ source modules. Free account with 3 searches a month, paid plans from $14.99/mo. |
 | [Hashtray](https://github.com/balestek/hashtray) | A tool for finding publicly available Gravatar profile information associated with an email address or nickname. |
+| [Broadcast Email Header Analyzer](https://sendbroadcast.net/tools/free-email-header-analyzer) | Paste email headers to see SPF, DKIM and DMARC results, alignment with the From domain, and delays between relay hops. Runs in the browser. Free, no signup |
 | [BreachDetect](https://breachdetect.net/domain-breach-check) | Free check, no signup: enter a company domain and see how many of its logins appear in stealer logs (44B+ records from 37M infected machines) and breached databases (808 dumps), which of the company's own sign-in pages they were for, and a masked sample. Full results and API are paid, for businesses only. |
 | [Have I Been Ransomed?](https://haveibeenransom.com/) | Check whether an email, phone number or company domain appears in ransomware leaks, stealer logs or traditional breaches. Free web search; the API is paid. |
 | [MailVeri](https://mailveri.com/) | Email verification service: checks whether an address exists and reports it as valid, invalid, disposable, catch-all or role-based. Web app, API and MCP server, 1,000 free credits |
+| [Noimosiny](https://noimosiny.com/) | Find profils in 250+ social media by email |
+| [TraceFind](https://tracefind.info/email) | Enter an email and see which of 493 sites it is registered on, its data breaches and exposed fields, the linked Google account and whether the mailbox exists. The owner is not notified. Free preview, full report paid. |
+| [Mailfacts](https://reverseemaillookuptool.com) | Enter an email and see its mail provider (MX and disposable check), known data breaches with the types of data leaked, public Gravatar profile, linked GitHub accounts and PGP keys, each with its source. Free, 3 lookups a day without signup; paid deep lookups are waitlist-only for now. |
+
+
 
 
 
@@ -2509,8 +2790,13 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 
 | Link | Description |
 | --- | --- |
+| [NAMINT](https://seintpl.github.io/NAMINT/) | Enter first, middle (or nickname) and last name, and press Go! to see possible search patterns and links (Google, Yandex, Facebook, Twitter, Linkedin and others social media) |
+| [Free Username](https://freeusername.com/) | Username search across 3,450+ sites. |
+| [Digital Footprint Check](https://digitalfootprintcheck.com/checks/free-checker.html) | Similar to WhatsMyName but with options to extend search into email, phone and social handles. |
+| [Noimosiny](https://noimosiny.com/) | Find profiles in 250+ social media by nickname + extract additional data from profiles (avatars, birthdays, last seen dates. full names) |
 | [@maigret\_osint\_bot](https://t.me/maigret_osint_bot) | check accounts by username on 1500 sites. Based on maigret CLI tool |
 | [Analyzeid.com Username Search](https://analyzeid.com/username/) | view "Summary" of accounts found: list of names used, locations, bio, creations dates etc. |
+| [Reverse Username Search](https://reverseusernamesearch.com/) | Finds public profiles by username across 5,000+ sites, including social networks, dating apps, gaming platforms, and forums. Free to use. |
 | [NEXFIL](https://github.com/thewhiteh4t/nexfil) | Search username by 350 social media platforms |
 | [Spy](https://github.com/CYB3R-G0D/SPY) | Just another very quick and simple account checker by username (210 sites in list). |
 | [Profil3r](https://github.com/Rog3rSm1th/Profil3r) | search for profiles in social networks by nickname |
@@ -2523,7 +2809,6 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Pyosint](https://github.com/d8rkmind/Pyosint) | Search for usenames form a list of 326 websites. Scrap a website to extract all links form a given website. Automate the search of subdomains of a given domain from diffrent services |
 | [Alternate Spelling Finder](https://datayze.com/alternate-spelling-finder) | When searching for information by name, remember that the same name can be recorded in documents and files very differently, as people of different nationalities perceive sounds differently. |
 | [Translit.net](https://translit.net) | Sometimes it happens that a person's name is written in Cyrillic, but you can find a lot of info about him in Google if you type his transliteration "Ivan Ivanov". This tool will come in handy when working with Russian, Belarusian, Ukrainian, Armenian names |
-| [NAMINT](https://seintpl.github.io/NAMINT/) | Enter first, middle (or nickname) and last name, and press Go! to see possible search patterns and links (Google, Yandex, Facebook, Twitter, Linkedin and others social media) |
 | [Username Availability Checker](https://username-check.herokuapp.com/) | Simple online tool that checks if a user with a certain nickname is present on popular social networks. Very far behind Maigret/WhatsMyName in terms of number of services, but suitable for a quick check. |
 | [BlackBird](https://github.com/p1ngul1n0/blackbird) | \- Search username across 200+ sites; - API username check (Protonmail, PlayerDB, Hackthebox etc); - Check archived Twitter accounts. |
 | [Nameberry](https://nameberry.com/search?q=john) | When you are looking for mentions of a person on social media, remember that one name can have dozens of different spelling variations. Ideally, you should check them all, or at least the most popular ones. |
@@ -2531,12 +2816,12 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Go Sherlock](https://github.com/Longwater1234/go-sherlock) | #GO version of Project Sherlock (https://github.com/sherlock-project/sherlockâ¦). It's quite fast. Checks if a user with a certain nickname exists on a thousand sites in a few tens of seconds. |
 | [User Searcher](https://www.user-searcher.com) | User-Searcher is a powerful and free tool to help you search username in 2000+ websites. |
 | [Lullar](https://com.lullar.com) | Free online people search by username, email or name across 170+ social media platforms. Returns direct profile links, no sign-up, works in 22 languages. Online since 2008. |
-| [Digital Footprint Check](https://digitalfootprintcheck.com/checks/free-checker.html) | Similar to WhatsMyName but with options to extend search into email, phone and social handles. |
-| [Unavatar](https://unavatar.io/john) | Simple free online tool for finding avatars. Replace john in link to nickname, email or domain name |
 | [Sherlockeye](https://sherlockeye.io) | Sherlockeye - Reverse Lookup & AI-Powered OSINT - Search across 800+ open sources |
 | [Username Search & Lookup (Apify)](https://apify.com/ntriqpro/sherlock-username-osint) | Hosted wrapper of the open-source Sherlock engine: check a list of usernames across 400+ sites and get one JSON row per confirmed account. Runs on Apify, no local install. |
 | [Maigret Username Search (Apify)](https://apify.com/ntriqpro/maigret-actor) | Hosted wrapper of the open-source Maigret: search a username across 3000+ sites via API and export structured rows. Runs on Apify. |
 | [Psudohash](https://github.com/t3l3machus/psudohash) | One of the most important problems with nickname/email enumeration is the different spellings of one nickname (like j0hn and jOhn). Psudohash (created for generating password lists) will help automate the enumeration of nickname variants. |
+| [TraceFind](https://tracefind.info/username) | Search a username across about 1,000 sites; each match shows the profile's name, bio, picture and links. |
+| [Username Searcher](https://usernamesearcher.com/) | Searches a username across 1,000+ sites and marks each result as found, available or unknown, with links to the public profiles. Also has single-platform lookups for TikTok, Snapchat and Twitch and a Discord ID lookup. Free, no sign-up. |
 
 
 
@@ -2555,7 +2840,8 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Phunter](https://github.com/N0rz3/Phunter) | Phone number #osint command line #python tool. Gather different info: operator, possible(s) location(s), line type, reputation, various scraped information, spammer or not, connect to amazon or not |
 | [BuscaPaginasBlancas](https://github.com/GeiserX/BuscaPaginasBlancas) | #python tool for automated lookups on Spanish white pages (PaginasBlancas.es) to find people's phone numbers and addresses |
 | [Phone Variant Search](https://no-nonsense-intel.com/phone-variant-search) | Generates search queries for multiple variations of a single phone number, with quick links to Google, Bing, Baidu, and Yandex search. |
-
+| [Noimosiny](https://noimosiny.com/) | Find profils in 250+ social media by phone number |
+| [TraceFind](https://tracefind.info/phone) | Carrier, country and line type of a number, whether it is on WhatsApp, Telegram, Signal or Facebook, whether it is disposable, spam reports and data breaches containing the number. |
 
 
 ### [](#universal-contact-search-and-leaks-search)Universal Contact Search and Leaks Search
@@ -2592,6 +2878,8 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [LittleSis](http://littlesis.org) | A free database mapping connections between public figures and organizations, with 10,930,620 citations, 1,798,375 relationships, 295,011 people, and 130,615 organizations. |
 | [NPD Breach Check](http://npd.pentester.com) | A tool claiming to check whether personal data was affected by the National Public Data breach.|
 | [Breach House](https://breach.house/) | Free, open search over ransomware leaks, stealer logs, traditional breaches and leads, by company, domain or email. |
+| [OffSeq Breach](https://breach.offseq.com/) | Search a company domain or an email address across leaked datasets, forums, Telegram channels and marketplaces. Masked results with source and date are free without an account; monitoring, unmasking and an API are paid. |
+| [TraceFind](https://tracefind.info/search) | One search box for emails, usernames, phone numbers, domains, IPs and crypto wallets with data breach checks; also has an API and an MCP server for AI assistants. |
 
 
 
@@ -2674,7 +2962,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [LemmeKnow](https://github.com/swanandx/lemmeknow) | Tool for "identifying mysterious text or analyze hard-coded strings". Identifies API keys, cryptocurrency wallet numbers, encrypted strings, YouTube channel IDs, IPs, credit card numbers and much more. |
 | [](https://github.com/spyboy-productions/Valid8Proxy) |  Retrieve proxies from popular proxy sources, officiently validate proxies, save the list of validated proxies to a file |
 | [pyWhat](https://github.com/bee-san/pyWhat) | A customizable Python tool for identifying and classifying text patterns in files, including PCAP files. |
-
+| [ExtendClass](https://extendsclass.com/) | One of my favorite sites for #automating various routine tasks. Among the many analogues, it stands out for its quality of work and variety of functions (view pic). |
 
 ### [](#visualization-tools)Visualization tools
 
@@ -2833,6 +3121,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | Link | Description |
 | --- | --- |
 | [Lei.bloomberg.com](https://lei.bloomberg.com/search?.=1&.=-lastUpdateDate&.=&.=&.=%5B%5D&ts=2447821118) | search information about company by Legal Identify Number |
+| [TrustComponent VAT Checker](https://www.trustcomponent.com/en/products/vat-checker) | look up EU VAT numbers by API or web console, up to 1,000 per request |
 | [990 finder](https://candid.org/research-and-verify-nonprofits/990-finder) | Enter the company name and select the state to get a link to download its 900 form. |
 | [Open Corporates Command Line Client (Occli)](https://github.com/rlyonheart/occli) | Gathering detailed information about company through cli. |
 | [NewsBrief](https://emm.newsbrief.eu/NewsBrief/clusteredition/ru/latest.html) | Looking for recent mentions of the company in online media around the world |
@@ -2857,7 +3146,13 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [ExportGenius](http://exportgenius.in) | A trade-data service with information on imports by country, including trade partners, ports, importing companies, and shipment records such as product descriptions, quantities, and countries. |
 | [looot](https://looot.ai) | Company enrichment by domain and company search across 300+ data providers, through an API or a remote MCP server. |
 | [USAspending Awards (Apify)](https://apify.com/publicrecords/usaspending-awards-scraper) | Federal contract and grant awards from USAspending.gov by agency, recipient, NAICS code and period: who was paid, how much and for what, with award IDs and source links. Runs on Apify. |
+| [eucompanycheck](https://eucompanycheck.co.uk) | MCP tool for European company check in 23 countries. |
 | [Free Clutch․co Scraper](https://thewebscrapingguy.com/free-tools/clutch-scraper) | Cluthch․co  - major site for finding various services for business  (350K+ service providers in 157 countries). This simple tool allows to collect data from it into a CSV file in a couple of clicks. |
+| [SONAR Company Lookups](https://getsonar.report/tools?utm_source=cipher387-osint&utm_medium=directory&utm_campaign=directories-2026q4) | Free company lookups by name or registration number in official registers of the UK, Europe, Singapore and Brazil, plus an EU VAT number checker. No sign-up |
+| [RestoSignals liquor license lookup](https://restosignals.com/liquor-license-lookup/) | Free US liquor-license search in official state records (TX, CA, NY, VA, FL, OR, CO and Chicago) by business name, owner name, address or license number: license type, status and expiry date. No sign-up. |
+| [Sirenic](https://api.sirenic.eu/en) | French and European company data from the official registers (INSEE Sirene, INPI RNE, BODACC, VIES, sanctions lists): officers, establishments, filed accounts, sanctions screening, VAT and IBAN checks. Free search by company name or SIREN without sign-up; full data through an API with a free key (150 calls a month), x402 pay per call or a remote MCP server. |
+| [Impressum Scraper (Apify)](https://apify.com/signalkin/impressum-company-data) | Enter company websites (DE, AT, CH, UK, FR, Benelux, PL and more) and get the legal entity from each site's legal notice: legal name, legal form, address, VAT ID and register number (HRB, FN, CHE, Companies House, SIREN, KvK, KRS). Paid per result, free Apify credit for tests. |
+
 
 
 
@@ -2866,6 +3161,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | Link | Description |
 | --- | --- |
 | [GlimpseHG](http://glimpsehq.io) | View active Ads in Google, Linkedin and Meta (Facebook) for target domain. Free. |
+| [Adspy](https://adspy.sh) | (PAID, from $19/month) Hosted MCP server for Claude and Codex: search brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts, with first-seen dates and counts. |
 
 
 ### [](#bank-information-search)Bank information search
@@ -2884,6 +3180,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [WIPO.int](https://www3.wipo.int/branddb/en/) | Global Brands Database (46,020,000 records) |
 | [TMDN Design View](https://www.tmdn.org/tmdsview-web/) | Search 17 684 046 products designs across the European Union and beyond |
 | [TESS](https://tmsearch.uspto.gov/bin/gate.exe?f=login&p_lang=english&p_d=trmk) | Search engine for #USA trademarks |
+| [BrandShield](https://brand.shipbastion.com/) | 100% free, no-signup brand & domain OSINT checker: screens 78+ TLDs via live IANA RDAP alongside live USPTO trademark records (Class 009/042), App Store / Play Store name collisions, and aftermarket parking detection (plus open-source MIT CLI). |
 
 ### [](#tendershipment-information-search)Tender/shipment information search
 
@@ -2896,6 +3193,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Barcodepedia](https://barcodepedia.com/) | Free product encyclopedia by barcode: brand owner, licensee and GS1 registrant behind a product, every fact cited |
 | [UK Find a Tender (Apify)](https://apify.com/publicrecords/uk-find-a-tender-scraper) | UK government tenders from Find a Tender and Contracts Finder with buyer, value, deadline and source link. Runs on Apify. |
 | [TED EU Tenders (Apify)](https://apify.com/publicrecords/eu-ted-notices-scraper) | EU procurement notices from TED (Tenders Electronic Daily) with buyer, CPV code, value, deadline and source link. Runs on Apify. |
+| [EU Grants Scraper (Apify)](https://apify.com/tinyrex/eu-grants-scraper) | Open and forthcoming EU funding calls from the official Funding & Tenders Portal (Horizon Europe, Digital Europe, LIFE, Erasmus+, cascade funding): status, deadlines, budgets and a portal link. Runs on Apify. |
 
 ### [](#amazon)Amazon
 
@@ -2944,71 +3242,8 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Wideband shortware radio receiver map](http://rx.linkfanel.net/) | Online map of shortwave radio receivers available for listening in your browser at the moment. |
 | [IPTV org](https://iptv-org.github.io/) | Search by 28 813 IP television channels in 196 countries. Get detailed information about channel in HTML/JSON (sometimes with link to livestream). |
 | [TV News Archive](http://archive.org/details/tv) | An archive of 2,976,000 videos dating back to 2009, searchable by keywords in captions, with fact-checks and special collections. |
+| [Broadcast Atlas](https://broadcastatlas.com/) | Free directory of about 8,000 live TV channels and 30,000 radio stations from about 220 countries. Filter by country, language and category; each channel links straight to the broadcaster's own public stream. |
 
-
-
-
-### [](#tools-collectionstoolkits)Tools collections/toolkits
-
-| Link | Description |
-| --- | --- |
-| [Vortimo](https://find.osint-tool.com/) | An online tool for quickly searching hundreds of different sources and then processing the information found. As an entry point you can use email, domain, hash, phone number, image and more. Now rebrended as Ubikron. |
-| [Osint Search Tools](https://osint.hopain.cyou/index.html) | Several hundred links for quick search in Social Media, Communties, Maps, Documents Search Engines, Maps, Pastes... |
-| [Scrummage](https://github.com/matamorphosis/Scrummage) | Ultimate OSINT and Threat Hunting Framework |
-| [Mr.Holmes](https://github.com/Lucksi/Mr.Holmes) | osint toolkit for gathering information about domains, phone numbers and social media accounts |
-| [SEMID osint framework](https://github.com/Himatric/SEMID) | Search user info in Tiktok, Playstation, Discord, Doxbin,Twitter, Github |
-| [NAZAR](https://github.com/MR-NULL666/NAZAR) | universal Osint Toolkit |
-| [E4GL30S1NT](https://github.com/C0MPL3XDEV/E4GL30S1NT) | ShellScript toolkit for #osint (12 tools) |
-| [Recon Spider](https://github.com/bhavsec/reconspider) | Advanced Open Source Intelligence (#OSINT) Framework for scanning IP Address, Emails, Websites, Organizations |
-| [Hunt Osint Framework](https://nitinpandey.in/ihunt/) | Dozens of online tools for different stages of #osint investigations |
-| [GoMapEnum](https://github.com/nodauf/GoMapEnum) | Gather emails on Linkedin (via Linkedin and via Google) + User enumeration and password bruteforce on Azure, ADFS, OWA, O365 (this part seems to be still in development) |
-| [ExtendClass](https://extendsclass.com/) | One of my favorite sites for #automating various routine tasks. Among the many analogues, it stands out for its quality of work and variety of functions (view pic). |
-| [FoxyRecon](https://addons.mozilla.org/ru/firefox/addon/foxyrecon/) | 44 osint tools in one add-on for #Firefox |
-| [S.I.G.I.T.](https://github.com/termuxhackers-id/SIGIT) | Simple information gathering toolkit |
-| [GVNG Search](https://github.com/ByDog3r/GvngSearch) | Command line toolkit for gathering information about person (nickname search, validate email, geolocate ip) and domain (traceroute, dns lookup, tcp port scan etc). |
-| [Owasp Maryam](https://github.com/saeeddhqan/Maryam) | modular open-source framework based on OSINT and data gathering |
-| [Ghoulbond](https://github.com/hitesh22rana/ghoulbond) | Just another all-in-one command line toolkit for gathering information about system (technical characteristics, internet speed, IP/Mac address, port scanner)+some features for nickname and phone number #osint. |
-| [Metabigoor](https://github.com/j3ssie/metabigor) | Simple and fast #osint framework |
-| [Geekflare Tools](https://gf.dev/toolbox) | 39 online free tools for website testing |
-| [Oryon OSINT query tool](https://docs.google.com/spreadsheets/d/1_x3PXGOahhKT3-ePaWhb3hM1dVxjmBvsVlw6D6lilTQ/edit#gid=1116439221) | Construct investigations links in Google Sheet |
-| [Discover](https://github.com/leebaird/discover) | Custom bash scripts used to automate various penetration testing tasks including recon, scanning, parsing and listeners with metasploit (16 tools in one) |
-| [one-plus.github.io/DocumentSearch](https://one-plus.github.io/DocumentSearch) | Document Search osint Toolkit |
-| [Telegram HowToFindBot](https://t.me/HowToFindBot) |     |
-| [Harpoon](https://github.com/Te-k/harpoon) |     |
-| [ResearchBuzz](https://researchbuzz.github.io/) | Google Sinker Search queries constructor (view pic), Google News Search queries constructor, Quick twitter account historical navigation in http://archive.org, Blogspace Time Machine and more tools |
-| [Profounder](https://github.com/d8rkmind/Profounder) | searching users by nickname and scrapping url's from website |
-| [Moriarty Project](https://github.com/AzizKpln/Moriarty-Project) |     |
-| [Osintcombine Tools](https://osintcombine.tools/) |     |
-| [OSINT-SAN](https://github.com/Bafomet666/OSINT-SAN) |     |
-| [Mihari](https://github.com/ninoseki/mihari) |     |
-| [One Plus OSINT Toolkit](https://one-plus.github.io/Instagram) |     |
-| [Vichiti](https://github.com/umair9747/vichiti) |     |
-| [Sarenka](https://github.com/pawlaczyk/sarenka) |     |
-| [Vedbex.com](https://www.vedbex.com/tools/home) |     |
-| [Synapsint.com](https://synapsint.com/) |     |
-| [Ashok](https://github.com/ankitdobhal/Ashok) | Swiff knife for #osint |
-| [IVRE](https://github.com/ivre/ivre) | framework for network recon |
-| [SEARCH Investigative and Forensic Toolbar](https://chrome.google.com/webstore/detail/search-investigative-and/idgjbdfnngdcenpahfalcamfmcjdfbcj/related) | extension with quick access to dozens of online tools for osint, forensics and othef investigations goals. |
-| [Tenssens](https://github.com/thenurhabib/tenssens) | osint framework |
-| [Collector](https://github.com/galihap76/collector) | Universal Osint Toolkit |
-| [Randomtools](https://randomtools.io/) | Several dozen online tools for a variety of purposes. Including to facilitate gathering information on #Facebook, #Twitter, #YouTube, #Instagram |
-| [Infooze](https://github.com/devXprite/infoooze) | User Recon, Mail Finder, Whois/IP/DNS/headers lookup, InstaRecon, Git Recon, Exif Metadata |
-| [ThreatPinch Lookup](https://chrome.google.com/webstore/detail/threatpinch-lookup/ljdgplocfnmnofbhpkjclbefmjoikgke/related) | Helps speed up security investigations by automatically providing relevant information upon hovering over any IPv4 address, MD5 hash, SHA2 hash, and CVE title. It's designed to be completely customizable and work with any rest API(c) |
-| [Osint tool](https://osint-tool.com/) | A universal online tool for searching various services and APIs with more than a dozen different inputs (phone number, email, website address, domain, etc.). |
-| [Hackers toolkit](https://chrome.google.com/webstore/detail/hackers-toolkit/iebkeiopbbfnmieadmojmocohdmaghmb/related) | An extension for quick access to dozens of tools for decoding/encoding strings as well as generating queries for popular types of web attacks (#SQLi,#LFI,#XSS). |
-| [BOTSTER](https://botster.io/bots) | A huge collection of bots for gathering, monitoring, analysing and validating data from Instagram, Twitter, Google, Amazon, Linkedin, Shopify and other services. |
-| [Magnifier](https://github.com/TheEyeOfCyber/Magnifier) | #osint #python toolkit. 15 scripts in one: - subdomain finder; - website emails collector; - zone transfer; - reverse IP lookup; and much more. |
-| [Wannabe1337 Toolkit](https://wannabe1337.xyz/) | This site has dozens of free online tools (many of which will be useful for #osint): - website and network info gathering tools; - code, text and image processing tools; - IPFS and Fraud tools; - Discord and Bitcoin tools. |
-| [BazzellPy](https://github.com/dmw94/bazzellpy) | Unofficial(!) #Python library for automation work with IntelTechniques Search Tools https://inteltechniques.com/tools/ |
-| [BBOT](https://github.com/blacklanternsecurity/bbot) | Toolkit of 51 modules (for collecting domain/IP information - cookie_brute, wappalyzer, sslcert, leakix, urlscan, wayback (full list in the picture) |
-| [SLASH](https://github.com/theahmadov/slash) | Universal #cli search tool. Search email or username across social media, forums, Pastebin leaks, Github commits and more. |
-| [How to verify?](https://www.howtoverify.info/) | Visual fact checking mind maps for verification video, audio, source, text. Detailed workflows descriptions with tools, tips and tricks. |
-| [Cyclect](https://www.godaddy.com/forsale/cyclect.io?utm_source=TDFS_BINNS&utm_medium=BINNS&utm_campaign=TDFS_BINNS&traffic_type=TDFS_BINNS&traffic_id=binns&) | Ultimate OSINT Search Engine + list of 281+ tools for information gathering about": IP Adress, Social Media Account, Email, Phone, Domain, Person, Venicle and more. |
-| [ShrewdEye](https://shrewdeye.app/) | Online versions of popular command line #osint tools: Amass, SubFinder, AssetFinder, GAU, DNSX |
-| [OSINT Toolkit](https://github.com/dev-lu/osint_toolkit) | Self-hosted web app (one minute Docker installation) for gathering information about IPs, Domains, URLs, Emails, Hashes, CVEs and more. |
-| [OSINTTracker](https://app.osintracker.com/) | A simple and free online tool to visualize investigations and collect data about different entry points (domains, email addresses, crypto wallet numbers) using hundreds of different online services. |
-| [Analytics research tools](https://analystresearchtools.com) | Online #osint tools: People Search (USAðºð¸ and International), Email Search, Phone Number Searchðºð¸, Username Permutator, Email Permutator, Vehicle License Plate Searchðºð¸, Vehicle,VIN No. Searchðºð¸, Facebook User/Page/Posts Search |
-| [The OSINT Vault](https://theosintvault.io) | Free, browser-native tools, query generators, and structured discovery engines. |
 
 
 ### [](#databases-and-data-analyzes)Databases and data analyzes
@@ -3018,8 +3253,8 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Cronodump](https://github.com/alephdata/cronodump) | When searching for information about citizens of Ukraine, Russia and other CIS countries, often have to deal with leaked databases for the Cronos program (used in government organizations). This simple utility generates Cronos files in CSV. |
 | [Jsonvisio](https://jsonvisio.com/) | Well-made JSON file renderer. Allows you to quickly understand the structure of even the most complex #JSON files. |
 | [1C Database Converter](https://github.com/soxoj/1c-database-converter) | 1C is a very popular program in CIS countries for storing data in enterprises (accounting, document management, etc.). This tool allows you to convert 1C files into CSV files. |
-| [Insight Jini](https://insightjini.com/) | Extreme quick, extreme simple and free online tool for data visalization and analysis |
-| [DIAGRAMIFY](https://diagramify.agiliq.com/) | generates flow charts from the text description. Branching and backtracking are supported  |
+| [Insight Jini](https://insightjini.com/) | Extreme quick, extreme simple and free online tool for data visalization and analysis. |
+| [DIAGRAMIFY](https://diagramify.agiliq.com/) | Generates flow charts from the text description. Branching and backtracking are supported/  |
 | [OBSIDIAN CLI](https://github.com/Yakitrak/obsidian-cli) | Very simple #go tool that let to interact with the Obsidian using the terminal. Open, search, create and edit files. Can be combined with any other #cli #osint tools to automate your workflow. |
 
 ### [](#online-os-emulators)Online OS Emulators
@@ -3054,37 +3289,117 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Falcon Arch Linux](https://sourceforge.net/projects/falcon-archlinux/) |     |
 | [AttifyOS](https://github.com/adi0x90/attifyos) | Linux distro for pentesting IoT devices. |
 
+
+
+### [](#tools-collectionstoolkits)Tools collections/toolkits
+
+#### Chrome extensions
+
+| Link | Description |
+| --- | --- |
+| [Vortimo](https://find.osint-tool.com/) | An online tool for quickly searching hundreds of different sources and then processing the information found. As an entry point you can use email, domain, hash, phone number, image and more. Now rebrended as Ubikron. |
+| [FoxyRecon](https://addons.mozilla.org/ru/firefox/addon/foxyrecon/) | 44 osint tools in one add-on for #Firefox. |
+| [SEARCH Investigative and Forensic Toolbar](https://chrome.google.com/webstore/detail/search-investigative-and/idgjbdfnngdcenpahfalcamfmcjdfbcj/related) | Extension with quick access to dozens of online tools for osint, forensics and othef investigations goals. |
+| [ThreatPinch Lookup](https://chrome.google.com/webstore/detail/threatpinch-lookup/ljdgplocfnmnofbhpkjclbefmjoikgke/related) | Helps speed up security investigations by automatically providing relevant information upon hovering over any IPv4 address, MD5 hash, SHA2 hash, and CVE title. It's designed to be completely customizable and work with any rest API(c) |
+| [Hackers toolkit](https://chrome.google.com/webstore/detail/hackers-toolkit/iebkeiopbbfnmieadmojmocohdmaghmb/related) | An extension for quick access to dozens of tools for decoding/encoding strings as well as generating queries for popular types of web attacks (#SQLi,#LFI,#XSS). |
+
+
+#### Collections/online toolkits
+
+| Link | Description |
+| --- | --- |
+| [OSINT Navigator](https://navigator.indicator.media/) | Tools directory with AI assistant: describe what you're investigating and we'll recommend the best OSINT tools from over 11,000 tools. Try being specific — mention the platform, data type, or technique you need. |
+| [Telegram HowToFindBot](https://t.me/HowToFindBot) |     |
+| [Osint Search Tools](https://osint.hopain.cyou/index.html) | Several hundred links for quick search in Social Media, Communties, Maps, Documents Search Engines, Maps, Pastes. |
+| [Hunt Osint Framework](https://nitinpandey.in/ihunt/) | Dozens of online tools for different stages of #osint investigations. |
+| [Geekflare Tools](https://gf.dev/toolbox) | 39 online free tools for website testing |
+| [Oryon OSINT query tool](https://docs.google.com/spreadsheets/d/1_x3PXGOahhKT3-ePaWhb3hM1dVxjmBvsVlw6D6lilTQ/edit#gid=1116439221) | Construct investigations links in Google Sheet |
+| [Osintcombine Tools](https://osintcombine.tools/) |     |
+| [One Plus OSINT Toolkit](https://one-plus.github.io/) |     |
+| [Vedbex.com](https://www.vedbex.com/tools/home) |     |
+| [Synapsint.com](https://synapsint.com/) |     |
+| [Randomtools](https://randomtools.io/) | Several dozen online tools for a variety of purposes. Including to facilitate gathering information on #Facebook, #Twitter, #YouTube, #Instagram. |
+| [Osint tool](https://osint-tool.com/) | A universal online tool for searching various services and APIs with more than a dozen different inputs (phone number, email, website address, domain, etc.). |
+| [BOTSTER](https://botster.io/bots) | A huge collection of bots for gathering, monitoring, analysing and validating data from Instagram, Twitter, Google, Amazon, Linkedin, Shopify and other services. |
+| [Wannabe1337 Toolkit](https://wannabe1337.xyz/) | This site has dozens of free online tools (many of which will be useful for #osint): - website and network info gathering tools; - code, text and image processing tools; - IPFS and Fraud tools; - Discord and Bitcoin tools. |
+| [How to verify?](https://www.howtoverify.info/) | Visual fact checking mind maps for verification video, audio, source, text. Detailed workflows descriptions with tools, tips and tricks. |
+| [Cyclect](https://www.godaddy.com/forsale/cyclect.io?utm_source=TDFS_BINNS&utm_medium=BINNS&utm_campaign=TDFS_BINNS&traffic_type=TDFS_BINNS&traffic_id=binns&) | Ultimate OSINT Search Engine + list of 281+ tools for information gathering about": IP Adress, Social Media Account, Email, Phone, Domain, Person, Venicle and more. |
+| [ShrewdEye](https://shrewdeye.app/) | Online versions of popular command line #osint tools: Amass, SubFinder, AssetFinder, GAU, DNSX |
+| [OSINT Toolkit](https://github.com/dev-lu/osint_toolkit) | Self-hosted web app (one minute Docker installation) for gathering information about IPs, Domains, URLs, Emails, Hashes, CVEs and more. |
+| [OSINTTracker](https://app.osintracker.com/) | A simple and free online tool to visualize investigations and collect data about different entry points (domains, email addresses, crypto wallet numbers) using hundreds of different online services. |
+| [Analytics research tools](https://analystresearchtools.com) | Online #osint tools: People Search (USA and International), Email Search, Phone Number Search, Username Permutator, Email Permutator, Vehicle License Plate Search, Vehicle,VIN No. Search, Facebook User/Page/Posts Search. |
+| [The OSINT Vault](https://theosintvault.io) | Free, browser-native tools, query generators, and structured discovery engines. |
+| [Sentinelle Pulse OSINT Copilot](https://copilot.sentinellepulse.com) | French-language OSINT directory: 1268 tools in 34 categories, every link checked and dead ones deleted rather than flagged as inactive. Also includes official sources for the 101 French departments (prefecture and local authority), 21 task-based guides, a glossary, and an English version. |
+| [OSINTario](https://osintario.github.io) | Free, curated directory of 220+ verified OSINT tools in Spanish, English and Portuguese (status, licence, sign-up/paid flags), plus Multi-OSINT Lite: browser-only lookups for domain, IP, username, email and image metadata. |
+
+
+#### Command line toolkits
+
+| Link | Description |
+| --- | --- |
+| [OSINTHunter](https://github.com/letox4/osinthunter) | The ultimate OSINT toolkit: investigation graph, confidence scoring, alias families, map, timeline and reports. 49 modules, 400+ sites, no API keys required. |
+| [Scrummage](https://github.com/matamorphosis/Scrummage) | Ultimate OSINT and Threat Hunting Framework. |
+| [Mr.Holmes](https://github.com/Lucksi/Mr.Holmes) | Osint toolkit for gathering information about domains, phone numbers and social media accounts. |
+| [SEMID osint framework](https://github.com/Himatric/SEMID) | Search user info in Tiktok, Playstation, Discord, Doxbin,Twitter, Github. |
+| [NAZAR](https://github.com/MR-NULL666/NAZAR) | Universal Osint Toolki.  |
+| [E4GL30S1NT](https://github.com/C0MPL3XDEV/E4GL30S1NT) | ShellScript toolkit for #osint (12 tools). |
+| [Recon Spider](https://github.com/bhavsec/reconspider) | Advanced Open Source Intelligence (#OSINT) Framework for scanning IP Address, Emails, Websites, Organizations. |
+| [S.I.G.I.T.](https://github.com/termuxhackers-id/SIGIT) | Simple information gathering toolkit |
+| [GVNG Search](https://github.com/ByDog3r/GvngSearch) | Command line toolkit for gathering information about person (nickname search, validate email, geolocate ip) and domain (traceroute, dns lookup, tcp port scan etc). |
+| [Owasp Maryam](https://github.com/saeeddhqan/Maryam) | modular open-source framework based on OSINT and data gathering |
+| [Ghoulbond](https://github.com/hitesh22rana/ghoulbond) | Just another all-in-one command line toolkit for gathering information about system (technical characteristics, internet speed, IP/Mac address, port scanner)+some features for nickname and phone number #osint. |
+| [Metabigoor](https://github.com/j3ssie/metabigor) | Simple and fast #osint framework |
+| [Discover](https://github.com/leebaird/discover) | Custom bash scripts used to automate various penetration testing tasks including recon, scanning, parsing and listeners with metasploit (16 tools in one) |
+| [Harpoon](https://github.com/Te-k/harpoon) |     |
+| [Profounder](https://github.com/d8rkmind/Profounder) | searching users by nickname and scrapping url's from website |
+| [Moriarty Project](https://github.com/AzizKpln/Moriarty-Project) |     |
+| [OSINT-SAN](https://github.com/Bafomet666/OSINT-SAN) |     |
+| [Mihari](https://github.com/ninoseki/mihari) |     |
+| [Vichiti](https://github.com/umair9747/vichiti) |     |
+| [Sarenka](https://github.com/pawlaczyk/sarenka) |     |
+| [Ashok](https://github.com/ankitdobhal/Ashok) | Swiff knife for #osint. |
+| [IVRE](https://github.com/ivre/ivre) | framework for network recon. |
+| [Tenssens](https://github.com/thenurhabib/tenssens) | Osint framework. |
+| [Collector](https://github.com/galihap76/collector) | Universal Osint Toolkit. |
+| [Infooze](https://github.com/devXprite/infoooze) | User Recon, Mail Finder, Whois/IP/DNS/headers lookup, InstaRecon, Git Recon, Exif Metadata. |
+| [Magnifier](https://github.com/TheEyeOfCyber/Magnifier) | #osint #python toolkit. 15 scripts in one: - subdomain finder; - website emails collector; - zone transfer; - reverse IP lookup; and much more. |
+| [BazzellPy](https://github.com/dmw94/bazzellpy) | Unofficial(!) #Python library for automation work with IntelTechniques Search Tools https://inteltechniques.com/tools/ |
+| [BBOT](https://github.com/blacklanternsecurity/bbot) | Toolkit of 51 modules (for collecting domain/IP information - cookie_brute, wappalyzer, sslcert, leakix, urlscan, wayback (full list in the picture) |
+| [SLASH](https://github.com/theahmadov/slash) | Universal #cli search tool. Search email or username across social media, forums, Pastebin leaks, Github commits and more. |
+
+
+
 ### [](#my-projects)My Projects
 
 
 | Link | Description |
 | --- | --- |
 | [Python OSINT automation examples](https://github.com/cipher387/Python-osint-automation-examples) | In this repository, I will collect quick and simple code examples that use Python to automate various #osint tasks.  |
-| [Worldwide OSINT Tools Map](https://cipher387.github.io/osintmap/) |     |
-| [Quick hashtags and keywords search](https://cipher387.github.io/hashtags_and_keywords_social_media_quick_search/) |     |
-| [Quick geolocation search](https://cipher387.github.io/quickgeolocationsearch/) |     |
-| [Phone Number Search Constructor](https://cipher387.github.io/phonenumberqueryconstructor/) |     |
-| [Domain Investigation Toolbox](https://cipher387.github.io/domain_investigation_toolbox/) |     |
-| [IP adress Investigation Toolbox](https://cipher387.github.io/domain_investigation_toolbox/ip.html) |     |
-| [Quick Cache and Archive search](https://cipher387.github.io/quickcacheandarchivesearch/) |     |
-| [Grep for OSINT](https://github.com/cipher387/grep_for_osint) | Set of very simple shell scripts that will help you quickly analyze a text or a folder with files for data useful for investigation (phone numbers, bank card numbers, URLs, emails |
-| [5 Google Custom Search Engine for search 48 pastebin sites](https://cipher387.github.io/pastebinsearchengines/) |     |
-| [CSE for search 20 source code hosting services](https://cipher387.github.io/code_repository_google_custom_search_engines/) |     |
-| [Dorks collections list](https://github.com/cipher387/Dorks-collections-list) | List of Github repositories and articles with list of dorks for different search engines |
-| [APIs for OSINT](https://github.com/cipher387/API-s-for-OSINT) | List of API's for gathering information about phone numbers, addresses, domains etc |
-| [Advanced Search Operators List](https://github.com/cipher387/Advanced-search-operators-list) | List of the links to the docs for different services, which explain using of advanced search operators |
-| [Code understanding tools list](https://github.com/cipher387/code-understanding-tools) | Tools for understanding other people's code |source
-| [Awesome grep](https://github.com/cipher387/awesome-grep) | List of GREP modifications and alternatives for a variety of purposes |
-| [Maltego transforms list](https://github.com/cipher387/maltego-transforms-list) | list of tools that handle different data and make it usable in Maltego |
+| [Worldwide OSINT Tools Map](https://cybdetective.com/osintmap/) |     |
+| [Quick hashtags and keywords search](https://cybdetective.com/hashtags_and_keywords_social_media_quick_search/) |     |
+| [Quick geolocation search](https://cybdetective.com/quickgeolocationsearch/) |     |
+| [Phone Number Search Constructor](https://cybdetective.com/phonenumberqueryconstructor/) |     |
+| [Domain Investigation Toolbox](https://cybdetective.com/domain_investigation_toolbox/) |     |
+| [IP adress Investigation Toolbox](https://cybdetective.com/domain_investigation_toolbox/ip.html) |     |
+| [Quick Cache and Archive search](https://cybdetective.com/quickcacheandarhivesearch.html) |     |
+| [Grep for OSINT](https://github.com/cipher387/grep_for_osint) | Set of very simple shell scripts that will help you quickly analyze a text or a folder with files for data useful for investigation (phone numbers, bank card numbers, URLs, emails. |
+| [Pastes search](https://cybdetective.com/pastebinsearchengines/) | Google Custom Search Engine for search 48 pastebin sites.   |
+| [Source code search](https://cybdetective.com/code_repository_google_custom_search_engines/) | Google Custom Search Engine for search 20 source code hosting services. |
+| [Dorks collections list](https://github.com/cipher387/Dorks-collections-list) | List of Github repositories and articles with list of dorks for different search engines. |
+| [APIs for OSINT](https://github.com/cipher387/API-s-for-OSINT) | List of API's for gathering information about phone numbers, addresses, domains etc. |
+| [Advanced Search Operators List](https://github.com/cipher387/Advanced-search-operators-list) | List of the links to the docs for different services, which explain using of advanced search operators. |
+| [Code understanding tools list](https://github.com/cipher387/code-understanding-tools) | Tools for understanding other people's code source. |
+| [Awesome grep](https://github.com/cipher387/awesome-grep) | List of GREP modifications and alternatives for a variety of purposes. |
+| [Maltego transforms list](https://github.com/cipher387/maltego-transforms-list) | List of tools that handle different data and make it usable in Maltego. |
+
 
 * * *
 
-Command line cheat sheet for this collection made by [Coordinat Cat](https://github.com/Coordinate-Cat):
+Command line cheatsheet for this collection made by [Coordinat Cat](https://github.com/Coordinate-Cat):
 
 [OSINT TOOLS CLI](https://github.com/Coordinate-Cat/OSINT-TOOLS-CLI)
 
-(Under development, In progress)
 
 * * *
 
-Thank you for following me! [@cyb_detective](https://cybdetective.com)
+Thank you for following me! [Cyber Detective Substack Newsletter](https://cybdetective.substack.com/)
