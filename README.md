@@ -1855,6 +1855,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Profundis](https://profundis.io/tools/subdomains) | Find subdomains from indexed DNS records and export the results. Free web tier; API access requires a paid plan or purchased credits. |
 | [Warnwell](https://warnwell.com/) | Bulk domain health check: SPF, DKIM, DMARC, spoofing risk, DNSSEC, expiry dates, SSL certificates and parked domains for many domains at once. Free, no signup |
 | [IPGeolocation.io](https://ipgeolocation.io/) | IP lookup API: geolocation, ASN, time zone and abuse contact, plus VPN, proxy, Tor and bot detection with a threat score. Partly free (1,000 requests a day; security data on paid plans) |
+| [IP2Location.io](https://www.ip2location.io/) | IP lookup API: geolocation, ASN and time zone, plus proxy, VPN and Tor flags on paid plans. Free plan of 50,000 queries a month, or 1,000 a day without a key. Also a [Chrome extension](https://chromewebstore.google.com/detail/ip2location/hkccjlilianihdjogdpflgmeegaomloj) |
 | [VPNDetection](https://vpndetection.io/) | Checks whether an IP is a VPN, proxy, Tor exit or hosting address, with its country and network. Free, no signup. Also a [Chrome extension](https://chromewebstore.google.com/detail/vpndetection-ip-address-l/kfljannoobgfmbcjobeionephndlnhgi) that looks up an IP you select on any page |
 | [ip-api.io ASN Lookup](https://ip-api.io/asn-lookup) | Free ASN lookup by IP address or AS number: owner, network range, announced prefixes, country and whether the range is a datacenter. Free in the browser, no signup; the JSON API needs a key |
 | [InternetData](https://internetdata.io/) | Looks up an IP's location, network and company, and whether it's Tor or a privacy relay. Free, no signup. Also a [Chrome extension](https://chromewebstore.google.com/detail/internetdata-ip-address-l/gmhignbphnhicmfpcfnbcjebkjinjdel) that looks up an IP you select on any page |
@@ -1863,6 +1864,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [IPDatum](https://www.ipdatum.com/) | Free IPv4/IPv6 geolocation, ASN, and 12-signal VPN/proxy/Tor/cloud/datacenter/relay/anycast/abuser lookup web tool and JSON API (1,000/day no signup, 50,000/day free key) |
 | [Sendfinery](https://sendfinery.com) | Checks a domain's SPF, DKIM, DMARC and MX records in one pass, follows every SPF include and counts the 10 DNS lookups SPF allows. Also reads email headers. Free, no signup |
 | [Broadcast MX Lookup](https://sendbroadcast.net/tools/free-mx-lookup) | Shows a domain's MX records in priority order with their IPs and the mailbox provider behind them, and flags records that stop mail arriving. Free, no signup |
+| [SecureXcel Lookalike Domain Finder](https://securexcel.com/tools/lookalike-domain-finder) | Generates up to 200 typo and look-alike names for a domain (missing, swapped or doubled letters, neighboring keys, rn/m-style look-alikes, other endings) and shows which are registered and which accept mail, with a WHOIS link for each. Free, no signup |
 
 
 
@@ -1903,6 +1905,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [GetDomainLists](https://getdomainlists.com/tld/?ref=awesome-cipher387) | (PAID) plain-text lists of registrable domain names and subdomains, one name per line, sold once per release. Free samples on each TLD page and free Python scripts in [getdomainlists/dataset](https://github.com/getdomainlists/dataset). |
 | [NetAPI](https://netapi.com/) | Lists of registered domains for 1,500+ TLDs with nameservers, IP, hostname and WHOIS dates, daily lists of newly registered and deleted domains, domain and reverse IP lookup, free feeds of compromised domains and IPs. API and MCP server |
 | [PendingDelete.net](https://pendingdelete.net/) | Free daily lists of domains in redemption and pending delete, with drop times confirmed by the registry for .com, .net and most extensions. WHOIS and RDAP lookups, free CSV/TXT/JSON downloads, no signup |
+| [SpecStream Open Web Authority 100K](https://github.com/Specstreamai/open-web-authority) | Free CSV and Parquet download of the 100,000 most linked commercial domains, ranked by the link graph of a 223.9M domain web index, with authority score, global rank, server platform and country for each domain. CC BY 4.0, no sign up |
 
 ### [](#website-traffic-look-up)Website traffic look up
 
