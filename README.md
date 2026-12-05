@@ -3302,7 +3302,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [SEARCH Investigative and Forensic Toolbar](https://chrome.google.com/webstore/detail/search-investigative-and/idgjbdfnngdcenpahfalcamfmcjdfbcj/related) | Extension with quick access to dozens of online tools for osint, forensics and othef investigations goals. |
 | [ThreatPinch Lookup](https://chrome.google.com/webstore/detail/threatpinch-lookup/ljdgplocfnmnofbhpkjclbefmjoikgke/related) | Helps speed up security investigations by automatically providing relevant information upon hovering over any IPv4 address, MD5 hash, SHA2 hash, and CVE title. It's designed to be completely customizable and work with any rest API(c) |
 | [Hackers toolkit](https://chrome.google.com/webstore/detail/hackers-toolkit/iebkeiopbbfnmieadmojmocohdmaghmb/related) | An extension for quick access to dozens of tools for decoding/encoding strings as well as generating queries for popular types of web attacks (#SQLi,#LFI,#XSS). |
-
+| [Max Intel](https://maxintel.org/) | Free browser-based OSINT toolkit: people, email, phone, domain, IP and threat lookups, an IOC extractor, a pivot hub and dated, sourced guides |
 
 #### Collections/online toolkits
 
