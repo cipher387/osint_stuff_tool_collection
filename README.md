@@ -2937,6 +2937,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [CardGenerator](https://cardgenerator.io/) | tool for generating valid bank card numbers (useful for registering accounts to use free trial versions or to create sock puppets) |
 | [Faker](https://github.com/joke2k/faker) | Python tool for generating fake data in different languages.  Generate addresses, city names, postal codes (you can choose the country), names, meaningless texts, etc. |
 | [Generate Data](https://generatedata.com/generator) | Free tool for generating fake data. Useful for testing scripts and applications. The result can be downloaded in CSV, JSON, XML, SQL or JavaScript (PHP, TypeScript, Python) arrays. |
+| [Donut Browser](https://donutbrowser.com/) | anti-detect browser for keeping sock puppet accounts apart: each profile has its own fingerprint, cookies and proxy or VPN; no account needed, profiles stay on your computer |
 
 
 ### [](#language-translation)Language/translation tools
