@@ -864,6 +864,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [YtGrep](https://pypi.org/project/ytgrep/) | A tool for quick text search of subtitles in YouTube videos. Supports regular expressions and searching across multiple videos. |
 | [Eightify](https://chrome.google.com/webstore/detail/eightify-ai-youtube-summa/cdcpabkolgalpgeingbdcebojebfelgb/related) | ChatGPT YouTube summary |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com) | Paste a YouTube link to get the transcript with timestamps. Export as SRT, VTT, JSON, CSV, Markdown or TXT. Also has an API. Free account with 100 credits (one-time), paid plans from $5/month |
+| [YouTube Transcript API (Plainprobe)](https://apify.com/plainprobe/youtube-transcript-ai) | Transcripts of public YouTube videos, playlists or channels as text, timestamped segments and chunks with a deep link to the second, plus video metadata. Paid per transcript on Apify ($2 per 1,000), videos without captions are free |
 
 
 #### Comments
