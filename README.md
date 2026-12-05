@@ -1862,6 +1862,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [ipvolt Proxy Checker](https://ipvolt.com/tools/proxy-checker) | Paste up to 50 HTTP, HTTPS or SOCKS5 proxies to see whether each one works, the exit IP and network type websites will see, country and city from two geolocation databases, ASN, IPv6, latency, and headers that reveal your own IP (Via, X-Forwarded-For). Free |
 | [IPDatum](https://www.ipdatum.com/) | Free IPv4/IPv6 geolocation, ASN, and 12-signal VPN/proxy/Tor/cloud/datacenter/relay/anycast/abuser lookup web tool and JSON API (1,000/day no signup, 50,000/day free key) |
 | [Sendfinery](https://sendfinery.com) | Checks a domain's SPF, DKIM, DMARC and MX records in one pass, follows every SPF include and counts the 10 DNS lookups SPF allows. Also reads email headers. Free, no signup |
+| [SecureXcel Lookalike Domain Finder](https://securexcel.com/tools/lookalike-domain-finder) | Generates up to 200 typo and look-alike names for a domain (missing, swapped or doubled letters, neighboring keys, rn/m-style look-alikes, other endings) and shows which are registered and which accept mail, with a WHOIS link for each. Free, no signup |
 
 
 
