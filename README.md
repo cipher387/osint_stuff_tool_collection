@@ -2239,6 +2239,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Photo Location Checker](https://freegpsmapcamera.com/tools/photo-location-checker) | Shows whether a photo holds GPS data: coordinates in decimal and DMS, altitude, camera facing, date taken and camera model, with links to the spot in Google Maps and OpenStreetMap. Reads JPEG, HEIC, PNG, WebP, AVIF and TIFF in the browser; nothing is uploaded, no account. |
 | [Destiny Watermark & C2PA Inspector](https://nandai.org/tools/watermark-inspector) | Free in-browser binary inspector for PNG (caBX, iTXt, eXIf, CRC-32), JPEG (APP11 JUMBF C2PA, APP1), and WebP RIFF EXIF/XMP headers plus invisible ZWSP/Plane-14 watermarks. Nothing is uploaded, no account. |
 | [myonlineimages.top EXIF & Metadata Cleaner](https://myonlineimages.top/tools/remove-image-metadata/) | Free browser-local EXIF, GPS, camera, and lens metadata viewer and scrubber (alongside WASM-EXIF, Image Data Cleaner, and Resemble.js visual diff). Runs locally in your browser; nothing is uploaded, no account required. |
+| [Apps66 Image Metadata Inspector](https://apps66.com/image-metadata-inspector) | Free browser-local binary inspector and lossless metadata stripper for JPEG, PNG, and WebP: reads EXIF, GPS coordinates, XMP, IPTC, ICC, ComfyUI/Stable Diffusion AI prompts, and C2PA markers locally with zero uploads and no account. Open-source MIT engine ([repo](https://github.com/PeakProductivity/image-metadata-inspector-core)). |
 
 ### [](#face-recognition-and-search)Face recognition and detection
 
