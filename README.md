@@ -231,9 +231,6 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | 🪦  [COPERNIX](https://copernix.io/) | Worldwide map of geolocated Wikipedia articles. It's possible to enter the name of a locality to see articles about local streets or attractions. |
 | 🌐  [WikiNearby](https://wikinearby.toolforge.org/?lang=en&q=55.333056%2C+27.248889) | Enter geographic coordinates, language, and get a list of Wikipedia articles about streets, towns, stations and other notable places nearby. |
 | 🔧  [Huntel.io](https://www.huntintel.io/) | get a list of links to Facebook/Instagram locations linked to geographic coordinates |
-| 🌐  [Tgpages Atlas](https://tgpages.com/atlas/map/) | Map of 1 million Telegram channels, based on an analysis of more than 200 million posts. Help to find similar channels. |
-
-
 
 
 ### [](#nature)Nature
