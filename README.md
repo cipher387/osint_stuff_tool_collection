@@ -3157,6 +3157,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [AtlasForgeX](https://atlasforgex.com) | desktop tool that reads official national company registers live (18 countries live, data for 90+) to find newly registered and low-visibility companies |
 | [LEI search](https://search.gleif.org/#/search/) | can help find "who owned by" or "who owns" |
 | [openownership.org](http://openownership.org) | Wordwide beneficial ownership data. |
+| [openregistry](http://openregistry.sophymarine.com) | live company records in 90+ jurisdictions. |
 | [opensanctions.org](https://opensanctions.org) | Open source data on sanctioned people and companies in various countries from 35 (!) different sources. |
 | [Oec World](https://oec.world/) | A tool for detailed analysis of international trade. It will show clearly which country sells which products, to which countries these products are sold and in what trade value (in $) |
 | [Skymem](https://skymem.info/) | A free tool to search for employees' emails by company domain. Partially free (only 25 emails can be viewed) |
