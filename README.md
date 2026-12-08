@@ -1695,6 +1695,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [ASSAY](https://d09r.github.io/assay-url-inspection-tools/) | URL inspection toolkit: live web requests monitor, subdomains/connected domains, scam, phishing, malware detection, WHOIS, Geo IP, SafeFrame view and more. |
 | [Monolith](https://github.com/Y2Z/monolith) | A Rust tool for saving a web page along with its associated JavaScript, CSS, images, and other files. |
 | [List & Table Scraper](https://chromewebstore.google.com/detail/list-table-web-scraper-ex/jikilncomjfjaphhffkghehnackohggf) | Browser extension (Chrome, also on Firefox: https://addons.mozilla.org/firefox/addon/list-table-scraper/) that finds the table or list on a page and exports it to CSV, Excel or JSON. Follows Next pages: 3 free, up to 500 with Pro. |
+| [Torch Proxies](https://www.torchproxies.com/?utm_source=github-375081980&utm_medium=directory&utm_campaign=listings) | Residential and ISP proxies built for small teams. |
 
 
 
