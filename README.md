@@ -2990,6 +2990,12 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [](https://github.com/spyboy-productions/Valid8Proxy) |  Retrieve proxies from popular proxy sources, officiently validate proxies, save the list of validated proxies to a file |
 | [pyWhat](https://github.com/bee-san/pyWhat) | A customizable Python tool for identifying and classifying text patterns in files, including PCAP files. |
 | [ExtendClass](https://extendsclass.com/) | One of my favorite sites for #automating various routine tasks. Among the many analogues, it stands out for its quality of work and variety of functions (view pic). |
+| [HProxy Online Proxy Checker](https://hproxy.com/proxy-checker-online) | Paste up to 100,000 HTTP, SOCKS4 or SOCKS5 proxies and see which ones work, with speed, anonymity, country and network for each. Free, no signup |
+
+
+
+
+
 
 ### [](#visualization-tools)Visualization tools
 
