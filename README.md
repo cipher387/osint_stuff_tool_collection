@@ -3011,6 +3011,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [TRACEZ](https://tracez.no-do.dev/) | OSINT investigation platform: 32 open sources feed an entity graph you can expand with AI, monitors keep watching for changes, and evidence is signed with Ed25519 so anyone can verify it without an account. Free plan, paid plans from 19 EUR/month. |
 | [Predicta Graph](http://predictagraph.com) | Online tool for visualizing investigations: 278 types of nodes Import from JSON Export to JSON/PNG Timelines Investigation logs (!) Partly free. |
 | [MyMapAI](http://mymap.ai) | An online tool for drawing very beautiful Mind Maps, with a simple interface and flexible settings. Free drawing, free high quality export to png/jpeg, partly free AI text generation. |
+| [Kineviz](https://kineviz.com/investigations) | Browser-based graph analytics tool for link analysis (formerly GraphXR). Put a name, email or phone number on the canvas, load CSV or JSON files, database tables or API data, and follow the connections with path finding, centrality, and time and map views. Free plan for non-production use; Pro is $36 a month. |
 
 
 
