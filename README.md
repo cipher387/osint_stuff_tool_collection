@@ -2906,6 +2906,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Breach House](https://breach.house/) | Free, open search over ransomware leaks, stealer logs, traditional breaches and leads, by company, domain or email. |
 | [OffSeq Breach](https://breach.offseq.com/) | Search a company domain or an email address across leaked datasets, forums, Telegram channels and marketplaces. Masked results with source and date are free without an account; monitoring, unmasking and an API are paid. |
 | [TraceFind](https://tracefind.info/search) | One search box for emails, usernames, phone numbers, domains, IPs and crypto wallets with data breach checks; also has an API and an MCP server for AI assistants. |
+| [Proofile](https://proofile.ai/pro) | Entity-locked public-data person, @handle, and email lookup that cross-checks Instagram, TikTok, LinkedIn, X, GitHub, Reddit, Gravatar, corporate registries, and live web sources into a structured 12-section dossier with a social circle graph and PDF print export. Free live search and preview without signup; paid unlocks from $1.99 7-day pass, $4.99 single dossier, $29 10-pack, or $39/mo Pro. |
 
 
 
