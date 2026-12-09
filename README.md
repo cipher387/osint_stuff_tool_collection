@@ -1887,7 +1887,9 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Sendfinery](https://sendfinery.com) | Checks a domain's SPF, DKIM, DMARC and MX records in one pass, follows every SPF include and counts the 10 DNS lookups SPF allows. Also reads email headers. Free, no signup |
 | [Broadcast MX Lookup](https://sendbroadcast.net/tools/free-mx-lookup) | Shows a domain's MX records in priority order with their IPs and the mailbox provider behind them, and flags records that stop mail arriving. Free, no signup |
 | [SecureXcel Lookalike Domain Finder](https://securexcel.com/tools/lookalike-domain-finder) | Generates up to 200 typo and look-alike names for a domain (missing, swapped or doubled letters, neighboring keys, rn/m-style look-alikes, other endings) and shows which are registered and which accept mail, with a WHOIS link for each. Free, no signup |
+| [HProxy Online Proxy Checker](https://hproxy.com/proxy-checker-online) | Paste up to 100,000 HTTP, SOCKS4 or SOCKS5 proxies and see which ones work, with speed, anonymity, country and network for each. Free, no signup |
 | [BuyerNova DNS & Email Health Checker](https://buyernova.com/tools/domain-health-checker) | Queries MX, SPF, DMARC, and 7 common DKIM selectors in parallel over Cloudflare DNS-over-HTTPS, scoring domain authentication readiness from 0 to 100 with copy-paste DNS fix syntax. Free, no signup |
+
 
 
 
