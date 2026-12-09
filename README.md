@@ -582,6 +582,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Maps Link Converter](https://maps.xuedo.ng/) | Free, open source online tool that converts a Google Maps link into the same place, pin, search or route in Apple Maps, and back. The open source JavaScript library and iPhone shortcut also expand maps.app.goo.gl short links. |
 | [Bellingcat Filename Finder](https://chromewebstore.google.com/detail/bellingcat-filename-finde/fdhodjpkigpaachejkipcghppfnnfdmp) | Extension that shows the filenames of Google Maps photos. Sometimes they allow to find out the exact date of the photo, and sometimes other details like the user's name or phone model. |
 | [Google Earth Web Historical View](http://earth.google.com/web/) | Google has updated the web version of Google Earth and now there you can look at satellite images of a particular place in different years. Data from 1985. |
+| [TracePoint](https://kluter.github.io/TracePoint/) | Find where a photo was taken by ray intersection: match objects in the photo to the map, bearings cross at the camera position. Runs in the browser, no uploads. |
+| [ShadowFinder Web](https://kluter.github.io/ShadowFinder-Web/) | Measure an object and its shadow in a photo, enter date and time, and see on the world map where the sun casts that shadow. Browser port of Bellingcat's ShadowFinder, no uploads. |
 
 
 ### [](#transport)Transport
@@ -2200,6 +2202,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Image Color Picker](https://imagecolorpicker.com/) | pick color (HEX or RGB) from image or website screenshot |
 | [Image Color Picker AI](https://imagecolorpickerai.com/) | pick color values (HEX, RGB, HSL) from uploaded images or screenshots |
 | [Find and Set Scale From Image](https://www.blocklayer.com/scale-fixereng.aspx) |     |
+| [Silicon Aperture](https://kluter.github.io/SiliconAperture/) | Measure an object's size or its distance from a single photo, using pinhole camera math with EXIF. Runs in the browser, no uploads. |
 | [Image Forensic (Ghiro Online)](http://www.imageforensic.org/) |     |
 | [compress-or-die.com/analyze](https://compress-or-die.com/analyze) | get detail information about images (exif, metatags, ICC_Profile, quantanisation tables) |
 | [isGenAI](https://isgenai.com/ai-image-detector) | Free web tool to read saved AI generation settings and prompts in supported original PNG, JPEG and WebP images, including AUTOMATIC1111 and ComfyUI workflows. Upload limit: 20 MB; editable metadata does not establish authorship. |
