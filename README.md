@@ -3367,6 +3367,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [The OSINT Vault](https://theosintvault.io) | Free, browser-native tools, query generators, and structured discovery engines. |
 | [Sentinelle Pulse OSINT Copilot](https://copilot.sentinellepulse.com) | French-language OSINT directory: 1268 tools in 34 categories, every link checked and dead ones deleted rather than flagged as inactive. Also includes official sources for the 101 French departments (prefecture and local authority), 21 task-based guides, a glossary, and an English version. |
 | [OSINTario](https://osintario.github.io) | Free, curated directory of 220+ verified OSINT tools in Spanish, English and Portuguese (status, licence, sign-up/paid flags), plus Multi-OSINT Lite: browser-only lookups for domain, IP, username, email and image metadata. |
+| [Awesome OSINT MCP Servers](https://github.com/soxoj/awesome-osint-mcp-servers) | Curated list of 140+ MCP servers that let AI agents run OSINT lookups: social media, domains, companies, threat intel and more. |
 
 
 #### Command line toolkits
