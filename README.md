@@ -1897,8 +1897,6 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 
 
-
-
 ### [](#subdomains-scanbrute)Subdomains scan/brute
 
 | Link | Description |
@@ -1936,6 +1934,21 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [NetAPI](https://netapi.com/) | Lists of registered domains for 1,500+ TLDs with nameservers, IP, hostname and WHOIS dates, daily lists of newly registered and deleted domains, domain and reverse IP lookup, free feeds of compromised domains and IPs. API and MCP server |
 | [PendingDelete.net](https://pendingdelete.net/) | Free daily lists of domains in redemption and pending delete, with drop times confirmed by the registry for .com, .net and most extensions. WHOIS and RDAP lookups, free CSV/TXT/JSON downloads, no signup |
 | [SpecStream Open Web Authority 100K](https://github.com/Specstreamai/open-web-authority) | Free CSV and Parquet download of the 100,000 most linked commercial domains, ranked by the link graph of a 223.9M domain web index, with authority score, global rank, server platform and country for each domain. CC BY 4.0, no sign up |
+
+
+
+### [](#domains-ransomware-victims)Searching for domains, victims of ransomware attacks
+
+| Link | Description |
+| --- | --- |
+| [Breach House](https://breach.house/) | 37K+ ransomware victims indexed. 11K+ in 2026. Last 7 days attacks interactive map. Last 30 days leak coverage and activity. Search attacks entries by domain, keyword or company. |
+| [RansomLook](https://www.ransomlook.io/) | "Yet another Ransomware gang tracker" (c) Group profiles, recent updates, forums and markets list + some stats. A real treasure cybercrime researchers. |
+| [Ransomware Live Search](https://www.ransomware.live/search) | Search across victims, groups & press. |
+| [SOCRadar Ransomware Intelligence](https://ransomware.socradar.io/victims) | Search victim list. |
+| [Ransomtracker](https://ransomnews.com/ransomtracker/) | A continuously updated index of ransomware leak sites: every victim listing as the operators publish it, who posted it and when. Built to make the leak-site economy visible, searchable and citable. |
+
+
+
 
 ### [](#website-traffic-look-up)Website traffic look up
 
@@ -2868,8 +2881,8 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [USA Telephone Directory Collection](https://www.loc.gov/collections/united-states-telephone-directory-collection/) | 3512 of paper "yellow" and "white" pages available for download in PDF published from 1887 to 1987 |
 | [Oldphonebook](http://www.oldphonebook.com/) | USA phonenumbers database from 1994 to 2014 |
 | [Phomber](https://github.com/s41r4j/phomber) | Get information about phone number with command line. |
-| [Numverify API](https://numverify.com/) | free api for global phone number lookup and validation |
-| [FireFly](https://github.com/Lexxrt/FireFly) | Get information about phone number using Numverify API |
+| [Numverify API](https://numverify.com/) | Free api for global phone number lookup and validation. |
+| [FireFly](https://github.com/Lexxrt/FireFly) | Get information about phone number using Numverify API. |
 | [PhoneNumber OSINT](https://github.com/spider863644/PhoneNumber-OSINT) | Simple tool for gathering basic information about phone numbers (country code, timezone, provider) |
 | [Phunter](https://github.com/N0rz3/Phunter) | Phone number #osint command line #python tool. Gather different info: operator, possible(s) location(s), line type, reputation, various scraped information, spammer or not, connect to amazon or not |
 | [BuscaPaginasBlancas](https://github.com/GeiserX/BuscaPaginasBlancas) | #python tool for automated lookups on Spanish white pages (PaginasBlancas.es) to find people's phone numbers and addresses |
