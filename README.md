@@ -3297,6 +3297,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [American Archive of Public Broadcasting](https://americanarchive.org) | Discover historic programs of publicly funded radio and television across America. Watch and listen |
 | [LiveATC](https://www.liveatc.net/) | Archive of audio recordings between pilots and dispatchers. Useful for investigating incidents and for foreign language comprehension skills (if you learn to understand pilots' conversations, you will be able to understand everything). |
 | [Wideband shortware radio receiver map](http://rx.linkfanel.net/) | Online map of shortwave radio receivers available for listening in your browser at the moment. |
+| [SkyDial](https://skydialradio.com) | Listen live to public shortwave receivers around the world from a browser or phone; no account needed. |
 | [IPTV org](https://iptv-org.github.io/) | Search by 28 813 IP television channels in 196 countries. Get detailed information about channel in HTML/JSON (sometimes with link to livestream). |
 | [TV News Archive](http://archive.org/details/tv) | An archive of 2,976,000 videos dating back to 2009, searchable by keywords in captions, with fact-checks and special collections. |
 | [Broadcast Atlas](https://broadcastatlas.com/) | Free directory of about 8,000 live TV channels and 30,000 radio stations from about 220 countries. Filter by country, language and category; each channel links straight to the broadcaster's own public stream. |
