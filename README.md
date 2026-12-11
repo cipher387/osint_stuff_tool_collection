@@ -2839,6 +2839,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | --- | --- |
 | [NAMINT](https://seintpl.github.io/NAMINT/) | Enter first, middle (or nickname) and last name, and press Go! to see possible search patterns and links (Google, Yandex, Facebook, Twitter, Linkedin and others social media) |
 | [Free Username](https://freeusername.com/) | Username search across 3,450+ sites. |
+| [MyOSINT](https://www.myosintapp.com/username-checker.html) | Freemium browser checker for auditing your own handles across public platforms. Open candidate profiles at the original source. |
 | [Digital Footprint Check](https://digitalfootprintcheck.com/checks/free-checker.html) | Similar to WhatsMyName but with options to extend search into email, phone and social handles. |
 | [Noimosiny](https://noimosiny.com/) | Find profiles in 250+ social media by nickname + extract additional data from profiles (avatars, birthdays, last seen dates. full names) |
 | [@maigret\_osint\_bot](https://t.me/maigret_osint_bot) | check accounts by username on 1500 sites. Based on maigret CLI tool |
