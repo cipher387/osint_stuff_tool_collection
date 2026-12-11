@@ -956,6 +956,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [TikTok Downloader](https://tiktokdownloader.com/) | TikTok Video Downloader |
 | [GetTikVideo](https://gettikvideo.com/tiktok-profile-picture-downloader) | full-size profile picture and the latest public videos from a profile link; downloads public videos, photo posts and stories without an account |
 | [Snaptik.app](https://snaptik.app/) | TikTok Video Downloader |
+| [Unduhku](https://unduhku.com/) | Free browser-based TikTok downloader (Indonesian UI) for public MP4 videos without watermark, photo slideshows, and original M4A audio; supports short links (vt.tiktok.com, tiktok.com/t) with no login |
 | [TikTake.net](https://tiktake.net/) | TikTok Video Downloader |
 | [Exolyt.com](https://exolyt.com/) | TikTok profile analyze |
 | [Tikbuddy](https://app.tikbuddy.com/) | TikTok profile analytics |
