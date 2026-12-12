@@ -3209,6 +3209,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [RestoSignals liquor license lookup](https://restosignals.com/liquor-license-lookup/) | Free US liquor-license search in official state records (TX, CA, NY, VA, FL, OR, CO and Chicago) by business name, owner name, address or license number: license type, status and expiry date. No sign-up. |
 | [Sirenic](https://api.sirenic.eu/en) | French and European company data from the official registers (INSEE Sirene, INPI RNE, BODACC, VIES, sanctions lists): officers, establishments, filed accounts, sanctions screening, VAT and IBAN checks. Free search by company name or SIREN without sign-up; full data through an API with a free key (150 calls a month), x402 pay per call or a remote MCP server. |
 | [Impressum Scraper (Apify)](https://apify.com/signalkin/impressum-company-data) | Enter company websites (DE, AT, CH, UK, FR, Benelux, PL and more) and get the legal entity from each site's legal notice: legal name, legal form, address, VAT ID and register number (HRB, FN, CHE, Companies House, SIREN, KvK, KRS). Paid per result, free Apify credit for tests. |
+| [Baltic Firms](https://www.balticfirms.eu/en) | search companies of Lithuania, Latvia and Estonia by name, code or VAT number; registry status, financial statements and taxes from official sources |
 
 
 
