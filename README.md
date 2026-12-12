@@ -2469,7 +2469,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Darkus](https://github.com/Lucksi/Darkus) | Python tool that uses deep/dark web searcher engines to search a specific word and give you back the link results. |
 | [DarkSherlock](https://github.com/banaxou/dark-sherlock)| Tool built to search for usernames across 40+ dark web forums. |
 | [Onioff](https://github.com/k4m4/onioff) | An onion url inspector for inspecting deep web links. |
-| [BrowserBox](https://browserbox.io/go/int-osint-stuff-collection?to=evaluate) | Commercial self-hosted remote browser isolation CLI with built-in Tor routing (`bbx tor-run`), onion service support, DLP controls, and static flipbook session recording. |
+| [BrowserBox](https://browserbox.io/go/int-osint-stuff-collection?to=evaluate) | Commercial self-hosted remote browser isolation CLI with built-in Tor routing (`bbx tor-run`), onion service support, DLP controls, and static flipbook session recording. Commercial licensing starts at $119 per seat per year; a valid license is required. |
 
 
 #### Online tools
