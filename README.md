@@ -980,6 +980,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [TikTok Email Finder](https://hicreator.ai/tools/tiktok-email-finder) | Find a creator’s business email from their TikTok profile. |
 | [TikTok Influencer Search](https://hicreator.ai/tools/tiktok-influencer-search) | Discover relevant creators with AI and detailed profile filters.  |
 | [TikTok Share Link Extractor](https://noimosiny.com/modules) | Retrieve the user shared video link(log in to run the tool). |
+| [TikTokVDL](https://tiktokvdl.com/) | Free, open-source browser tool to preview and archive individual public TikTok videos (MP4) and photo slideshows without a TikTok account, app, or extension. Resolves mobile short links (`vm`/`vt`/`lite`), passes through source CDN streams with no server-side media storage, and works in 6 languages (public posts only). |
 
 
 
@@ -1005,6 +1006,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Facebook Friend List Scraper](https://github.com/narkopolo/fb_friend_list_scraper) | Scrape names and usernames from large friend lists on Facebook, without being rate limited" |
 | [Facebook Ads Library Scraper](https://apify.com/harshmaur/facebook-ads-library-scraper) | Collect public Meta ads with ad text, media links, advertiser details and dates. Includes reach and spend where Meta discloses them. No Facebook login; paid per ad on Apify. |
 | [HiCreators Facebook Video Downloader](https://hicreator.ai/tools/facebook-video-downloader) | Paste a public Facebook link and save the clip as an MP4 — every resolution the post carries, with its file size. |
+| [PeekVoya](https://peekvoya.com/) | Browse public Facebook profiles, posts, photos, and reels without an account, and download public videos. Free to use. |
 
 
 
@@ -1793,6 +1795,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Robofinder](https://github.com/Spix0r/robofinder) | A tool to analyze the history of robots.txt. It analyzes all versions of the file from the wayback machine and displays a list of all found directories. |
 | [Shodan Spider](https://github.com/shubhamrooter/ShodanSpider) | Very simple #bash tool that automate Shodan search and save results to txt files. NOT login or API key required! |
 | [TryTheHandle](https://trythehandle.eu/) | External security scan of a website or server as seen from the Internet: TLS, HTTP security headers, DNS, SPF/DKIM/DMARC, exposed files and software versions. Report scored out of 100 with a fix for each issue, downloadable as PDF. Free; the full scan (160+ checks) requires proof of ownership of the target. |
+| [QuantaScan](https://quantashield.org/quantascan/) | External check of a domain as seen from the Internet: certificate, TLS 1.0 to 1.3, HTTPS redirect and HSTS, hybrid post-quantum key exchange (X25519MLKEM768 and two other groups, with the certificate algorithm reported separately), SPF, DKIM, DMARC, MX, DNSSEC and CAA. Plain-English findings with no overall score and a 30-day share link. Free, no signup |
 
 
 ### [](#favicon-search)Favicon search
@@ -1895,6 +1898,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [BuyerNova DNS & Email Health Checker](https://buyernova.com/tools/domain-health-checker) | Queries MX, SPF, DMARC, and 7 common DKIM selectors in parallel over Cloudflare DNS-over-HTTPS, scoring domain authentication readiness from 0 to 100 with copy-paste DNS fix syntax. Free, no signup |
 | [ActiveDNS](https://activedns.net/) | Search observed DNS data by domain or wildcard (with subdomains), IP address or CIDR range (reverse IP), or ASN, and export results as CSV. Email alerts when new records appear for a saved search. Also free monthly lists of 273M+ registrable domains across 1,200+ TLDs, a public API with Python and Go SDKs, and an MCP server. Free, no signup |
 | [IP Purity Check (tomai.uk)](https://tomai.uk/en/tools/ip-purity) | Free IP purity/risk score with proxy, VPN, Tor and datacenter detection from multiple data sources, ASN/ISP details and per-source evidence. No signup, 11 languages. |
+| [BestIPHider IP Lookup](https://bestiphider.com/ip-lookup/) | Free IP lookup for your own connection or any public IPv4/IPv6 address: country, region, city, ISP and ASN, plus RDAP registration data. Private and reserved ranges are identified instead of queried. No signup |
+
 
 
 
@@ -2818,6 +2823,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Noimosiny](https://noimosiny.com/) | Find profils in 250+ social media by email |
 | [TraceFind](https://tracefind.info/email) | Enter an email and see which of 493 sites it is registered on, its data breaches and exposed fields, the linked Google account and whether the mailbox exists. The owner is not notified. Free preview, full report paid. |
 | [Mailfacts](https://reverseemaillookuptool.com) | Enter an email and see its mail provider (MX and disposable check), known data breaches with the types of data leaked, public Gravatar profile, linked GitHub accounts and PGP keys, each with its source. Free, 3 lookups a day without signup; paid deep lookups are waitlist-only for now. |
+| [ZeroBounce Free Email Verifier](https://www.zerobounce.net/free-email-verifier) | Check whether an email address exists and can receive mail, without sending a message. Also flags disposable, catch-all, abuse and spam-trap addresses. A few free checks without an account; 100 free checks a month after signing up with a business email. |
 
 
 
