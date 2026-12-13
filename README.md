@@ -517,6 +517,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [GeoAxis](https://geoaxis.ai/) | Upload any photo. GeoAxis returns ranked locations with confidence scores and the evidence behind each one - meter-level in 2,300+ cities, no GPS or EXIF needed. |
 | [FindPicLocation](https://findpiclocation.com/en) | Location finder reads landmarks, signage, terrain and shadow to identify where a picture was taken — usually within a city block.  | 
 | [WhereMatch](https://wherematch.com/) | Estimates where a photo was taken from what is visible in it (buildings, signs, roads, vegetation, terrain), with no EXIF or GPS data needed. Returns country, city and spot with a confidence for each, the clues it used and up to three alternative places. Free while in testing, five photos a day, no account. Treat the result as a lead to verify. |
+| [Max Intel Video Location Finder](https://maxintel.org/video-location-finder.html) | Reads the signs, scenery, sound and metadata in a video, ranks likely countries with optional on-device AI guesses and links next steps. Free, runs in the browser, nothing is uploaded. |
 
 ⚠️ If you work in Law Enforcement, you can get access to the undisputed market leader in AI geolocation -  Raven (GeoSpy).
 
