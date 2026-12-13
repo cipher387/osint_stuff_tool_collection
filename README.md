@@ -1006,6 +1006,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Facebook Friend List Scraper](https://github.com/narkopolo/fb_friend_list_scraper) | Scrape names and usernames from large friend lists on Facebook, without being rate limited" |
 | [Facebook Ads Library Scraper](https://apify.com/harshmaur/facebook-ads-library-scraper) | Collect public Meta ads with ad text, media links, advertiser details and dates. Includes reach and spend where Meta discloses them. No Facebook login; paid per ad on Apify. |
 | [HiCreators Facebook Video Downloader](https://hicreator.ai/tools/facebook-video-downloader) | Paste a public Facebook link and save the clip as an MP4 — every resolution the post carries, with its file size. |
+| [PeekVoya](https://peekvoya.com/) | Browse public Facebook profiles, posts, photos, and reels without an account, and download public videos. Free to use. |
 
 
 
