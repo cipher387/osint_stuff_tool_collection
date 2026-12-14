@@ -3219,6 +3219,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Sirenic](https://api.sirenic.eu/en) | French and European company data from the official registers (INSEE Sirene, INPI RNE, BODACC, VIES, sanctions lists): officers, establishments, filed accounts, sanctions screening, VAT and IBAN checks. Free search by company name or SIREN without sign-up; full data through an API with a free key (150 calls a month), x402 pay per call or a remote MCP server. |
 | [Impressum Scraper (Apify)](https://apify.com/signalkin/impressum-company-data) | Enter company websites (DE, AT, CH, UK, FR, Benelux, PL and more) and get the legal entity from each site's legal notice: legal name, legal form, address, VAT ID and register number (HRB, FN, CHE, Companies House, SIREN, KvK, KRS). Paid per result, free Apify credit for tests. |
 | [Baltic Firms](https://www.balticfirms.eu/en) | search companies of Lithuania, Latvia and Estonia by name, code or VAT number; registry status, financial statements and taxes from official sources |
+| [Webin Studio KYB & OFAC Sanctions Screener](https://github.com/webinstudio-plugins/webin-mcp-starter-kits/tree/main/kyb-sanctions-screener) | Zero-dependency Python CLI, REST API, and remote MCP server for GLEIF Global LEI (ISO 17442) corporate ownership trees, daily US Treasury OFAC SDN & Consolidated sanctions screening (20,028 entries, 21,342 aliases, 1,063 sanctioned crypto wallets), live DNS checks, and SHA-256 audit receipts. Keyless preview mode included. |
 
 
 
