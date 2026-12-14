@@ -838,6 +838,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Twitter / X Influencer Search](https://hicreator.ai/tools/twitter-influencer-search) | Discover relevant creators with AI and detailed profile filters. |
 
 
+> [!TIP]
+> [Twitter (X) OSINT: Advanced search operators, Dorks, and tools for investigations](https://authentic8.com/blog/twitter-x-osint/)
 
 
 
