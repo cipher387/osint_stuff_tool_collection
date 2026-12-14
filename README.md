@@ -1071,6 +1071,12 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Subreddit Stats User-Overlap](https://subredditstats.com/subreddit-user-overlaps/) | A tool to find similar subreddits. The higher the score of a subreddit in the list, the higher the probability that users of the original subreddit (in our case r/osint) are active in it too. |
 | [Reddit User Analyzer](https://reddit-user-analyser.netlify.app/) | Registration date; Activity stats; Kindness Meter; Text readability; Top subreddits; Most frequently used words; Submission and comment activity over time; Submission and comment karma over time; Best and worst comments |
 
+
+
+> [!TIP]
+> [Guide: Using Reddit in OSINT](https://authentic8.com/blog/osint-gathering-reddit/)
+
+
 ### [](#onlyfans)Onlyfans
 
 | Link | Description |
