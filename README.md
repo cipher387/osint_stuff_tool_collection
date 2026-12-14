@@ -1013,6 +1013,9 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [PeekVoya](https://peekvoya.com/) | Browse public Facebook profiles, posts, photos, and reels without an account, and download public videos. Free to use. |
 
 
+> [!TIP]
+> [Guide: How to use Facebook for OSINT investigations](https://authentic8.com/blog/guide-facebook-osint/)
+
 
 ### [](#clubhouse)Clubhouse
 
