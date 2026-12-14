@@ -382,6 +382,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Legistar Council Meetings (Apify)](https://apify.com/publicrecords/legistar-meetings-scraper) | City council meetings, agenda items, votes and attached documents for any city that publishes on Legistar, each with a link back to the official record. Runs on Apify. |
 | [Street Crime Map](https://streetcrimemap.co.uk/) | Street-level police records for England, Wales and Northern Ireland counted by area and category, with coverage notes. | 
 | [H1DR4 Public Incident Map](https://h1dr4.dev/map) | Browse public incident records by location and open case files with source-linked timelines. Public map and case browsing are free; some private investigation features are paid. |
+| [War SITREP](https://warsitrep.com/) | Live map of armed conflicts plus a daily written brief for each of 13 conflict regions. Built from defence ministry statements, news, Telegram, NASA FIRMS heat detections, and ADS-B and AIS positions. One side's claims are labelled as that side's claim. Public pages (/today, regional maps) need no account. The full live map needs a free sign-in. Paid plans from $9.99 a month. |
 
 ### [](#iran-monitoring)Iran vs USA conflict monitoring
 
