@@ -2698,6 +2698,7 @@ You also may interested [Awesome IP Search Engines Github repo](https://github.c
 | [Scribd](https://www.scribd.com/) | 195 million+ PDF documents library |
 | [Slideshare](https://www.slideshare.net/) | 28M+ PDF files library |
 | [one-plus.github.io/DocumentSearch](https://one-plus.github.io/DocumentSearch) | Document Search osint Toolkit |
+| [The Octopus Files](https://mcp.theoctopusfiles.com/preview) | Free keyword search over declassified government records (FBI Jimmy Hoffa file, Canada's Project Second Storey UFO files, Black Dahlia case files, Pentagon PURSUE UAP releases, Presidential Library UAP records). Supports quoted phrases and AND/OR/NOT. Every hit gives the document ID, source PDF and page. No sign-up. |
 
 
 
