@@ -984,6 +984,9 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [TikTokVDL](https://tiktokvdl.com/) | Free, open-source browser tool to preview and archive individual public TikTok videos (MP4) and photo slideshows without a TikTok account, app, or extension. Resolves mobile short links (`vm`/`vt`/`lite`), passes through source CDN streams with no server-side media storage, and works in 6 languages (public posts only). |
 
 
+> [!TIP]
+> [Guide: how to investigate on TikTok](https://authentic8.com/blog/guide-how-to-investigate-on-tiktok/)
+
 
 
 ### [](#protonmail)Protonmail
