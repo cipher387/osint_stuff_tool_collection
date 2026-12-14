@@ -1201,6 +1201,10 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Followgraph for Mastodon](https://followgraph.vercel.app/) | Enter any #Mastodon Handle and get a list of accounts followed by the people this profile follows. It helps to find connections between people or just interesting accounts followed by many people interested in a certain topic. |
 | [Kirbstr's Mastodon search](https://cse.google.com/cse?cx=e57e14c971ef34e61) | Google CSE for some of the most popular and open mastodon instances. |
 
+>[!TIP]
+>[Introduction to Mastodon for OSINT practitioners](https://authentic8.com/blog/introduction-mastodon-osint-practitioners/)
+>[Diving deep: Mastodon for researchers part 2](https://authentic8.com/blog/diving-deep-mastodon-researchers-part-2/)
+
 
 
 ### [](#yandex)Yandex
