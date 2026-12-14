@@ -1455,6 +1455,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Stream Downloader](https://github.com/lunnlew/stream-downloader) | Download streams from different sites |
 | [Chat Downloader](https://github.com/xenova/chat-downloader) | Python tool for extracting chat messages from livestreams and broadcast. Supported sites: YouTube Twitch Reddit Zoom Facebook |
 | [Savoclip](https://savoclip.com) | download public #TikTok videos without the watermark, #Instagram Reels and photos, and #YouTube Shorts as MP4 or MP3 in the browser. Free, no sign-up |
+| [Xiaohongshu Downloader](https://github.com/everyinfra/xiaohongshu-downloader) | Command-line tool that saves public Xiaohongshu (RedNote) notes with images, video, region and counts, and exports search results and comments to CSV. Open source, uses a paid API with a free trial. |
 
 
 ## [](#messengers)Messengers
