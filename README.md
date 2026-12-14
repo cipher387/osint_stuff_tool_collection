@@ -1549,6 +1549,15 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | >_ [TgWitness](https://github.com/phishdestroy/TgWitness) | Telegram chat exporter and OSINT evidence workspace. Preserve observed edits and deletion notices, investigate saved history, and verify signed archives with checkpoints, timestamps and optional Intel TDX attestation. | 
 
 
+
+
+> [!NOTE]
+> [Understanding Telegram for OSINT research](https://authentic8.com/blog/telegram-osint-research/)
+> [Tips and tricks for searching for information on Telegram using Google](https://noimosiny.com/resources/blog/search-telegram-google-tips)
+
+
+
+
 ### [](#whatsapp)WhatsApp
 
 | Link | Description |
