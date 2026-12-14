@@ -1551,9 +1551,9 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 
 
-> [!NOTE]
-> [Understanding Telegram for OSINT research](https://authentic8.com/blog/telegram-osint-research/)
-> [Tips and tricks for searching for information on Telegram using Google](https://noimosiny.com/resources/blog/search-telegram-google-tips)
+> [!TIP]
+> [Understanding Telegram for OSINT research](https://authentic8.com/blog/telegram-osint-research/) 
+> [Tips and tricks for searching for information on Telegram using Google](https://noimosiny.com/resources/blog/search-telegram-google-tips) 
 
 
 
