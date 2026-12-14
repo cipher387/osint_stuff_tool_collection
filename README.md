@@ -406,7 +406,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Polyglobe](https://www.pizzint.watch/polyglobe/app) | Maps live global events, military installations, and regional hot spots directly onto an interactive 3D globe interface. |
 | [WAR ROOM Global Monitor](https://retrosheep.com/global-monitor) | Publicly sourced data, 24/7 real-time monitoring, 6 OSINT data categories, 28 live feeds. Paid. |
 | [WARNPOINT](https://warnpoint.com/map) | Live global conflict & incident map from 1,000+ graded sources, with satellite before/after imagery and heat detected from space. |
-
+| [War SITREP](https://warsitrep.com/) | Live map of armed conflicts plus a daily written brief for each of 13 conflict regions. Built from defence ministry statements, news, Telegram, NASA FIRMS heat detections, and ADS-B and AIS positions. One side's claims are labelled as that side's claim. Public pages (/today, regional maps) need no account. The full live map needs a free sign-in. Paid plans from $9.99 a month. |
 
 ### [](#culture)Culture
 
