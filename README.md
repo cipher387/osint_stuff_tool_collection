@@ -1741,6 +1741,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Wheregoes.com](https://wheregoes.com/) | tool that allows you to do a full trace of a URL Redirect |
 | [Redirect Checker](https://redirect-checker.autocompany.workers.dev) | Open source tool to analyze HTTP redirect chains, detect loops, and measure response times with multiple User-Agent support |
 | [Spyoffers.com](https://www.spyoffers.com/) | tool that allows you to do a full trace of a URL Redirect |
+| [12happy Redirect Checker](https://www.12hpy.com/tools/redirect-checker) | shows every hop of a URL's redirect chain with status code, target and time per hop; flags loops and temporary redirects; free, no signup |
 
 ### [](#cookies-analyze)Cookies analyze
 
