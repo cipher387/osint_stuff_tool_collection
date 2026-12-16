@@ -1930,6 +1930,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [ActiveDNS](https://activedns.net/) | Search observed DNS data by domain or wildcard (with subdomains), IP address or CIDR range (reverse IP), or ASN, and export results as CSV. Email alerts when new records appear for a saved search. Also free monthly lists of 273M+ registrable domains across 1,200+ TLDs, a public API with Python and Go SDKs, and an MCP server. Free, no signup |
 | [IP Purity Check (tomai.uk)](https://tomai.uk/en/tools/ip-purity) | Free IP purity/risk score with proxy, VPN, Tor and datacenter detection from multiple data sources, ASN/ISP details and per-source evidence. No signup, 11 languages. |
 | [BestIPHider IP Lookup](https://bestiphider.com/ip-lookup/) | Free IP lookup for your own connection or any public IPv4/IPv6 address: country, region, city, ISP and ASN, plus RDAP registration data. Private and reserved ranges are identified instead of queried. No signup |
+| [Trustgate IP Checker](https://trustgate.live/tools/ip-checker) | Checks whether an IP is a proxy, VPN, Tor exit or datacenter address and shows ISP/ASN, country and a 0-100 fraud score with the signals behind it. Free, no signup (a few checks a day). The same site has email, phone, carrier, domain and MX checkers |
 
 
 
