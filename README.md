@@ -2110,6 +2110,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [imgmov Last Frame Extractor](https://imgmov.com/extract-last-frame-from-video) | Inspect the end of a local video and export a selected frame as PNG in the browser; free and no account required. |
 | [Yap Audio to Text](https://yapapp.cc/audio-to-text) | Free in-browser transcription of video and audio files into text or SRT/VTT subtitles. Files are processed on your own computer and never uploaded, useful for sensitive recordings. |
 | [Max Intel Video Person Tracker](https://maxintel.org/video-person-tracker.html) | Find each person in a video and jump to every appearance by timestamp. Runs in the browser, free, no upload or account |
+| [PenReader](https://maxintel.org/penreader/) | Reconstruct and read handwriting from a video of the pen moving. Runs in the browser, open source, no upload |
 
 
 
