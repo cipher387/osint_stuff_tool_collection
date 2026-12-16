@@ -342,6 +342,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Live Train Tracker](https://mobility.portal.geops.io/world.geops.transit?baselayer=world.geops.travic&layers=paerke,strassennamen,haltekanten,haltestellen,pois,world.geops.traviclive&x=810000&y=5900000&z=5.5) | A world map showing real-time train traffic (with route point's exact geographic coordinates) and schedules on the roads of Europe, North and South America and Australia. |
 | [Railcabrides](https://railcabrides.com/en/mapsearch) | Click on a point on the railway on the world map (railways are marked in orange or red) to see a list of rail cab videos from that location. With this service you can see many places where Google Street View has not yet reached! |
 | [ZugFinder](https://www.zugfinder.net/en/start) | Detailed information on trains, stations and real-time train traffic for European countries |
+| [Atrox](https://atroxintel.com/) | Open-source trackers & free CSV/JSON API: confirmed strikes on Russian energy & military infrastructure, sanctioned ruble stablecoin A7A5 daily volume, and Baltic shadow-fleet tankers. |
 
 ### [](#routes)Routes
 
