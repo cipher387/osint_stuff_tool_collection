@@ -1,3 +1,4 @@
+
 <div align="center">
      <h1>Cyber Detective's OSINT tools collection</h1>
      <img alt="GitHub stars" src="https://img.shields.io/github/stars/cipher387/osint_stuff_tool_collection"> 
@@ -785,6 +786,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Twitter Analytics](https://analytics.twitter.com/) | gather detailed infromation about your own account |
 | [PeekVault](https://peekvault.com/) | Search public X/Twitter captures from the Internet Archive CDX index, preview archived snapshots, and export results. |
 | [SeeDeleted](https://seedeleted.com/) | Check archived and deleted public X/Twitter posts via Wayback Machine (including statuscode `-` captures) and archived Nitter/xcancel mirrors. Free year-by-year count and preview with no login; paid full export. |
+| [Deleted Tweets Finder](https://deletedtweetsfinder.com/) | Search and verify deleted public X/Twitter posts by merging Wayback Machine CDX captures across `twitter.com`, `x.com`, and `mobile.twitter.com`, decoding 64-bit Snowflake UTC timestamps, and linking one-tap `archive.today` and Ghostarchive lookups. Free unlocked `@GoogleEarth` sample, free pre-scan, and 1 free single-URL recovery/day with no X login; paid full export passes. |
 | [Twemex](https://chrome.google.com/webstore/detail/twemex-sidebar-for-twitte/amoldiondpmjdnllknhklocndiibkcoe/related) | Twitter sidebar with: quick commands for searching your own tweets, lists, users tweets and replies; quick links to quotes of current tweet, user's most liked tweets and conversations. |
 | [Vicintias.io](https://www.vicinitas.io/free-tools/download-twitter-followers) | very fast export of information about Twitter account followers to XLSX |
 | [Twitter Shadow Ban Checker](https://shadowban.yuzurisa.com/) | If you suddenly notice that your account's tweets have decreased in views and the flow of audience has slowed down, it's worth checking to see if your account has been shadow-banned. |
@@ -962,6 +964,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [TikTok Downloader](https://tiktokdownloader.com/) | TikTok Video Downloader |
 | [GetTikVideo](https://gettikvideo.com/tiktok-profile-picture-downloader) | full-size profile picture and the latest public videos from a profile link; downloads public videos, photo posts and stories without an account |
 | [Snaptik.app](https://snaptik.app/) | TikTok Video Downloader |
+| [Unduhku](https://unduhku.com/) | Free browser-based TikTok downloader (Indonesian UI) for public MP4 videos without watermark, photo slideshows, and original M4A audio; supports short links (vt.tiktok.com, tiktok.com/t) with no login |
 | [TikTake.net](https://tiktake.net/) | TikTok Video Downloader |
 | [Exolyt.com](https://exolyt.com/) | TikTok profile analyze |
 | [Tikbuddy](https://app.tikbuddy.com/) | TikTok profile analytics |
@@ -1685,7 +1688,6 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [WebScout](https://webscout.io/) | Online tool to collect domain/IP information: - list of emails of domain (a very long list is given out upon free request) - general domain info - subdomains - certificates - similar domains Partly free. |
 
 
-
 ### [](#apk-analysis)APK analysis
 
 | Link | Description |
@@ -1931,8 +1933,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [IP Purity Check (tomai.uk)](https://tomai.uk/en/tools/ip-purity) | Free IP purity/risk score with proxy, VPN, Tor and datacenter detection from multiple data sources, ASN/ISP details and per-source evidence. No signup, 11 languages. |
 | [BestIPHider IP Lookup](https://bestiphider.com/ip-lookup/) | Free IP lookup for your own connection or any public IPv4/IPv6 address: country, region, city, ISP and ASN, plus RDAP registration data. Private and reserved ranges are identified instead of queried. No signup |
 | [12happy DNS Propagation Checker](https://www.12hpy.com/tools/dns-propagation-checker) | asks a domain's authoritative nameservers, then Google, Cloudflare and Quad9 resolvers from New York, Amsterdam and Tel Aviv, and shows which answers match and the remaining TTL. Free, no sign-up |
-
-
+| [Domain Autopsy](https://www.zombidomains.com/domain-autopsy/) | Shows the past of a domain: registration data, archived years and up to eight old homepages from the Wayback Machine, with warning signs such as gambling, pharma or a language change. Free, no sign-up. |
 
 
 ### [](#subdomains-scanbrute)Subdomains scan/brute
@@ -1998,6 +1999,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [HypeStat Analyzer Plugin](https://chrome.google.com/webstore/detail/hypestat-analyzer-plugin/fmebbkhpaallipfibkfnajnlimgaoefp/related) | Shows estimate daily website traffic, Alexa rank, average visit duration and used techhologies. |
 | [vstat.info](https://vstat.info) | Getting detailed info about website traffic (sources, keywords, linked sites etc) |
 | [w3snoop](http://w3snoop.com/) | Getting detailed information about website: - general domain info; - valuation ($); - popularity; - traffic; - revenue; - security (WOT rating, McAfee WebAdvisor Rating etc) and more. |
+| [Vaneform](https://vaneform.com) | Website traffic estimates, traffic sources, top countries, RDAP/WHOIS facts, and bulk domain comparison with OpenAPI 3.1 REST & Bulk Traffic API (100 free credits/month). |
 
 ### [](#website-technology-look-up)Website technology look up
 
@@ -2111,6 +2113,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [imgmov Last Frame Extractor](https://imgmov.com/extract-last-frame-from-video) | Inspect the end of a local video and export a selected frame as PNG in the browser; free and no account required. |
 | [Yap Audio to Text](https://yapapp.cc/audio-to-text) | Free in-browser transcription of video and audio files into text or SRT/VTT subtitles. Files are processed on your own computer and never uploaded, useful for sensitive recordings. |
 | [Max Intel Video Person Tracker](https://maxintel.org/video-person-tracker.html) | Find each person in a video and jump to every appearance by timestamp. Runs in the browser, free, no upload or account |
+| [PenReader](https://maxintel.org/penreader/) | Reconstruct and read handwriting from a video of the pen moving. Runs in the browser, open source, no upload |
 
 
 
@@ -2860,6 +2863,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [TraceFind](https://tracefind.info/email) | Enter an email and see which of 493 sites it is registered on, its data breaches and exposed fields, the linked Google account and whether the mailbox exists. The owner is not notified. Free preview, full report paid. |
 | [Mailfacts](https://reverseemaillookuptool.com) | Enter an email and see its mail provider (MX and disposable check), known data breaches with the types of data leaked, public Gravatar profile, linked GitHub accounts and PGP keys, each with its source. Free, 3 lookups a day without signup; paid deep lookups are waitlist-only for now. |
 | [ZeroBounce Free Email Verifier](https://www.zerobounce.net/free-email-verifier) | Check whether an email address exists and can receive mail, without sending a message. Also flags disposable, catch-all, abuse and spam-trap addresses. A few free checks without an account; 100 free checks a month after signing up with a business email. |
+| [VantaPrism Cybercrime Intelligence](https://vantaprism.io/threat-report) | Free email lookup: check whether an email address was exposed in infostealer logs. Also works for usernames, domains and IPs. No account needed; free API available. |
 
 
 
@@ -2951,7 +2955,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [GoFindWho People Search](https://gofindwho.com/) | More than 300 tools for gathering information about people in one. Search by name, username, phone, adress, company name. |
 | [That's them people search](https://thatsthem.com/people-search) |     |
 | [Anywho](https://anywho.com/) | Search for people in #USA. Enter first and last name to get age, address, and part of phone number (free) |
-| [Usersearch.org](https://usersearch.org/index.php) | search people by nickname, phone or email |
+| [UserSearch](https://usersearch.com/) | Premium OSINT sources in one platform, with username, email and phone searches, case organisation and reports. Some username searches work without an account; full platform access requires an account and premium data is paid. |
 | [Ellis Island](http://heritage.statueofliberty.org) | online searchable database of 65 million arrivals to #NewYork between (late 19th and early 20th century). |
 | [recordsearch.naa.gov.au](https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/SearchScreens/PassengerSearch.aspx) | National archives of #Australia |
 | [SpyDialer](https://www.spydialer.com/) | Free search contact information by phone number, name, address or email |
@@ -3253,6 +3257,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Sirenic](https://api.sirenic.eu/en) | French and European company data from the official registers (INSEE Sirene, INPI RNE, BODACC, VIES, sanctions lists): officers, establishments, filed accounts, sanctions screening, VAT and IBAN checks. Free search by company name or SIREN without sign-up; full data through an API with a free key (150 calls a month), x402 pay per call or a remote MCP server. |
 | [Impressum Scraper (Apify)](https://apify.com/signalkin/impressum-company-data) | Enter company websites (DE, AT, CH, UK, FR, Benelux, PL and more) and get the legal entity from each site's legal notice: legal name, legal form, address, VAT ID and register number (HRB, FN, CHE, Companies House, SIREN, KvK, KRS). Paid per result, free Apify credit for tests. |
 | [Baltic Firms](https://www.balticfirms.eu/en) | search companies of Lithuania, Latvia and Estonia by name, code or VAT number; registry status, financial statements and taxes from official sources |
+| [Autotouch AI](https://www.autotouch.ai) | (PAID, 50 free credits on signup; interactive homepage demo without signup) B2B company research, verified work email and mobile number enrichment, Research Tables, REST API, and hosted Streamable HTTP MCP server for Claude, ChatGPT, and Codex. |
 
 
 
