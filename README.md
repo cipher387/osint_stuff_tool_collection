@@ -737,6 +737,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Understanding War Map Room](https://www.understandingwar.org/map-room) | collection of maps illustrating military conflicts in different countries. |
 | [US Military Bases Interactive Worldwide Map](https://worldbeyondwar.org/no-bases/) | Use the map to find out the number of people at the base, the approximate area, the opening date, and to get links to articles with more information. |
 | [Open Source Munitions Portal](https://github.com/eremit4/favihunter) | Archive of verified images from conflict zones. Search by munition category, condition, characteristics, shapem, mechanical features, wall (thickness) |
+| [Atrox](https://atroxintel.com/) | Open-source intelligence trackers and free no-key JSON/CSV datasets on strikes against Russian energy & defence sites, sanctioned shadow-fleet vessels, and sanctioned crypto flows (A7A5). |
 
 
 ### [](#military-visalisation)Military visualisation
