@@ -1,3 +1,4 @@
+
 <div align="center">
      <h1>Cyber Detective's OSINT tools collection</h1>
      <img alt="GitHub stars" src="https://img.shields.io/github/stars/cipher387/osint_stuff_tool_collection"> 
@@ -1685,7 +1686,6 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [WebScout](https://webscout.io/) | Online tool to collect domain/IP information: - list of emails of domain (a very long list is given out upon free request) - general domain info - subdomains - certificates - similar domains Partly free. |
 
 
-
 ### [](#apk-analysis)APK analysis
 
 | Link | Description |
@@ -1930,6 +1930,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [ActiveDNS](https://activedns.net/) | Search observed DNS data by domain or wildcard (with subdomains), IP address or CIDR range (reverse IP), or ASN, and export results as CSV. Email alerts when new records appear for a saved search. Also free monthly lists of 273M+ registrable domains across 1,200+ TLDs, a public API with Python and Go SDKs, and an MCP server. Free, no signup |
 | [IP Purity Check (tomai.uk)](https://tomai.uk/en/tools/ip-purity) | Free IP purity/risk score with proxy, VPN, Tor and datacenter detection from multiple data sources, ASN/ISP details and per-source evidence. No signup, 11 languages. |
 | [BestIPHider IP Lookup](https://bestiphider.com/ip-lookup/) | Free IP lookup for your own connection or any public IPv4/IPv6 address: country, region, city, ISP and ASN, plus RDAP registration data. Private and reserved ranges are identified instead of queried. No signup |
+| [Domain Autopsy](https://www.zombidomains.com/domain-autopsy/) | Shows the past of a domain: registration data, archived years and up to eight old homepages from the Wayback Machine, with warning signs such as gambling, pharma or a language change. Free, no sign-up. |
 
 
 
