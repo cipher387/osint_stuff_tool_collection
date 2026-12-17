@@ -3114,6 +3114,11 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [FireShot](https://chromewebstore.google.com/detail/take-webpage-screenshots/mcbpblocgmgfnpjjppndjkmgjaogfceg)  | Take FULL webpage screenshots. Capture, edit and save them to PDF/JPEG/GIF/PNG, upload, print, send to OneNote, clipboard or email. |
 | [Chrome Capture - Screenshot & GIF](https://chromewebstore.google.com/detail/chrome-capture-screenshot/ggaabchcecdbomdcnbahdfddfikjmphe)  | All-in-one screenshot + GIF capture! Take screenshots (area, full page), record screen & edit instantly. |
 | [Full Page Screen Capture](https://chromewebstore.google.com/detail/full-page-screen-capture/pmabjgjpcbofkbbeiphkiaanogobokgg)  | Capture full-page, visible-area, or custom-crop screenshots — then annotate, blur, watermark & export as PNG/JPG/PDF. |
+| [PageAnchor](https://pageanchor.app/) | Save the page as an anonymous visitor sees it — HTML, a screenshot and a PDF — with a hash for every file and a timestamp from an independent authority. |
+| [PageFreezer](https://www.pagefreezer.com/)  | Cloud-based digital archiving platform that automatically captures and preserves websites, social media accounts, and internal chat records as tamper-proof evidence for compliance, audits, and legal discovery. |
+| [ArchiveWebPage](https://archiveweb.page/) | The ArchiveWeb.page browser extension and standalone application allows you to capture web archives interactively as you browse. After archiving your webpages, your archives can be viewed using ReplayWeb.page. |
+
+
 
 #### Proof & Evidence Verification Tools
 
