@@ -2952,7 +2952,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [GoFindWho People Search](https://gofindwho.com/) | More than 300 tools for gathering information about people in one. Search by name, username, phone, adress, company name. |
 | [That's them people search](https://thatsthem.com/people-search) |     |
 | [Anywho](https://anywho.com/) | Search for people in #USA. Enter first and last name to get age, address, and part of phone number (free) |
-| [Usersearch.org](https://usersearch.org/index.php) | search people by nickname, phone or email |
+| [UserSearch](https://usersearch.com/) | Premium OSINT sources in one platform, with username, email and phone searches, case organisation and reports. Some username searches work without an account; full platform access requires an account and premium data is paid. |
 | [Ellis Island](http://heritage.statueofliberty.org) | online searchable database of 65 million arrivals to #NewYork between (late 19th and early 20th century). |
 | [recordsearch.naa.gov.au](https://recordsearch.naa.gov.au/SearchNRetrieve/Interface/SearchScreens/PassengerSearch.aspx) | National archives of #Australia |
 | [SpyDialer](https://www.spydialer.com/) | Free search contact information by phone number, name, address or email |
