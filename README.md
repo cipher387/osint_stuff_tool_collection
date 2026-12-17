@@ -2000,6 +2000,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [HypeStat Analyzer Plugin](https://chrome.google.com/webstore/detail/hypestat-analyzer-plugin/fmebbkhpaallipfibkfnajnlimgaoefp/related) | Shows estimate daily website traffic, Alexa rank, average visit duration and used techhologies. |
 | [vstat.info](https://vstat.info) | Getting detailed info about website traffic (sources, keywords, linked sites etc) |
 | [w3snoop](http://w3snoop.com/) | Getting detailed information about website: - general domain info; - valuation ($); - popularity; - traffic; - revenue; - security (WOT rating, McAfee WebAdvisor Rating etc) and more. |
+| [Vaneform](https://vaneform.com) | Website traffic estimates, traffic sources, top countries, RDAP/WHOIS facts, and bulk domain comparison with OpenAPI 3.1 REST & Bulk Traffic API (100 free credits/month). |
 
 ### [](#website-technology-look-up)Website technology look up
 
