@@ -3246,6 +3246,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [LEI search](https://search.gleif.org/#/search/) | can help find "who owned by" or "who owns" |
 | [openownership.org](http://openownership.org) | Wordwide beneficial ownership data. |
 | [openregistry](http://openregistry.sophymarine.com) | live company records in 90+ jurisdictions. |
+| [Chief Index](https://chiefindex.com) | Free SEC EDGAR search covering 9,097 public companies, 5,658 sitting CEOs, Form 8-K transitions, Form 4 insider activity, and CC BY 4.0 benchmark CSVs (https://github.com/amosWeiskopf/chiefindex-ceo-benchmarks) |
 | [opensanctions.org](https://opensanctions.org) | Open source data on sanctioned people and companies in various countries from 35 (!) different sources. |
 | [Oec World](https://oec.world/) | A tool for detailed analysis of international trade. It will show clearly which country sells which products, to which countries these products are sold and in what trade value (in $) |
 | [Skymem](https://skymem.info/) | A free tool to search for employees' emails by company domain. Partially free (only 25 emails can be viewed) |
