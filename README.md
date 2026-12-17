@@ -2792,6 +2792,7 @@ You also may interested [Awesome IP Search Engines Github repo](https://github.c
 | [Stevemorse.org](https://stevemorse.org/ssdi/ssdi.html) | Searching the Social Security Death Index |
 | [UK Census Online](https://ukcensusonline.com/search/) | Database of deaths, births, and marriages. From 1841 to the beginning of the 21st century. Only the first and last names can be searched. |
 | [IPUMS Variable Search](https://variable-search.ipums.org/#/) | A service for finding variables in data from sociological surveys in 157 countries from 1960 to 2022. You can find completely rare and surprising things there, like a survey to count the number of bananaboat owners in Zambia. |
+| [Atrox](https://atroxintel.com/) | Free no-key JSON/CSV datasets and open-source trackers on strikes against Russian energy & defence sites, sanctioned shadow-fleet vessels, and sanctioned crypto flows (A7A5). |
 
 ### [](#passwords)Passwords
 
