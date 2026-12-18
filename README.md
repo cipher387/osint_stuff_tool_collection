@@ -2364,6 +2364,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [USDT Checker](https://www.usdtchecker.io/) | Free, no sign-up: check whether a USDT address (TRON TRC20 or Ethereum ERC20) is frozen/blacklisted by Tether, with freeze time and amount; live list of frozen addresses and freeze statistics |
 | [Hopline](https://forensicworks.github.io/hopline/index.html) | Browser-based Bitcoin forensics tool: follow the money, flag patterns with reasons, label wallets, and write verifiable reports. Fully local-first |
 | [AutoCat](https://autocatsol.com/) | Free, no sign-up, read-only: paste a Solana token mint to see its RugCheck score and flags, the wallets that bundled and funded it, and pool depth at your trade size. 176 browser tools and 42 guides, no wallet connection. |
+| [DexTrading](https://dextrading.com/tracked-wallets) | Free: open any Solana or EVM wallet's DEX swaps, tokens traded and open positions at dextrading.com/wallet/{address}/{chain}, or see who created a coin, its top traders and copycat coins at dextrading.com/tokens/{chain}/{address}; a free account follows up to 100 wallets with alerts on every buy and sell |
 
 
 # [](#code)Code
