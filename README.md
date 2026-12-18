@@ -920,6 +920,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [YouTube Comments Search](http://youtube-comments.io) | Paste a YouTube video link to search its comments by keyword and sort them by likes, replies, or date. |
 | [First YouTube Comment Finder](https://tubepilot.ai/tools/first-comment-finder/) | Free online tool, show exact time and author nickname. The first comments on posts and videos are often left by the author's close friends. Therefore, finding them can be useful for investigations on all social networks.  |
 | [AI Comment Exporter](https://aicommentexporter.com/youtube-comment-exporter/) | Paste a YouTube video link to read, search and filter its first 500 comments for free without login, then export all comments and replies to Excel-ready CSV or JSON. Also works for TikTok, Instagram, X and Reddit. Paid per exported row, from $10 top-up |
+| [ScrapingRabbit YouTube Comment Extractor](https://scrapingrabbit.com/free-tools/youtube-comment-extractor) | Paste a video link to read its top comments with author, date, likes and reply count, and copy them all. No account. |
 
 
 #### Other tools
@@ -989,6 +990,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [TikTok Influencer Search](https://hicreator.ai/tools/tiktok-influencer-search) | Discover relevant creators with AI and detailed profile filters.  |
 | [TikTok Share Link Extractor](https://noimosiny.com/modules) | Retrieve the user shared video link(log in to run the tool). |
 | [TikTokVDL](https://tiktokvdl.com/) | Free, open-source browser tool to preview and archive individual public TikTok videos (MP4) and photo slideshows without a TikTok account, app, or extension. Resolves mobile short links (`vm`/`vt`/`lite`), passes through source CDN streams with no server-side media storage, and works in 6 languages (public posts only). |
+| [ScrapingRabbit TikTok Profile Viewer](https://scrapingrabbit.com/free-tools/tiktok-profile-viewer) | Enter a username or profile link to see followers, following, total likes, video count and bio of a public profile. No login or account. |
 
 
 > [!TIP]
@@ -1257,6 +1259,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Instagram Pricing Calculator](https://hicreator.ai/tools/instagram-pricing-calculator) | An estimated price range for a sponsored post on any public Instagram account, with the method behind it shown.  |
 | [Share Link Extractor](https://noimosiny.com/modules) | Retrieve the user shared a reel by url containing igsh parameter. |
 | [Stories Download](https://storiesdownload.com/) | Free Instagram Story downloader. Public Reels and posts usually work in HD with no login and no watermark; Stories and highlights often need the visitor's Instagram sign-in. Private, Close Friends, and expired Stories cannot be fetched. |
+| [ScrapingRabbit Instagram Profile Viewer](https://scrapingrabbit.com/free-tools/instagram-profile-viewer) | Enter a username or profile link to see followers, following, bio, bio links and verified status of a public profile. No login or account. |
 
 
 ### [](#google)Google
