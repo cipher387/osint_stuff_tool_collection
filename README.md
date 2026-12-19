@@ -2770,6 +2770,7 @@ You also may interested [Awesome IP Search Engines Github repo](https://github.c
 | [AllYouCanRead](http://allyoucanread.com) | A directory of news sites organized by country, with additional directories for dating, real estate, jobs, cars, and more. |
 | [AskNews](http://asknews.app) | Online tool for search and analyze last news from 50,000+ sources ( 14 languages). Sources filters, keywords stats, relationship graphs, statistics, visualizations, AI chat and more. Partly free. |
 | [FLINFO](http://flinfo.com) | A partially free tool to monitor, search and quickly analyze news from many different sources in Mandarin, Russian, Arabic, French, Persian, Vietnamese (the tool automatically translates them into English) |
+| [Unsaid](https://unsaid.click/go/osint-tool-collection/) | Chrome and Firefox extension that shows, next to a YouTube video, what it claims, whether each claim is backed by a source, and the interests at stake. Automated AI analysis of the captions, to be double-checked; free tier and paid plan. |
 
 ### [](#science)Science
 
