@@ -587,6 +587,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Google Earth Web Historical View](http://earth.google.com/web/) | Google has updated the web version of Google Earth and now there you can look at satellite images of a particular place in different years. Data from 1985. |
 | [TracePoint](https://kluter.github.io/TracePoint/) | Find where a photo was taken by ray intersection: match objects in the photo to the map, bearings cross at the camera position. Runs in the browser, no uploads. |
 | [ShadowFinder Web](https://kluter.github.io/ShadowFinder-Web/) | Measure an object and its shadow in a photo, enter date and time, and see on the world map where the sun casts that shadow. Browser port of Bellingcat's ShadowFinder, no uploads. |
+| [CountyMapFinder](https://countymapfinder.com/) | Free browser tool for offline US county, parish, borough, independent city, and Connecticut Planning Region lookup across 3,235 2024 Census boundaries by GPS, coordinates, address, or 5-digit ZIP, with FIPS codes and SVG/PNG/PDF map exports. |
 
 
 ### [](#transport)Transport
