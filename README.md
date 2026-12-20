@@ -991,6 +991,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [TikTok Share Link Extractor](https://noimosiny.com/modules) | Retrieve the user shared video link(log in to run the tool). |
 | [TikTokVDL](https://tiktokvdl.com/) | Free, open-source browser tool to preview and archive individual public TikTok videos (MP4) and photo slideshows without a TikTok account, app, or extension. Resolves mobile short links (`vm`/`vt`/`lite`), passes through source CDN streams with no server-side media storage, and works in 6 languages (public posts only). |
 | [ScrapingRabbit TikTok Profile Viewer](https://scrapingrabbit.com/free-tools/tiktok-profile-viewer) | Enter a username or profile link to see followers, following, total likes, video count and bio of a public profile. No login or account. |
+| [StoriesOwl](https://storiesowl.com/en/tiktok-stories) | Free viewer for current stories of public TikTok accounts by username, no login. |
 
 
 > [!TIP]
@@ -1260,6 +1261,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Share Link Extractor](https://noimosiny.com/modules) | Retrieve the user shared a reel by url containing igsh parameter. |
 | [Stories Download](https://storiesdownload.com/) | Free Instagram Story downloader. Public Reels and posts usually work in HD with no login and no watermark; Stories and highlights often need the visitor's Instagram sign-in. Private, Close Friends, and expired Stories cannot be fetched. |
 | [ScrapingRabbit Instagram Profile Viewer](https://scrapingrabbit.com/free-tools/instagram-profile-viewer) | Enter a username or profile link to see followers, following, bio, bio links and verified status of a public profile. No login or account. |
+| [StoriesOwl](https://storiesowl.com/en/instagram-stories) | Free viewer for current stories and highlights of public Instagram accounts by username — no login, not shown in the viewer list. |
 
 
 ### [](#google)Google
@@ -1565,6 +1567,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | 🌐 [Telegram Invite Link Decoder](https://noimosiny.com/modules) | A tool that decodes Telegram invite links to extract information about the target chat/channel (login to run tool) . |
 | 🌐 [Telegram Username to ID](https://noimosiny.com/modules) | Convert a Telegram username to retrieve their current ID, display name and role (login to run tool). |
 | 🌐 [Telegram Channel Scraper](https://apify.com/librevlad/telegram-channel-scraper-cheap) | Export posts, views, reactions and media of public Telegram channels to JSON/CSV without an account (paid Apify actor) |
+| 🌐 [StoriesOwl](https://storiesowl.com/en/telegram-stories) | View current stories and story albums of public Telegram users by username without a Telegram account |
 
 
 
