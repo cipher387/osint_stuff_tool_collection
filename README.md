@@ -3217,6 +3217,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Pinterest Trends](https://trends.pinterest.com/) |     |
 | [PyTrends](https://github.com/GeneralMills/pytrends) | Simple #python library for automatically collecting data from Google Trends. |
 | [KeyWordPeopleUse](https://keywordspeopleuse.com/) | Type in a keyword and see what questions mentioning it are being asked on Quora and Reddit. The service is also able to analyse Google Autocomplete and "People also ask" |
+| [FinHot](https://finhot.wangdada8208.xyz/en) | Free, anonymous read-only bilingual (English/Chinese) China and global financial news intelligence: clusters multi-source coverage into event timelines with daily/weekly/monthly briefs, bilingual RSS, REST API v1 (OpenAPI 3.1), `llms.txt`, and a 7-tool remote read-only MCP server (no API key or login; no live quotes or trading). |
 
 ### [](#apps-and-programs)Apps and programs
 
