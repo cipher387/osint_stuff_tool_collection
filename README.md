@@ -1870,6 +1870,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Tor Whois](https://torwhois.com/) |     |
 | [Dnstwister](https://dnstwister.report/) | The anti-phishing domain name search engine and DNS monitoring service |
 | [EuroDNS](https://my.eurodns.com/das/search/) | Free whois data search service for long lists of domains (250 can be searched at a time, total number unlimited).  The results show the status of the domain and a quick link to the full whois data. |
+| [Xcelcor Website & Email Checks](https://xcelcor.com/tools) | Free checks for links and domains: website legitimacy review (age, host, certificates, scam-alert matches) and SPF/DKIM/DMARC email security grading (A to F, with the fixes to paste). No account required. |
 | [Source code search engine (315 million domains indexed). Search by title, metadata, javascript files, server name, location and more.](https://domaincodex.com) | Source code search engine (315 million domains indexed). Search by title, metadata, javascript files, server name, location and more. |
 | [Dnstwist](https://github.com/elceef/dnstwist) | Command line anti-phishing domain name search engine and DNS monitoring service |
 | [Ditto](https://github.com/evilsocket/ditto) | Dsmall tool that accepts a domain name as input and generates all its variants for an homograph attack as output, checking which ones are available and which are already registered |
@@ -2947,6 +2948,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Phone Variant Search](https://no-nonsense-intel.com/phone-variant-search) | Generates search queries for multiple variations of a single phone number, with quick links to Google, Bing, Baidu, and Yandex search. |
 | [Noimosiny](https://noimosiny.com/) | Find profils in 250+ social media by phone number |
 | [TraceFind](https://tracefind.info/phone) | Carrier, country and line type of a number, whether it is on WhatsApp, Telegram, Signal or Facebook, whether it is disposable, spam reports and data breaches containing the number. |
+| [Xcelcor Phone Lookup](https://xcelcor.com/tools/scam-number-lookup) | Free US/Canada phone reputation checks backed by FTC consumer complaints: report counts and topics for the last 90 days, plus matches against active scam alerts. No account required. |
 
 
 ### [](#universal-contact-search-and-leaks-search)Universal Contact Search and Leaks Search
