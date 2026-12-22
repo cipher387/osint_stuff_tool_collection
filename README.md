@@ -1982,6 +1982,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [NetAPI](https://netapi.com/) | Lists of registered domains for 1,500+ TLDs with nameservers, IP, hostname and WHOIS dates, daily lists of newly registered and deleted domains, domain and reverse IP lookup, free feeds of compromised domains and IPs. API and MCP server |
 | [PendingDelete.net](https://pendingdelete.net/) | Free daily lists of domains in redemption and pending delete, with drop times confirmed by the registry for .com, .net and most extensions. WHOIS and RDAP lookups, free CSV/TXT/JSON downloads, no signup |
 | [SpecStream Open Web Authority 100K](https://github.com/Specstreamai/open-web-authority) | Free CSV and Parquet download of the 100,000 most linked commercial domains, ranked by the link graph of a 223.9M domain web index, with authority score, global rank, server platform and country for each domain. CC BY 4.0, no sign up |
+| [Official Immigration Sources](https://github.com/runwhere-org/official-immigration-sources) | Open-source anti-phishing allowlist of 290 verified primary government hostnames and 297 official immigration, visa, labour, and legislation portals across 32 countries (plus 58 verified government RSS feeds in OPML 2.0). Free CSV/JSON/OPML downloads, daily link-check CI, CC BY 4.0, no sign up |
 
 
 
