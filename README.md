@@ -1962,6 +1962,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [ALERTX](https://github.com/projectdiscovery/alterx) | Very fast #go tool for search subdomains. For example, it fin 111 http://tesla.com subdomains in 0.003 seconds. |
 | [Columbus Project](https://columbus.elmasy.com/) | A fast, API-first subdomain discovery service with advanced queries. |
 | [Seekolver](https://github.com/Krypteria/Seekolver) | #python tool for searching and filtering subdomains using different APIs: SecurityTrails, AlienVault, VirusTotal, SpyOnWeb, Crt sh |
+| [SecureXcel Subdomain Finder](https://securexcel.com/tools/subdomain-finder) | Lists the hosts under a domain from certificate transparency logs and a list of common names, and flags aliases that point at a service which no longer answers (subdomain takeover). Runs in the browser, no signup. |
 
 ### [](#cloudfare)Cloudfare
 
