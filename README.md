@@ -1942,6 +1942,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [12happy DNS Propagation Checker](https://www.12hpy.com/tools/dns-propagation-checker) | asks a domain's authoritative nameservers, then Google, Cloudflare and Quad9 resolvers from New York, Amsterdam and Tel Aviv, and shows which answers match and the remaining TTL. Free, no sign-up |
 | [Domain Autopsy](https://www.zombidomains.com/domain-autopsy/) | Shows the past of a domain: registration data, archived years and up to eight old homepages from the Wayback Machine, with warning signs such as gambling, pharma or a language change. Free, no sign-up. |
 | [Impostro](https://impostro.com/lookalike-domain-checker) | Free lookalike-domain checker (no account): generates typo and homoglyph variants of a domain and shows which ones resolve in DNS, for spotting possible impersonation domains |
+| [OTI Labs domain report](https://oti-labs.com/lookup) | Free web report on a domain, no signup: WHOIS/RDAP dates and registrar, DNS records, live SSL certificate, subdomains with IPs, and SPF/DMARC/DKIM. Also has an API and an MCP server |
 
 
 
