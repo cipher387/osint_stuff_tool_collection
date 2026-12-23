@@ -2950,6 +2950,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [TraceFind](https://tracefind.info/username) | Search a username across about 1,000 sites; each match shows the profile's name, bio, picture and links. |
 | [Username Searcher](https://usernamesearcher.com/) | Searches a username across 1,000+ sites and marks each result as found, available or unknown, with links to the public profiles. Also has single-platform lookups for TikTok, Snapchat and Twitch and a Discord ID lookup. Free, no sign-up. |
 | [SFF](https://sffaddon.com) | Free, no-login web app, browser extension, and Android app that searches public social media profiles across 30+ platforms by real name or username/handle. Separates direct/possible matches from mentions and handles Mastodon federated handles and transliteration variants. |
+| [Lattice](https://github.com/condusing/Lattice) | Self-hosted OSINT workbench: username, email, phone, domain and crypto lookups with provenance on every result, entity graph and case files. Runs locally on Node.js. |
 
 
 
