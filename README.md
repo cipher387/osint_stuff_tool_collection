@@ -1492,6 +1492,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | 🌐 [TGScope](https://tgscope.io/) | Search 3M+ public Telegram channels by topic and language: describe what you need in any language and get matching channels with subscriber counts. No login. |
 | 🌐 [TeleAdda](https://www.teleadda.com/search) | Search 325K+ public Telegram channels, groups and bots by keyword, category, country and language. Shows subscribers, 7/30-day growth, post reach, ERR and mentions. Free, no login. |
 | 🌐 [QuSou](https://qusou.app/) | Free, no-login search engine for 286K+ public Chinese and global Telegram channels/groups and 54M+ indexed posts; SimHash deduplication and an 18,270-row CC BY 4.0 open dataset. |
+| 🌐 [DianSou](https://diansou.org/) | Free, no-login search engine for 3.35M+ public Telegram channels, groups and posts in 14 languages, with a free authenticity check that flags fake subscribers and scam risk. Also offers a public JSON API and an open-source MCP server. |
 
 
 
@@ -1943,6 +1944,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Domain Autopsy](https://www.zombidomains.com/domain-autopsy/) | Shows the past of a domain: registration data, archived years and up to eight old homepages from the Wayback Machine, with warning signs such as gambling, pharma or a language change. Free, no sign-up. |
 | [Impostro](https://impostro.com/lookalike-domain-checker) | Free lookalike-domain checker (no account): generates typo and homoglyph variants of a domain and shows which ones resolve in DNS, for spotting possible impersonation domains |
 | [Proxmint Blocked Sites](https://proxmint.com/free-proxies/blocked-sites) | Enter a domain and see whether its homepage refuses a datacenter IP but opens for a residential one. Also lists which of the top 1,000 sites do. Free, no signup |
+| [OTI Labs domain report](https://oti-labs.com/lookup) | Free web report on a domain, no signup: WHOIS/RDAP dates and registrar, DNS records, live SSL certificate, subdomains with IPs, and SPF/DMARC/DKIM. Also has an API and an MCP server |
+
 
 
 
@@ -2028,6 +2031,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [CMLabs Tools](https://tools.cmlabs.co/en/technology-lookup) |     |
 | [Snov.io technology checker](https://app.snov.io/techcheck/main) | type name of #webdev technology (jquery, django, wordpress etc) and get the list of websites, which used it. |
 | [WhosBuilt](https://whosbuilt.com/) | Website technology and hosting lookup with source-linked clues to likely builders and owners. Anonymous preview; sign-in for full reports. |
+| [HireSignal](https://hiresignal.dovafy.com/) | Backend technology stack and hiring-intent lookup for 1,285 US/EU tech companies (232 tools such as Snowflake, Kubernetes, Terraform, SOC 2) sourced from official Greenhouse, Lever, and Ashby job boards. Zero-login web explorer, free JSON endpoints, and Remote MCP server; paid plans for bulk API/CSV access. |
 
 ### [](#find-directories)Find directories
 
@@ -2321,6 +2325,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Apps66 Image Metadata Inspector](https://apps66.com/image-metadata-inspector) | Free browser-local binary inspector and lossless metadata stripper for JPEG, PNG, and WebP: reads EXIF, GPS coordinates, XMP, IPTC, ICC, ComfyUI/Stable Diffusion AI prompts, and C2PA markers locally with zero uploads and no account. Open-source MIT engine ([repo](https://github.com/PeakProductivity/image-metadata-inspector-core)). |
 | [RemoveDog Metadata Inspector](https://remove.dog/tools/metadata-inspector) | Free browser-local binary inspector for EXIF, GPS, XMP, IPTC, PNG AI prompt chunks, and C2PA container markers in JPEG, PNG, and WebP images (container inspection only; does not cryptographically validate C2PA signatures). Runs locally with zero uploads and no account; MIT-licensed TypeScript/CLI engine ([repo](https://github.com/0xDrummer/metadata-inspector)). |
 | [TagClar](https://tagclar.com/) | Free browser-local binary metadata inspector and lossless remover for JPEG, PNG, WebP, and PDF files (plus local HEIC metadata inspection). Reads and strips EXIF, GPS coordinates, camera tags, XMP, PNG text chunks, and PDF document metadata with optional ICC color profile preservation and zero pixel recompression. Runs locally, nothing is uploaded, no account. |
+| [Priviy Photo Metadata Viewer](https://www.priviy.com/en/metadata-viewer) | Drop a JPEG, PNG, WebP or HEIC photo to see its camera make and model, software, capture date and GPS coordinates, then download a cleaned copy with no metadata. Runs in the browser, nothing is uploaded, no account. Available in 6 languages |
 
 ### [](#face-recognition-and-search)Face recognition and detection
 
@@ -3186,6 +3191,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Siftrss.com](https://siftrss.com/) | tool for filtering RSS feeds |
 | [JSON to CSV](https://json-csv.com/) |     |
 | [Textise.net](https://www.textise.net/) | convert the HTML code of a page to TXT |
+| [PDF Redaction & Metadata Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) | Free, zero-upload browser tool (MIT) to inspect PDF files for incomplete black-box redaction text leaks, hidden layers, incremental updates, and Info/XMP metadata without leaving the browser. |
 
 ### [](#imei-and-serial-numbers)IMEI and serial numbers
 
