@@ -983,6 +983,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Anonymous TikTok Viewer](https://hicreator.ai/tools/tiktok-viewer) | Browse a public TikTok profile and its posts without logging in. |
 | [TikTok Image Search](https://hicreator.ai/tools/tiktok-image-search) | Upload a profile picture to find matching public TikTok accounts. Review the closest matches in one simple search. |
 | [TikTok Follower Count](https://hicreator.ai/tools/tiktok-follower-count) | Type any handle and get its live follower count and engagement rate — nothing to install. |
+| [Beeko TikTok User Finder](https://beeko.ai/tiktok-user-finder) | Free, no-login public TikTok profile lookup returning display name, bio, verification status, follower/like/video counts, and lookup timestamps. |
+| [Beeko TikTok User ID & Region Finder](https://beeko.ai/tiktok-user-id-finder) | Free browser tool to resolve a public TikTok @username or profile URL into its permanent numeric User ID, SecUID, public region signal, and 64-bit Snowflake estimated creation date (with JSON copy). |
 | [TikTok Fake Follower Check](https://hicreator.ai/tools/tiktok-fake-follower-check) | Paste a profile link and audit follower authenticity and engagement quality in one click — see real influence before quoting, and never pay for bots.  |
 | [TikTok Audit](https://hicreator.ai/tools/tiktok-audit) | Profile stats, engagement grade and audience-quality signals for any public TikTok account, from a single lookup.  |
 | [Compare TikTok Influencers](https://hicreator.ai/tools/tiktok-compare-influencers) | Put two public TikTok accounts side by side on audience size, engagement rate and average post performance. |
