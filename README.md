@@ -2896,6 +2896,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Mailfacts](https://reverseemaillookuptool.com) | Enter an email and see its mail provider (MX and disposable check), known data breaches with the types of data leaked, public Gravatar profile, linked GitHub accounts and PGP keys, each with its source. Free, 3 lookups a day without signup; paid deep lookups are waitlist-only for now. |
 | [ZeroBounce Free Email Verifier](https://www.zerobounce.net/free-email-verifier) | Check whether an email address exists and can receive mail, without sending a message. Also flags disposable, catch-all, abuse and spam-trap addresses. A few free checks without an account; 100 free checks a month after signing up with a business email. |
 | [VantaPrism Cybercrime Intelligence](https://vantaprism.io/threat-report) | Free email lookup: check whether an email address was exposed in infostealer logs. Also works for usernames, domains and IPs. No account needed; free API available. |
+| [Darkwiser](https://darkwiser.com/) | Commercial dark web monitoring platform that detects leaked credentials, infostealer logs and stolen session tokens tied to an organization's domains. |
 
 
 
