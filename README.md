@@ -3187,6 +3187,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Siftrss.com](https://siftrss.com/) | tool for filtering RSS feeds |
 | [JSON to CSV](https://json-csv.com/) |     |
 | [Textise.net](https://www.textise.net/) | convert the HTML code of a page to TXT |
+| [PDF Redaction & Metadata Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) | Free, zero-upload browser tool (MIT) to inspect PDF files for incomplete black-box redaction text leaks, hidden layers, incremental updates, and Info/XMP metadata without leaving the browser. |
 
 ### [](#imei-and-serial-numbers)IMEI and serial numbers
 
