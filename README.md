@@ -2027,6 +2027,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [CMLabs Tools](https://tools.cmlabs.co/en/technology-lookup) |     |
 | [Snov.io technology checker](https://app.snov.io/techcheck/main) | type name of #webdev technology (jquery, django, wordpress etc) and get the list of websites, which used it. |
 | [WhosBuilt](https://whosbuilt.com/) | Website technology and hosting lookup with source-linked clues to likely builders and owners. Anonymous preview; sign-in for full reports. |
+| [HireSignal](https://hiresignal.dovafy.com/) | Backend technology stack and hiring-intent lookup for 1,285 US/EU tech companies (232 tools such as Snowflake, Kubernetes, Terraform, SOC 2) sourced from official Greenhouse, Lever, and Ashby job boards. Zero-login web explorer, free JSON endpoints, and Remote MCP server; paid plans for bulk API/CSV access. |
 
 ### [](#find-directories)Find directories
 
