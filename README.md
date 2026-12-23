@@ -2792,6 +2792,7 @@ You also may interested [Awesome IP Search Engines Github repo](https://github.c
 | [Argo Scholar](https://poloclub.github.io/argo-scholar/) | A tool for analysing connections between research articles |
 | [INCITEFUL](https://inciteful.xyz/) | Enter paper title, DOI, PubMed URl, arXiv URL to build a graph of links between the research article and other publications (who it cites and who cites it) |
 | [PaperPanda](https://chrome.google.com/webstore/detail/paperpanda-%E2%80%94-get-millions/ggjlkinaanncojaippgbndimlhcdlohf/related?utm_source=web) | In recent years it has become increasingly difficult to find scientific articles. To download their full versions, websites require registration or payment. This extension finds freely available PDF versions of articles in one click.  |
+| [Health Vietnam](https://healthvietnam.com/en) | Free browser-private clinical portal with 60 validated medical calculators, 52 evidence-based health quizzes, public clinical methodology citations, a 134,700+ Vietnam medical & BHYT facility directory, and a zero-auth read-only MCP server across 15 languages (educational reference only, Zero-PHI). |
 
 
 
