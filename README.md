@@ -1492,6 +1492,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | 🌐 [TGScope](https://tgscope.io/) | Search 3M+ public Telegram channels by topic and language: describe what you need in any language and get matching channels with subscriber counts. No login. |
 | 🌐 [TeleAdda](https://www.teleadda.com/search) | Search 325K+ public Telegram channels, groups and bots by keyword, category, country and language. Shows subscribers, 7/30-day growth, post reach, ERR and mentions. Free, no login. |
 | 🌐 [QuSou](https://qusou.app/) | Free, no-login search engine for 286K+ public Chinese and global Telegram channels/groups and 54M+ indexed posts; SimHash deduplication and an 18,270-row CC BY 4.0 open dataset. |
+| 🌐 [DianSou](https://diansou.org/) | Free, no-login search engine for 3.35M+ public Telegram channels, groups and posts in 14 languages, with a free authenticity check that flags fake subscribers and scam risk. Also offers a public JSON API and an open-source MCP server. |
 
 
 
