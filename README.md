@@ -1838,6 +1838,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Shodan Spider](https://github.com/shubhamrooter/ShodanSpider) | Very simple #bash tool that automate Shodan search and save results to txt files. NOT login or API key required! |
 | [TryTheHandle](https://trythehandle.eu/) | External security scan of a website or server as seen from the Internet: TLS, HTTP security headers, DNS, SPF/DKIM/DMARC, exposed files and software versions. Report scored out of 100 with a fix for each issue, downloadable as PDF. Free; the full scan (160+ checks) requires proof of ownership of the target. |
 | [QuantaScan](https://quantashield.org/quantascan/) | External check of a domain as seen from the Internet: certificate, TLS 1.0 to 1.3, HTTPS redirect and HSTS, hybrid post-quantum key exchange (X25519MLKEM768 and two other groups, with the certificate algorithm reported separately), SPF, DKIM, DMARC, MX, DNSSEC and CAA. Plain-English findings with no overall score and a 30-day share link. Free, no signup |
+| [ScanMalware](https://scanmalware.com/) | Free AI URL security scanner: opens a link in isolated analysis environments and shows the redirect chain, requests, TLS certificate, technologies and a screenshot, checked against YARA, antivirus and IDS rules, threat feeds and AI, which names the scam type of suspicious pages. Every public scan is searchable by domain, IP, ASN, JARM or favicon hash. |
 
 
 ### [](#favicon-search)Favicon search
