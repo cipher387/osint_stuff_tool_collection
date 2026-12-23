@@ -983,6 +983,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Anonymous TikTok Viewer](https://hicreator.ai/tools/tiktok-viewer) | Browse a public TikTok profile and its posts without logging in. |
 | [TikTok Image Search](https://hicreator.ai/tools/tiktok-image-search) | Upload a profile picture to find matching public TikTok accounts. Review the closest matches in one simple search. |
 | [TikTok Follower Count](https://hicreator.ai/tools/tiktok-follower-count) | Type any handle and get its live follower count and engagement rate — nothing to install. |
+| [Beeko TikTok User Finder](https://beeko.ai/tiktok-user-finder) | Free, no-login public TikTok profile lookup returning display name, bio, verification status, follower/like/video counts, and lookup timestamps. |
+| [Beeko TikTok User ID & Region Finder](https://beeko.ai/tiktok-user-id-finder) | Free browser tool to resolve a public TikTok @username or profile URL into its permanent numeric User ID, SecUID, public region signal, and 64-bit Snowflake estimated creation date (with JSON copy). |
 | [TikTok Fake Follower Check](https://hicreator.ai/tools/tiktok-fake-follower-check) | Paste a profile link and audit follower authenticity and engagement quality in one click — see real influence before quoting, and never pay for bots.  |
 | [TikTok Audit](https://hicreator.ai/tools/tiktok-audit) | Profile stats, engagement grade and audience-quality signals for any public TikTok account, from a single lookup.  |
 | [Compare TikTok Influencers](https://hicreator.ai/tools/tiktok-compare-influencers) | Put two public TikTok accounts side by side on audience size, engagement rate and average post performance. |
@@ -1492,6 +1494,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | 🌐 [TGScope](https://tgscope.io/) | Search 3M+ public Telegram channels by topic and language: describe what you need in any language and get matching channels with subscriber counts. No login. |
 | 🌐 [TeleAdda](https://www.teleadda.com/search) | Search 325K+ public Telegram channels, groups and bots by keyword, category, country and language. Shows subscribers, 7/30-day growth, post reach, ERR and mentions. Free, no login. |
 | 🌐 [QuSou](https://qusou.app/) | Free, no-login search engine for 286K+ public Chinese and global Telegram channels/groups and 54M+ indexed posts; SimHash deduplication and an 18,270-row CC BY 4.0 open dataset. |
+| 🌐 [DianSou](https://diansou.org/) | Free, no-login search engine for 3.35M+ public Telegram channels, groups and posts in 14 languages, with a free authenticity check that flags fake subscribers and scam risk. Also offers a public JSON API and an open-source MCP server. |
 
 
 
@@ -1836,6 +1839,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [TryTheHandle](https://trythehandle.eu/) | External security scan of a website or server as seen from the Internet: TLS, HTTP security headers, DNS, SPF/DKIM/DMARC, exposed files and software versions. Report scored out of 100 with a fix for each issue, downloadable as PDF. Free; the full scan (160+ checks) requires proof of ownership of the target. |
 | [QuantaScan](https://quantashield.org/quantascan/) | External check of a domain as seen from the Internet: certificate, TLS 1.0 to 1.3, HTTPS redirect and HSTS, hybrid post-quantum key exchange (X25519MLKEM768 and two other groups, with the certificate algorithm reported separately), SPF, DKIM, DMARC, MX, DNSSEC and CAA. Plain-English findings with no overall score and a 30-day share link. Free, no signup |
 | [HackerMe](https://hackerme.ai/) | External website security scanner with a free tier and plain-language reports. |
+| [ScanMalware](https://scanmalware.com/) | Free AI URL security scanner: opens a link in isolated analysis environments and shows the redirect chain, requests, TLS certificate, technologies and a screenshot, checked against YARA, antivirus and IDS rules, threat feeds and AI, which names the scam type of suspicious pages. Every public scan is searchable by domain, IP, ASN, JARM or favicon hash. |
+
 
 
 ### [](#favicon-search)Favicon search
@@ -1854,6 +1859,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | Link | Description |
 | --- | --- |
 | [WhoisFreaks](https://whoisfreaks.com/) | Live, historical and reverse WHOIS (search by owner, company, email or keyword), DNS history, subdomains, SSL and IP reputation lookups. 7,800+ TLDs, 4.6B+ WHOIS records. Free web lookups without signup; API partly free (500 credits on signup) |
+| [VPSding IP Lab](https://vpsding.com/en/ip/) | Free, zero-signup 32-source IP reputation and OSINT lookup tool fusing 16 open threat lists (AbuseIPDB, IPsum, FireHOL, Spamhaus DROP), 9 real-time DNSBLs (Barracuda, DroneBL, SpamCop, UCEPROTECT), 6 external risk engines (Scamalytics, ProxyCheck, IP-API, IPQuery, StopForumSpam, Shodan InternetDB), /24 subnet neighbor pollution, RDAP, and PTR reverse DNS. Also supports CLI lookup via curl. |
 | [@UniversalSearchBot](https://t.me/UniversalSearchBot) | telegram bot finding information about email, russian phone number, domain or IP |
 | [Domain Investigation Toolbox](http://cipher387.github.io/domain_investigation_toolbox/) | gather information about domain with 41 online tools from one page. |
 | [Argos OSINT](https://argos-osint.com) | Free Spanish-language OSINT platform with 31 client-side tools + 7 step-by-step guides + 10 curated OSINT prompts for Claude/LLM. Includes unified domain dashboard (WHOIS/RDAP + DoH DNS + subdomains via crt.sh in one panel), IP geolocation, IP reputation via Shodan InternetDB, pwned password check via HIBP k-anonymity, email header analyzer (SPF/DKIM/DMARC + separate SPF/DMARC auditor), EXIF and PDF metadata analyzers, reverse image search aggregator, Wayback lookup, username finder across 50+ platforms, WhatsApp chat statistics, JWT decoder, regex/color/UA parser/QR/base64/hash/timestamp/URL cleaner. Client-side, no signup, PWA installable. |
@@ -1936,6 +1942,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Broadcast MX Lookup](https://sendbroadcast.net/tools/free-mx-lookup) | Shows a domain's MX records in priority order with their IPs and the mailbox provider behind them, and flags records that stop mail arriving. Free, no signup |
 | [SecureXcel Lookalike Domain Finder](https://securexcel.com/tools/lookalike-domain-finder) | Generates up to 200 typo and look-alike names for a domain (missing, swapped or doubled letters, neighboring keys, rn/m-style look-alikes, other endings) and shows which are registered and which accept mail, with a WHOIS link for each. Free, no signup |
 | [HProxy Online Proxy Checker](https://hproxy.com/proxy-checker-online) | Paste up to 100,000 HTTP, SOCKS4 or SOCKS5 proxies and see which ones work, with speed, anonymity, country and network for each. Free, no signup |
+| [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) | Finds free proxies, checks them on the site you need and lets you use them right away. |
 | [BuyerNova DNS & Email Health Checker](https://buyernova.com/tools/domain-health-checker) | Queries MX, SPF, DMARC, and 7 common DKIM selectors in parallel over Cloudflare DNS-over-HTTPS, scoring domain authentication readiness from 0 to 100 with copy-paste DNS fix syntax. Free, no signup |
 | [ActiveDNS](https://activedns.net/) | Search observed DNS data by domain or wildcard (with subdomains), IP address or CIDR range (reverse IP), or ASN, and export results as CSV. Email alerts when new records appear for a saved search. Also free monthly lists of 273M+ registrable domains across 1,200+ TLDs, a public API with Python and Go SDKs, and an MCP server. Free, no signup |
 | [IP Purity Check (tomai.uk)](https://tomai.uk/en/tools/ip-purity) | Free IP purity/risk score with proxy, VPN, Tor and datacenter detection from multiple data sources, ASN/ISP details and per-source evidence. No signup, 11 languages. |
@@ -1943,6 +1950,9 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [12happy DNS Propagation Checker](https://www.12hpy.com/tools/dns-propagation-checker) | asks a domain's authoritative nameservers, then Google, Cloudflare and Quad9 resolvers from New York, Amsterdam and Tel Aviv, and shows which answers match and the remaining TTL. Free, no sign-up |
 | [Domain Autopsy](https://www.zombidomains.com/domain-autopsy/) | Shows the past of a domain: registration data, archived years and up to eight old homepages from the Wayback Machine, with warning signs such as gambling, pharma or a language change. Free, no sign-up. |
 | [Impostro](https://impostro.com/lookalike-domain-checker) | Free lookalike-domain checker (no account): generates typo and homoglyph variants of a domain and shows which ones resolve in DNS, for spotting possible impersonation domains |
+| [Proxmint Blocked Sites](https://proxmint.com/free-proxies/blocked-sites) | Enter a domain and see whether its homepage refuses a datacenter IP but opens for a residential one. Also lists which of the top 1,000 sites do. Free, no signup |
+| [OTI Labs domain report](https://oti-labs.com/lookup) | Free web report on a domain, no signup: WHOIS/RDAP dates and registrar, DNS records, live SSL certificate, subdomains with IPs, and SPF/DMARC/DKIM. Also has an API and an MCP server |
+
 
 
 
@@ -1959,6 +1969,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [ALERTX](https://github.com/projectdiscovery/alterx) | Very fast #go tool for search subdomains. For example, it fin 111 http://tesla.com subdomains in 0.003 seconds. |
 | [Columbus Project](https://columbus.elmasy.com/) | A fast, API-first subdomain discovery service with advanced queries. |
 | [Seekolver](https://github.com/Krypteria/Seekolver) | #python tool for searching and filtering subdomains using different APIs: SecurityTrails, AlienVault, VirusTotal, SpyOnWeb, Crt sh |
+| [SecureXcel Subdomain Finder](https://securexcel.com/tools/subdomain-finder) | Lists the hosts under a domain from certificate transparency logs and a list of common names, and flags aliases that point at a service which no longer answers (subdomain takeover). Runs in the browser, no signup. |
 
 ### [](#cloudfare)Cloudfare
 
@@ -2028,6 +2039,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [CMLabs Tools](https://tools.cmlabs.co/en/technology-lookup) |     |
 | [Snov.io technology checker](https://app.snov.io/techcheck/main) | type name of #webdev technology (jquery, django, wordpress etc) and get the list of websites, which used it. |
 | [WhosBuilt](https://whosbuilt.com/) | Website technology and hosting lookup with source-linked clues to likely builders and owners. Anonymous preview; sign-in for full reports. |
+| [HireSignal](https://hiresignal.dovafy.com/) | Backend technology stack and hiring-intent lookup for 1,285 US/EU tech companies (232 tools such as Snowflake, Kubernetes, Terraform, SOC 2) sourced from official Greenhouse, Lever, and Ashby job boards. Zero-login web explorer, free JSON endpoints, and Remote MCP server; paid plans for bulk API/CSV access. |
 
 ### [](#find-directories)Find directories
 
@@ -2083,6 +2095,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Headlines.Sharethrough.com](https://headlines.sharethrough.com/) | analyzes headlines according to four indicators (strenghts, suggestions, engagement, impression) and gives a score from 1 to 100 |
 | [Wordtune.com](https://wordtune.com/read) | Provide a link to the text of the article or upload a PDF document. In response, the service will give a brief retelling of the main ideas of the text. |
 | [AssetFeed AI Detector](https://assetfeed.com/ai-content-detector) | Estimates how much of an English text reads as AI-written, with per-segment scores. Free check in the browser. |
+| [SlopRadar](https://slopradar.app/) | Scores every word of a text by how likely it is to be AI-written, flags the passages behind the result and states how sure it is. Paste text, upload a document or check a link. Free in the browser, 2,000 words a day without an account. |
 
 ### [](#sound-indefication-and-analyze)Sound indefication and analyze
 
@@ -2321,6 +2334,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Apps66 Image Metadata Inspector](https://apps66.com/image-metadata-inspector) | Free browser-local binary inspector and lossless metadata stripper for JPEG, PNG, and WebP: reads EXIF, GPS coordinates, XMP, IPTC, ICC, ComfyUI/Stable Diffusion AI prompts, and C2PA markers locally with zero uploads and no account. Open-source MIT engine ([repo](https://github.com/PeakProductivity/image-metadata-inspector-core)). |
 | [RemoveDog Metadata Inspector](https://remove.dog/tools/metadata-inspector) | Free browser-local binary inspector for EXIF, GPS, XMP, IPTC, PNG AI prompt chunks, and C2PA container markers in JPEG, PNG, and WebP images (container inspection only; does not cryptographically validate C2PA signatures). Runs locally with zero uploads and no account; MIT-licensed TypeScript/CLI engine ([repo](https://github.com/0xDrummer/metadata-inspector)). |
 | [TagClar](https://tagclar.com/) | Free browser-local binary metadata inspector and lossless remover for JPEG, PNG, WebP, and PDF files (plus local HEIC metadata inspection). Reads and strips EXIF, GPS coordinates, camera tags, XMP, PNG text chunks, and PDF document metadata with optional ICC color profile preservation and zero pixel recompression. Runs locally, nothing is uploaded, no account. |
+| [Priviy Photo Metadata Viewer](https://www.priviy.com/en/metadata-viewer) | Drop a JPEG, PNG, WebP or HEIC photo to see its camera make and model, software, capture date and GPS coordinates, then download a cleaned copy with no metadata. Runs in the browser, nothing is uploaded, no account. Available in 6 languages |
 
 ### [](#face-recognition-and-search)Face recognition and detection
 
@@ -2367,6 +2381,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Hopline](https://forensicworks.github.io/hopline/index.html) | Browser-based Bitcoin forensics tool: follow the money, flag patterns with reasons, label wallets, and write verifiable reports. Fully local-first |
 | [AutoCat](https://autocatsol.com/) | Free, no sign-up, read-only: paste a Solana token mint to see its RugCheck score and flags, the wallets that bundled and funded it, and pool depth at your trade size. 176 browser tools and 42 guides, no wallet connection. |
 | [DexTrading](https://dextrading.com/tracked-wallets) | Free: open any Solana or EVM wallet's DEX swaps, tokens traded and open positions at dextrading.com/wallet/{address}/{chain}, or see who created a coin, its top traders and copycat coins at dextrading.com/tokens/{chain}/{address}; a free account follows up to 100 wallets with alerts on every buy and sell |
+| [Blocklattice](https://blocklattice.io/) | Free, no sign-up: Nano (XNO) block explorer. Open any nano_ address to see its balance, transaction history, representative and known-account label, plus a rich list |
 
 
 # [](#code)Code
@@ -2869,6 +2884,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Hashtray](https://github.com/balestek/hashtray) | A tool for finding publicly available Gravatar profile information associated with an email address or nickname. |
 | [Broadcast Email Header Analyzer](https://sendbroadcast.net/tools/free-email-header-analyzer) | Paste email headers to see SPF, DKIM and DMARC results, alignment with the From domain, and delays between relay hops. Runs in the browser. Free, no signup |
 | [BreachDetect](https://breachdetect.net/domain-breach-check) | Free check, no signup: enter a company domain and see how many of its logins appear in stealer logs (44B+ records from 37M infected machines) and breached databases (808 dumps), which of the company's own sign-in pages they were for, and a masked sample. Full results and API are paid, for businesses only. |
+| [LeakAlert](https://leakalert.net/) | Free check, no signup: enter an email and see whether it appears in data breaches or stealer logs, with the real site names it leaked from and dates. Passwords are only shown after the owner verifies the inbox (paid). |
 | [Have I Been Ransomed?](https://haveibeenransom.com/) | Check whether an email, phone number or company domain appears in ransomware leaks, stealer logs or traditional breaches. Free web search; the API is paid. |
 | [MailVeri](https://mailveri.com/) | Email verification service: checks whether an address exists and reports it as valid, invalid, disposable, catch-all or role-based. Web app, API and MCP server, 1,000 free credits |
 | [Noimosiny](https://noimosiny.com/) | Find profils in 250+ social media by email |
@@ -2928,6 +2944,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Psudohash](https://github.com/t3l3machus/psudohash) | One of the most important problems with nickname/email enumeration is the different spellings of one nickname (like j0hn and jOhn). Psudohash (created for generating password lists) will help automate the enumeration of nickname variants. |
 | [TraceFind](https://tracefind.info/username) | Search a username across about 1,000 sites; each match shows the profile's name, bio, picture and links. |
 | [Username Searcher](https://usernamesearcher.com/) | Searches a username across 1,000+ sites and marks each result as found, available or unknown, with links to the public profiles. Also has single-platform lookups for TikTok, Snapchat and Twitch and a Discord ID lookup. Free, no sign-up. |
+| [SFF](https://sffaddon.com) | Free, no-login web app, browser extension, and Android app that searches public social media profiles across 30+ platforms by real name or username/handle. Separates direct/possible matches from mentions and handles Mastodon federated handles and transliteration variants. |
 
 
 
@@ -3186,6 +3203,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Siftrss.com](https://siftrss.com/) | tool for filtering RSS feeds |
 | [JSON to CSV](https://json-csv.com/) |     |
 | [Textise.net](https://www.textise.net/) | convert the HTML code of a page to TXT |
+| [PDF Redaction & Metadata Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) | Free, zero-upload browser tool (MIT) to inspect PDF files for incomplete black-box redaction text leaks, hidden layers, incremental updates, and Info/XMP metadata without leaving the browser. |
 
 ### [](#imei-and-serial-numbers)IMEI and serial numbers
 
