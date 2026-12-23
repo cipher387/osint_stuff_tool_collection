@@ -383,6 +383,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Legistar Council Meetings (Apify)](https://apify.com/publicrecords/legistar-meetings-scraper) | City council meetings, agenda items, votes and attached documents for any city that publishes on Legistar, each with a link back to the official record. Runs on Apify. |
 | [Street Crime Map](https://streetcrimemap.co.uk/) | Street-level police records for England, Wales and Northern Ireland counted by area and category, with coverage notes. | 
 | [H1DR4 Public Incident Map](https://h1dr4.dev/map) | Browse public incident records by location and open case files with source-linked timelines. Public map and case browsing are free; some private investigation features are paid. |
+| [Diplomatica Factbook](https://diplomatica.io/travel-advisories/) | Compares the travel advisories of eight governments (US, UK, Canada, Japan, Netherlands, New Zealand, France, Taiwan) on one 1-4 scale, with change alerts, sanctions lists and current heads of state for 261 countries and territories. Every figure links to its source. Free, no account. |
 
 ### [](#iran-monitoring)Iran vs USA conflict monitoring
 
