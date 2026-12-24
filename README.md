@@ -1602,6 +1602,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [WAGSCRAPER](https://github.com/riz4d/WaGpScraper) | Scraps Whatsapp Group Links From Google Results And Gives Working Links (with group names and images) |
 | [WhatsApp Checker](http://2chat.co/tools/whatsapp-checker) | An online tool and API that claims to retrieve a WhatsApp profile image using a phone number.|
 | [CheckLeaked WhatsApp Checker](https://whatsapp.checkleaked.cc/) | Enter a phone number to see whether it is registered on WhatsApp, plus the public profile picture, display name, about/status text and personal/business flag. The number is not messaged or notified. Free account with a limited number of lookups; paid credits and an API for bulk |
+| [ProWebLook WhatsApp Checker](https://proweblook.com/whatsapp-number-checker) | Check whether a phone number is registered on WhatsApp and whether it is a business account. The number is not messaged. Free single checks in the browser without signup; paid credits for the API and bulk lists. |
 
 
 ### [](#wechat)WeChat
@@ -2971,6 +2972,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Phone Variant Search](https://no-nonsense-intel.com/phone-variant-search) | Generates search queries for multiple variations of a single phone number, with quick links to Google, Bing, Baidu, and Yandex search. |
 | [Noimosiny](https://noimosiny.com/) | Find profils in 250+ social media by phone number |
 | [TraceFind](https://tracefind.info/phone) | Carrier, country and line type of a number, whether it is on WhatsApp, Telegram, Signal or Facebook, whether it is disposable, spam reports and data breaches containing the number. |
+| [ProWebLook Phone Number Validator](https://proweblook.com/phone-number-validator) | Check whether a phone number is valid and get its line type (mobile, fixed line, VoIP and others), carrier, country and time zone when available. 5 free checks a day without signup; paid API. |
 
 
 ### [](#universal-contact-search-and-leaks-search)Universal Contact Search and Leaks Search
