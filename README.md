@@ -3160,6 +3160,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Evidence Capture — Webpage Archive & Proof](https://chromewebstore.google.com/detail/evidence-capture-%E2%80%94-webpag/ejlmloaheelhdaagibcmimahgmhfhnja)  | Save any web page as a timestamped, hash-verified archive (SHA-256) in one click. Tamper-evident webpage capture and chain-of-custody proof, saved locall  |
 | [ProofSnap](https://chromewebstore.google.com/detail/proofsnap/pmofaiaefjjnfphfdhjaeogelolnikho)  | ProofSnap turns your browser into a trust engine—capturing screenshots that can be proven real, time-bound, and untampered, all anchored on the Numbers Protocol decentralized media network.  |
 | [GetProofAnchor](https://chromewebstore.google.com/detail/getproofanchor/pnbphfjdieoklgdadpnmipaijeaegcch)  | Save web pages as evidence with an eIDAS qualified timestamp: server capture for public pages, browser capture for logged-in pages. |
+| [Web Resource Ledger](https://webresourceledger.com)  | Saves a public web page as a signed WACZ file with a screenshot, the HTML, the HTTP headers and an RFC 3161 timestamp. Anyone can check a capture through its link, without an account. Web UI, API and MCP server. 200 captures a month are free, then 0.05 EUR each. |
 
 
 ### [](#routinedata-extraction-automation)Routine/Data Extraction Automation
