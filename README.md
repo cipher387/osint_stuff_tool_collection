@@ -922,6 +922,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [First YouTube Comment Finder](https://tubepilot.ai/tools/first-comment-finder/) | Free online tool, show exact time and author nickname. The first comments on posts and videos are often left by the author's close friends. Therefore, finding them can be useful for investigations on all social networks.  |
 | [AI Comment Exporter](https://aicommentexporter.com/youtube-comment-exporter/) | Paste a YouTube video link to read, search and filter its first 500 comments for free without login, then export all comments and replies to Excel-ready CSV or JSON. Also works for TikTok, Instagram, X and Reddit. Paid per exported row, from $10 top-up |
 | [ScrapingRabbit YouTube Comment Extractor](https://scrapingrabbit.com/free-tools/youtube-comment-extractor) | Paste a video link to read its top comments with author, date, likes and reply count, and copy them all. No account. |
+| [InsightSocial YouTube Comment Downloader](https://www.insightsocial.app/tools/youtube-comment-downloader) | Paste a video link to download its top-level comments as CSV: username, text, likes, reply count, date. Preview without an account. |
 
 
 #### Other tools
@@ -1064,6 +1065,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | --- | --- |
 | [Map of Reddit](https://anvaka.github.io/map-of-reddit/?x=255000&y=381000&z=615624.4584051393) | an alternative format for interacting with Reddit |
 | [Reddit Insvestigator](https://www.redditinvestigator.com/) |     |
+| [InsightSocial Reddit Comment Exporter](https://www.insightsocial.app/tools/reddit-comment-exporter) | Paste a post link to export its comments as CSV with author, score, date, depth and parent ID. Preview without an account. |
 | [redditcommentsearch.com](http://redditcommentsearch.com) | getting a list of all comments by a Reddit user with a certain name |
 | [dashboard.laterforreddit.com/analysis](https://dashboard.laterforreddit.com/analysis) | examine popular post trends for a given subreddit |
 | [Reddit Timer](https://ebof1223-reddit-timer.netlify.app/) | Get last week's hourly activity schedule for a specific subreddit |
