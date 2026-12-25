@@ -1957,7 +1957,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Impostro](https://impostro.com/lookalike-domain-checker) | Free lookalike-domain checker (no account): generates typo and homoglyph variants of a domain and shows which ones resolve in DNS, for spotting possible impersonation domains |
 | [Proxmint Blocked Sites](https://proxmint.com/free-proxies/blocked-sites) | Enter a domain and see whether its homepage refuses a datacenter IP but opens for a residential one. Also lists which of the top 1,000 sites do. Free, no signup |
 | [OTI Labs domain report](https://oti-labs.com/lookup) | Free web report on a domain, no signup: WHOIS/RDAP dates and registrar, DNS records, live SSL certificate, subdomains with IPs, and SPF/DMARC/DKIM. Also has an API and an MCP server |
-| [DomainKits](https://domainkits.com/) | Search newly registered domains by keyword or TLD, or browse them all, with filters for date, length, nameserver, MX and more. Reverse nameserver (NS) lookup and subdomain finder. Also WHOIS/RDAP, DNS, expired domains and typosquats, with an API and an MCP server |
+| [DomainKits](https://domainkits.com/) | Search newly registered domains by keyword or TLD, or browse them all, with filters for date, length, nameserver, MX and more: 60 days of data across major TLDs, updated every 15 minutes. Reverse nameserver (NS) lookup, updated daily, and subdomain finder. Also WHOIS/RDAP, DNS, expired domains and typosquats, with an API and an MCP server |
 
 
 
