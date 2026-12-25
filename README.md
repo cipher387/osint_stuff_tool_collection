@@ -1136,6 +1136,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Twitch Insights](https://twitchinsights.net/) | Account stats; Game ranking; Extensions stats; List of all Twitch bot; Check user status by nickname or ID; List of Twitch team (history before 2020) |
 | [Twitch Followage Tool](https://streamscharts.com/tools/followage) | Enter the Twitch username and get a complete list of channels he/she follows (with start dates) |
 | [BadgeBase](https://badgebase.co/) | Complete database of global badges and emotes of Twitch chat. Updates automatically and sends notifications when new items appear. |
+| [NoSub M3U8 Inspector](https://nosubapp.com/m3u8-inspector) | Inspect HLS/M3U8 playlists, available resolutions, and stream variants for available Twitch and Kick VODs in the browser (no login required) |
+| [NoSub VOD Checker](https://nosubapp.com/vod-checker) | Check whether a Twitch or Kick VOD source link is still accessible before playback (no login required) |
 
 
 
