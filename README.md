@@ -1555,6 +1555,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 |  >_ [4CAT](https://github.com/digitalmethodsinitiative/4cat) | Capture and Analysis Toolkit provides modular data capture & analysis for a variety of social media platforms. |
 |  >_ [Telegram Scraper](https://github.com/unnohwn/telegram-scraper) | Scrape messages from multiple channels, download media files, export data to JSON/CSV formats or SQLite database storage|
 |  >_ [Telegram Media Downloader](https://github.com/Dineshkarthik/telegram_media_downloader) | Download media files from a telegram conversation/chat/channel up to 2GiB per file. |
+|  >_ [Pulpit](https://github.com/giovabal/pulpit) | Self-hosted web app that crawls the public Telegram channels you choose, maps who forwards and mentions whom, detects communities and ranks the channels, then writes an interactive network map with tables and CSV/GEXF/GraphML files. Open source, uses your own Telegram API credentials. |
 
 
 #### Online tools
