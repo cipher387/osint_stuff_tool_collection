@@ -3212,6 +3212,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [JSON to CSV](https://json-csv.com/) |     |
 | [Textise.net](https://www.textise.net/) | convert the HTML code of a page to TXT |
 | [PDF Redaction & Metadata Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) | Free, zero-upload browser tool (MIT) to inspect PDF files for incomplete black-box redaction text leaks, hidden layers, incremental updates, and Info/XMP metadata without leaving the browser. |
+| [Fileverity PDF Metadata Viewer](https://fileverity.com/en/pdf-metadata-viewer) | Free browser-based PDF properties viewer: title, author, creator and producer software, creation and modification dates, page count, incremental saved versions, digital signatures and content added after the last signature, plus the SHA-256 hash. Nothing is uploaded, no account. Available in 7 languages |
 
 ### [](#imei-and-serial-numbers)IMEI and serial numbers
 
