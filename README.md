@@ -1862,6 +1862,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 
 | Link | Description |
 | --- | --- |
+| [IsIPOK](https://github.com/RogueAI2077/isipok) | Zero-dependency Node.js CLI (MIT) and web companion (isipok.com) for IP purity and fake-residential-IP forensics: cross-checks multi-source geolocation, RIR RDAP registration history, BGP upstream hosting ratio, Geofeed multi-region declarations, PTR reverse DNS, 15 public DNSBLs, and 20-IP batch comparison without storing queried IPs. |
 | [WhoisFreaks](https://whoisfreaks.com/) | Live, historical and reverse WHOIS (search by owner, company, email or keyword), DNS history, subdomains, SSL and IP reputation lookups. 7,800+ TLDs, 4.6B+ WHOIS records. Free web lookups without signup; API partly free (500 credits on signup) |
 | [VPSding IP Lab](https://vpsding.com/en/ip/) | Free, zero-signup 32-source IP reputation and OSINT lookup tool fusing 16 open threat lists (AbuseIPDB, IPsum, FireHOL, Spamhaus DROP), 9 real-time DNSBLs (Barracuda, DroneBL, SpamCop, UCEPROTECT), 6 external risk engines (Scamalytics, ProxyCheck, IP-API, IPQuery, StopForumSpam, Shodan InternetDB), /24 subnet neighbor pollution, RDAP, and PTR reverse DNS. Also supports CLI lookup via curl. |
 | [@UniversalSearchBot](https://t.me/UniversalSearchBot) | telegram bot finding information about email, russian phone number, domain or IP |
