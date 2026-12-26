@@ -1844,6 +1844,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [QuantaScan](https://quantashield.org/quantascan/) | External check of a domain as seen from the Internet: certificate, TLS 1.0 to 1.3, HTTPS redirect and HSTS, hybrid post-quantum key exchange (X25519MLKEM768 and two other groups, with the certificate algorithm reported separately), SPF, DKIM, DMARC, MX, DNSSEC and CAA. Plain-English findings with no overall score and a 30-day share link. Free, no signup |
 | [HackerMe](https://hackerme.ai/) | External website security scanner with a free tier and plain-language reports. |
 | [ScanMalware](https://scanmalware.com/) | Free AI URL security scanner: opens a link in isolated analysis environments and shows the redirect chain, requests, TLS certificate, technologies and a screenshot, checked against YARA, antivirus and IDS rules, threat feeds and AI, which names the scam type of suspicious pages. Every public scan is searchable by domain, IP, ASN, JARM or favicon hash. |
+| [Hidden Links Checker](https://arabyhost.com/en/tools/hidden-links-checker/) | Opens a page three ways (as a visitor, as a robot and as if coming from Google) and lists the hidden links it finds, such as gambling or pharma links planted in a hacked site, and how each one is hidden. Free, no account. |
 
 
 
