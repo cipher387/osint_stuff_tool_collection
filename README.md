@@ -895,7 +895,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [ReelTime AI](https://reeltime-ai.web.app) | Search inside YouTube transcripts by keyword. Instantly jump to timestamps where your topic appears. |
 | [YtGrep](https://pypi.org/project/ytgrep/) | A tool for quick text search of subtitles in YouTube videos. Supports regular expressions and searching across multiple videos. |
 | [Eightify](https://chrome.google.com/webstore/detail/eightify-ai-youtube-summa/cdcpabkolgalpgeingbdcebojebfelgb/related) | ChatGPT YouTube summary |
-| [GetYouTubeTranscript](https://getyoutubetranscript.com) | Paste a YouTube link to get the transcript with timestamps. Export as SRT, VTT, JSON, CSV, Markdown or TXT. Also has an API. Free account with 100 credits (one-time), paid plans from $5/month |
+| [GetYouTubeTranscript](https://getyoutubetranscript.com) | Paste a YouTube link to get the transcript with timestamps. Export as SRT, VTT, JSON, CSV, Markdown or TXT. Also has an API. Free account with 100 credits (one-time), paid plans from $5/month 
+| [NeuLume OCR](https://ocr.neulume.ai/en/video/) | Extract on-screen text (hardcoded subtitles, captions, overlays) from video files (MP4/MOV/M4V) and images (PNG/JPG/WebP) into TXT, SRT or VTT with timestamps. Web app, API and local MCP server. Commercial: 300-credit / 5-file free trial without login, one-time credit packs from $4.99 |
 
 
 #### Comments
@@ -922,6 +923,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [First YouTube Comment Finder](https://tubepilot.ai/tools/first-comment-finder/) | Free online tool, show exact time and author nickname. The first comments on posts and videos are often left by the author's close friends. Therefore, finding them can be useful for investigations on all social networks.  |
 | [AI Comment Exporter](https://aicommentexporter.com/youtube-comment-exporter/) | Paste a YouTube video link to read, search and filter its first 500 comments for free without login, then export all comments and replies to Excel-ready CSV or JSON. Also works for TikTok, Instagram, X and Reddit. Paid per exported row, from $10 top-up |
 | [ScrapingRabbit YouTube Comment Extractor](https://scrapingrabbit.com/free-tools/youtube-comment-extractor) | Paste a video link to read its top comments with author, date, likes and reply count, and copy them all. No account. |
+| [InsightSocial YouTube Comment Downloader](https://www.insightsocial.app/tools/youtube-comment-downloader) | Paste a video link to download its top-level comments as CSV: username, text, likes, reply count, date. Preview without an account. |
+| [YouTube Comments Scraper (Apify)](https://apify.com/getascraper/youtube-comments-scraper) | Export comments and replies from YouTube videos, Shorts or a channel's newest videos, sorted by top or newest, with an optional date cutoff. No YouTube login. Runs on Apify, paid per comment and per video. |
 
 
 #### Other tools
@@ -1064,6 +1067,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | --- | --- |
 | [Map of Reddit](https://anvaka.github.io/map-of-reddit/?x=255000&y=381000&z=615624.4584051393) | an alternative format for interacting with Reddit |
 | [Reddit Insvestigator](https://www.redditinvestigator.com/) |     |
+| [InsightSocial Reddit Comment Exporter](https://www.insightsocial.app/tools/reddit-comment-exporter) | Paste a post link to export its comments as CSV with author, score, date, depth and parent ID. Preview without an account. |
 | [redditcommentsearch.com](http://redditcommentsearch.com) | getting a list of all comments by a Reddit user with a certain name |
 | [dashboard.laterforreddit.com/analysis](https://dashboard.laterforreddit.com/analysis) | examine popular post trends for a given subreddit |
 | [Reddit Timer](https://ebof1223-reddit-timer.netlify.app/) | Get last week's hourly activity schedule for a specific subreddit |
@@ -1555,6 +1559,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 |  >_ [4CAT](https://github.com/digitalmethodsinitiative/4cat) | Capture and Analysis Toolkit provides modular data capture & analysis for a variety of social media platforms. |
 |  >_ [Telegram Scraper](https://github.com/unnohwn/telegram-scraper) | Scrape messages from multiple channels, download media files, export data to JSON/CSV formats or SQLite database storage|
 |  >_ [Telegram Media Downloader](https://github.com/Dineshkarthik/telegram_media_downloader) | Download media files from a telegram conversation/chat/channel up to 2GiB per file. |
+|  >_ [Pulpit](https://github.com/giovabal/pulpit) | Self-hosted web app that crawls the public Telegram channels you choose, maps who forwards and mentions whom, detects communities and ranks the channels, then writes an interactive network map with tables and CSV/GEXF/GraphML files. Open source, uses your own Telegram API credentials. |
 
 
 #### Online tools
@@ -1844,6 +1849,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [QuantaScan](https://quantashield.org/quantascan/) | External check of a domain as seen from the Internet: certificate, TLS 1.0 to 1.3, HTTPS redirect and HSTS, hybrid post-quantum key exchange (X25519MLKEM768 and two other groups, with the certificate algorithm reported separately), SPF, DKIM, DMARC, MX, DNSSEC and CAA. Plain-English findings with no overall score and a 30-day share link. Free, no signup |
 | [HackerMe](https://hackerme.ai/) | External website security scanner with a free tier and plain-language reports. |
 | [ScanMalware](https://scanmalware.com/) | Free AI URL security scanner: opens a link in isolated analysis environments and shows the redirect chain, requests, TLS certificate, technologies and a screenshot, checked against YARA, antivirus and IDS rules, threat feeds and AI, which names the scam type of suspicious pages. Every public scan is searchable by domain, IP, ASN, JARM or favicon hash. |
+| [Hidden Links Checker](https://arabyhost.com/en/tools/hidden-links-checker/) | Opens a page three ways (as a visitor, as a robot and as if coming from Google) and lists the hidden links it finds, such as gambling or pharma links planted in a hacked site, and how each one is hidden. Free, no account. |
 
 
 
@@ -1957,7 +1963,8 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Impostro](https://impostro.com/lookalike-domain-checker) | Free lookalike-domain checker (no account): generates typo and homoglyph variants of a domain and shows which ones resolve in DNS, for spotting possible impersonation domains |
 | [Proxmint Blocked Sites](https://proxmint.com/free-proxies/blocked-sites) | Enter a domain and see whether its homepage refuses a datacenter IP but opens for a residential one. Also lists which of the top 1,000 sites do. Free, no signup |
 | [OTI Labs domain report](https://oti-labs.com/lookup) | Free web report on a domain, no signup: WHOIS/RDAP dates and registrar, DNS records, live SSL certificate, subdomains with IPs, and SPF/DMARC/DKIM. Also has an API and an MCP server |
-
+| [DomainKits](https://domainkits.com/) | Search newly registered domains by keyword or TLD, or browse them all, with filters for date, length, nameserver, MX and more: 60 days of data across major TLDs, updated every 15 minutes. Reverse nameserver (NS) lookup, updated daily, and subdomain finder. Also WHOIS/RDAP, DNS, expired domains and typosquats, with an API and an MCP server |
+| [IsIPOK](https://github.com/RogueAI2077/isipok) | Zero-dependency Node.js CLI (MIT) and web companion (isipok.com) for IP purity and fake-residential-IP forensics: cross-checks multi-source geolocation, RIR RDAP registration history, BGP upstream hosting ratio, Geofeed multi-region declarations, PTR reverse DNS, 15 public DNSBLs, and 20-IP batch comparison without storing queried IPs. |
 
 
 
@@ -2974,6 +2981,8 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [TraceFind](https://tracefind.info/phone) | Carrier, country and line type of a number, whether it is on WhatsApp, Telegram, Signal or Facebook, whether it is disposable, spam reports and data breaches containing the number. |
 | [ProWebLook Phone Number Validator](https://proweblook.com/phone-number-validator) | Check whether a phone number is valid and get its line type (mobile, fixed line, VoIP and others), carrier, country and time zone when available. 5 free checks a day without signup; paid API. |
 | [BulkPhoneValidator](https://bulkphonevalidator.com/) | Validate phone numbers across 245+ countries and check US/Canada carrier OCN, cell vs. landline line type, vacant/555 exchanges, and VoIP/TextNow risk (364k+ NANPA/CNAC prefixes). Unlimited free browser lookups and 50-row bulk passes without signup; optional paid CSV/API. |
+| [WhoseNo](https://www.whoseno.com/) | Free reverse phone lookup with user-submitted caller reports (spam, scam, telemarketer) and carrier or area clues where available. Lookup sections for 27 countries. No account needed. |
+| [Arab Phone Number Checker](https://arabybot.com/tools/arab-phone-number-checker?lang=en) | Is a number from one of the 22 Arab countries valid, mobile or landline, and which network was its range given to, with the international form. Free JSON API without a key. |
 
 
 ### [](#universal-contact-search-and-leaks-search)Universal Contact Search and Leaks Search
