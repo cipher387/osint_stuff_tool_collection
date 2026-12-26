@@ -922,6 +922,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [First YouTube Comment Finder](https://tubepilot.ai/tools/first-comment-finder/) | Free online tool, show exact time and author nickname. The first comments on posts and videos are often left by the author's close friends. Therefore, finding them can be useful for investigations on all social networks.  |
 | [AI Comment Exporter](https://aicommentexporter.com/youtube-comment-exporter/) | Paste a YouTube video link to read, search and filter its first 500 comments for free without login, then export all comments and replies to Excel-ready CSV or JSON. Also works for TikTok, Instagram, X and Reddit. Paid per exported row, from $10 top-up |
 | [ScrapingRabbit YouTube Comment Extractor](https://scrapingrabbit.com/free-tools/youtube-comment-extractor) | Paste a video link to read its top comments with author, date, likes and reply count, and copy them all. No account. |
+| [YouTube Comments Scraper (Apify)](https://apify.com/getascraper/youtube-comments-scraper) | Export comments and replies from YouTube videos, Shorts or a channel's newest videos, sorted by top or newest, with an optional date cutoff. No YouTube login. Runs on Apify, paid per comment and per video. |
 
 
 #### Other tools
