@@ -2980,6 +2980,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Noimosiny](https://noimosiny.com/) | Find profils in 250+ social media by phone number |
 | [TraceFind](https://tracefind.info/phone) | Carrier, country and line type of a number, whether it is on WhatsApp, Telegram, Signal or Facebook, whether it is disposable, spam reports and data breaches containing the number. |
 | [ProWebLook Phone Number Validator](https://proweblook.com/phone-number-validator) | Check whether a phone number is valid and get its line type (mobile, fixed line, VoIP and others), carrier, country and time zone when available. 5 free checks a day without signup; paid API. |
+| [BulkPhoneValidator](https://bulkphonevalidator.com/) | Validate phone numbers across 245+ countries and check US/Canada carrier OCN, cell vs. landline line type, vacant/555 exchanges, and VoIP/TextNow risk (364k+ NANPA/CNAC prefixes). Unlimited free browser lookups and 50-row bulk passes without signup; optional paid CSV/API. |
 | [WhoseNo](https://www.whoseno.com/) | Free reverse phone lookup with user-submitted caller reports (spam, scam, telemarketer) and carrier or area clues where available. Lookup sections for 27 countries. No account needed. |
 | [Arab Phone Number Checker](https://arabybot.com/tools/arab-phone-number-checker?lang=en) | Is a number from one of the 22 Arab countries valid, mobile or landline, and which network was its range given to, with the international form. Free JSON API without a key. |
 
