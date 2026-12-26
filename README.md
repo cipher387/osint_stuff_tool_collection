@@ -1570,6 +1570,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | 🌐 [Telegram Username to ID](https://noimosiny.com/modules) | Convert a Telegram username to retrieve their current ID, display name and role (login to run tool). |
 | 🌐 [Telegram Channel Scraper](https://apify.com/librevlad/telegram-channel-scraper-cheap) | Export posts, views, reactions and media of public Telegram channels to JSON/CSV without an account (paid Apify actor) |
 | 🌐 [Telegram Channel Scraper: Posts & Comments](https://apify.com/artem_romanov/telegram-channels) | Export posts of public Telegram channels and the comments under them, filter by keyword and date, get only new posts on a schedule, or compare channels by subscribers and engagement. No Telegram account. Paid per result on Apify. |
+| 🌐 [ChanTrace](https://chantrace.com/) | Read any public channel without an account; lists missing post numbers and checks each with Telegram's official embed (album part, deleted or hidden). RSS feed and CSV/JSON export. Free, no login. |
 
 
 
