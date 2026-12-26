@@ -2973,6 +2973,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Noimosiny](https://noimosiny.com/) | Find profils in 250+ social media by phone number |
 | [TraceFind](https://tracefind.info/phone) | Carrier, country and line type of a number, whether it is on WhatsApp, Telegram, Signal or Facebook, whether it is disposable, spam reports and data breaches containing the number. |
 | [ProWebLook Phone Number Validator](https://proweblook.com/phone-number-validator) | Check whether a phone number is valid and get its line type (mobile, fixed line, VoIP and others), carrier, country and time zone when available. 5 free checks a day without signup; paid API. |
+| [Arab Phone Number Checker](https://arabybot.com/tools/arab-phone-number-checker?lang=en) | Is a number from one of the 22 Arab countries valid, mobile or landline, and which network was its range given to, with the international form. Free JSON API without a key. |
 
 
 ### [](#universal-contact-search-and-leaks-search)Universal Contact Search and Leaks Search
