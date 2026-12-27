@@ -913,6 +913,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [YouTube comment finder and downloader](https://ytbcomments.com) | Easy to find any youtube video comments and download it free     |
 | [YouTube comment downloader](https://github.com/egbertbouman/youtube-comment-downloader) | easy to install and fast tool for downloading YouTube comments in txt/json. Does NOT require authorization or API keys. |
 | [Hadzy.com](https://hadzy.com/) | YouTube comment search) |
+| [Comment History](https://commenthistory.com) | Load the comments of any YouTube video, search them by keyword or username, sort, view replies, export CSV/JSON, pick a random commenter |
 | [Ytcs](https://github.com/lettapp/ytcs) | Google chrome extension to search YouTube comments without leaving the site (link to source code) |
 | [YouTube Comment Search](https://chrome.google.com/webstore/detail/ycs-youtube-comment-searc/pmfhcilikeembgbiadjiojgfgcfbcoaa/related) |  Chrome Extension   |
 | [YouTube Timestamp Comments](https://chrome.google.com/webstore/detail/youtube-timestamp-comment/khngjoedfeicfbjlcfmiigbokbnlibei/related) | Extension finds all the timestamps in YouTube video comments and arranges them in chronological order. |
