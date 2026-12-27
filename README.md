@@ -3321,6 +3321,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Autotouch AI](https://www.autotouch.ai) | (PAID, 50 free credits on signup; interactive homepage demo without signup) B2B company research, verified work email and mobile number enrichment, Research Tables, REST API, and hosted Streamable HTTP MCP server for Claude, ChatGPT, and Codex. |
 | [ConsigneeHQ](https://consigneehq.com/check-an-enquiry/) | Paste a purchase enquiry or upload a purchase order. Points out warning signs in the text and looks up the company in import records (HMRC, US FDA, Canada), GLEIF, Companies House and US, UK and UN sanctions lists. 1 free check a day without an account. |
 | [Chief Index](https://chiefindex.com/) | Free no-login SEC EDGAR corporate leadership and CEO intelligence database covering 37,784 tenures across 45,722 US public issuers, Form 8-K handovers, and CC BY 4.0 open datasets |
+| [vimplement OFAC Sanctions & Public Records](https://vimplement-tools.pages.dev/ofac-sanctions-checker/) | Free, zero-signup browser screening against the US Treasury OFAC SDN sanctions list (names, aliases, entity IDs, programs), alongside free official-source web checkers for SEC EDGAR Forms 4/8-K/13F/D, SAM.gov, EU TED tenders, Norway Brreg company and CEO records, and CISA KEV/NVD CVEs (also available via zero-auth remote MCP and MIT stdio servers on [GitHub](https://github.com/bergvictor/vimplement-mcp-toolkit)). |
 
 
 
