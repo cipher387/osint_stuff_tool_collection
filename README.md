@@ -384,6 +384,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Street Crime Map](https://streetcrimemap.co.uk/) | Street-level police records for England, Wales and Northern Ireland counted by area and category, with coverage notes. | 
 | [H1DR4 Public Incident Map](https://h1dr4.dev/map) | Browse public incident records by location and open case files with source-linked timelines. Public map and case browsing are free; some private investigation features are paid. |
 | [Diplomatica Factbook](https://diplomatica.io/travel-advisories/) | Compares the travel advisories of eight governments (US, UK, Canada, Japan, Netherlands, New Zealand, France, Taiwan) on one 1-4 scale, with change alerts, sanctions lists and current heads of state for 261 countries and territories. Every figure links to its source. Free, no account. |
+| [India Election Results Open Data (ChunavUpdate.com)](https://chunavupdate.com/en/open-data/) | 107 machine-readable CC BY 4.0 JSON datasets and CSV tables compiled from official Election Commission of India (ECI) and State Election Commission (SEC) records (1951–2026), with SHA-256 manifest, [GitHub repo](https://github.com/chunavupdate/india-election-results-open-data), [Zenodo DOI](https://doi.org/10.5281/zenodo.25494139), and [Figshare DOI](https://doi.org/10.6084/m9.figshare.35501458). |
 
 ### [](#iran-monitoring)Iran vs USA conflict monitoring
 
