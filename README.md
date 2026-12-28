@@ -2021,7 +2021,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Ransomware Live Search](https://www.ransomware.live/search) | Search across victims, groups & press. |
 | [SOCRadar Ransomware Intelligence](https://ransomware.socradar.io/victims) | Search victim list. |
 | [Ransomtracker](https://ransomnews.com/ransomtracker/) | A continuously updated index of ransomware leak sites: every victim listing as the operators publish it, who posted it and when. Built to make the leak-site economy visible, searchable and citable. |
-
+| [Threat Landscape](https://threatlandscape.io/) | Ransomware and data-leak claims from darknet leak sites, searchable next to public threat reports on the same groups. Alerts for named suppliers on the Business plan. Paid. |
 
 
 
