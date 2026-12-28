@@ -2318,6 +2318,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Florence-2](https://huggingface.co/spaces/gokaygokay/Florence-2) | A free online tool for recognizing handwritten text. Select “More detailed caption” for handwriting recognition. |
 | [ZEROX OCR](https://github.com/getomni-ai/zerox) | A quality open source text recognition tool that works very well with complex infographics.|
 | [Ovis1.6-Gemma2-9B](https://huggingface.co/spaces/AIDC-AI/Ovis1.6-Gemma2-9B) | A language model that is good at image identification (handwriting translation, photo geolocation, multiple symbol recognition, etc.) It is open source and can be implemented in different tools. |
+| [Hidden AI Watermark Check](https://maxintel.org/hidden-ai-watermark-check.html) | Look inside a picture or voice clip for invisible marks left by AI tools (TrustMark, Stable Diffusion, AudioSeal) and saved prompts. Runs in the browser, free, no upload |
 
 ### [](#exif-analyze-and-editing)Exif Analyze and editing
 
