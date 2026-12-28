@@ -1852,7 +1852,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [HackerMe](https://hackerme.ai/) | External website security scanner with a free tier and plain-language reports. |
 | [ScanMalware](https://scanmalware.com/) | Free AI URL security scanner: opens a link in isolated analysis environments and shows the redirect chain, requests, TLS certificate, technologies and a screenshot, checked against YARA, antivirus and IDS rules, threat feeds and AI, which names the scam type of suspicious pages. Every public scan is searchable by domain, IP, ASN, JARM or favicon hash. |
 | [Hidden Links Checker](https://arabyhost.com/en/tools/hidden-links-checker/) | Opens a page three ways (as a visitor, as a robot and as if coming from Google) and lists the hidden links it finds, such as gambling or pharma links planted in a hacked site, and how each one is hidden. Free, no account. |
-
+| [IsDownNow](https://isdownnow.com/) | Free real-time website availability and outage checker — tests any URL's HTTP status, response time, and reachability with no signup required. |
 
 
 ### [](#favicon-search)Favicon search
