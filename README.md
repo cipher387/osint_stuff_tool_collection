@@ -1609,6 +1609,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [WhatsApp Checker](http://2chat.co/tools/whatsapp-checker) | An online tool and API that claims to retrieve a WhatsApp profile image using a phone number.|
 | [CheckLeaked WhatsApp Checker](https://whatsapp.checkleaked.cc/) | Enter a phone number to see whether it is registered on WhatsApp, plus the public profile picture, display name, about/status text and personal/business flag. The number is not messaged or notified. Free account with a limited number of lookups; paid credits and an API for bulk |
 | [ProWebLook WhatsApp Checker](https://proweblook.com/whatsapp-number-checker) | Check whether a phone number is registered on WhatsApp and whether it is a business account. The number is not messaged. Free single checks in the browser without signup; paid credits for the API and bulk lists. |
+| [whatsapp-export-verify](https://github.com/Cleoooyan/whatsapp-export-verify) | Zero-dependency offline Node.js CLI to inspect exported #WhatsApp .txt/.zip chats and verify file SHA-256 checksums. |
 
 
 ### [](#wechat)WeChat
