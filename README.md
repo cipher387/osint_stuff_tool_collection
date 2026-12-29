@@ -1358,6 +1358,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | --- | --- |
 | [steamdb.info/calculator](https://steamdb.info/calculator/) | shows how much money has been spent on games in Steam by a particular user |
 | [Steam Osint Tool](https://github.com/matiash26/Steam-OSINT-TOOL) | Enter the link to the user's Steam profile to get a list of his or her closed "friends" and a list of his or her public comments. |
+| [SteamID Finder](https://steamvaults.org/tools/steam-id-finder) | Converts a Steam profile link, custom URL name, CS2 friend code or Dota 2 friend ID to SteamID64, STEAM_0, SteamID3, account ID and hex. Also works for private profiles. Free, no sign-in. |
 
 
 
