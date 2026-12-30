@@ -944,7 +944,6 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Jump Cutter](https://chrome.google.com/webstore/detail/jump-cutter/lmppdpldfpfdlipofacekcfleacbbncp/related) | An extension for those who watch university lectures on #YouTube and want to save their time. It identifies chunks where the lecturer writes silently on the board (or is just silent) and plays them back at double speed... |
 | [YouGlish](https://youglish.com/) | Type a random phrase in English and listen to native speakers pronounce it in YouTube videos. |
 | [Anylizer.com](https://anilyzer.com/) | Watch frame by frame and slow motion YouTube and Vimeo) |
-| [watchframebyframe.com](http://www.watchframebyframe.com/) | Watch frame by frame YouTube and Vimeo |
 | [YouTube Booster](https://chrome.google.com/webstore/detail/youtube-booster/dajnidicmkknmmbapmmmlemjdfolgjnf/related) | This extension selects frames from videos and generates quick links to find them on Google and TinEye! |
 | [YouTube channel archiver](https://github.com/dmn001/youtube_channel_archiver) | Tool for automation downloading video, thumbnails and comments text from target YouTube channel (or channels). |
 | [YouTube Screen Capture](https://github.com/mrwnwttk/youtube_stream_capture) | allows you to download a stream in pieces and then merge them. |
@@ -2154,6 +2153,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Tagrum](https://targum.video/) | Upload a video file to the site or leave a link to the video. Wait a few minutes. Get a subtitled version of the video in English (other languages will probably be available later). |
 | [Scene Edit Detection](https://huggingface.co/spaces/fffiloni/scene-edit-detection) | A tool to help speed up and automate your video viewing. It highlights the frames where a new scene begins and allows you to quickly analyze the key semantic parts of the video. |
 | [imgmov Last Frame Extractor](https://imgmov.com/extract-last-frame-from-video) | Inspect the end of a local video and export a selected frame as PNG in the browser; free and no account required. |
+| [Musepool Video to Frames](https://musepool.art/en/video-to-frames) | Extract full-size stills from a saved MP4, MOV or WebM: one per scene, every N seconds, or a single frame. Runs in the browser, free, no upload or account |
 | [Yap Audio to Text](https://yapapp.cc/audio-to-text) | Free in-browser transcription of video and audio files into text or SRT/VTT subtitles. Files are processed on your own computer and never uploaded, useful for sensitive recordings. |
 | [Max Intel Video Person Tracker](https://maxintel.org/video-person-tracker.html) | Find each person in a video and jump to every appearance by timestamp. Runs in the browser, free, no upload or account |
 | [PenReader](https://maxintel.org/penreader/) | Reconstruct and read handwriting from a video of the pen moving. Runs in the browser, open source, no upload |
