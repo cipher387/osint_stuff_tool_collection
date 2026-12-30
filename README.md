@@ -863,6 +863,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [RecentReborn](https://recentreborn.com/) | Search Instagram, TikTok and YouTube recent posts in one place. Partly free. |
 | [Quick YouTube Advanced Search](https://playlists.at/youtube/search/) | YouTube doesn't have many advanced search operators and they're easy to remember. But for those who haven't yet, there's this very simple and free online tool. |
 | [YouFilter](https://chrome.google.com/webstore/detail/youfilter-â-youtube-advan/lnlanlnejphdbhplbgokklmgfbjphigi/related?hl=ru) | An extension that displays #YouTube search results in a table with very detailed information about each video (including quick links to the channel owner's contacts). It's can to download the results in CSV. |
+| [Who Sponsors](https://whosponsors.org) | Shows which brands sponsored a YouTube channel and which channels a brand sponsored. Every entry links to the second the ad starts. Free, no account. |
 
 #### Search deleted and unlisted videos
 
