@@ -319,7 +319,6 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | --- | --- |
 | [Track Trace](https://www.track-trace.com/container) | Tracking a shipping container by number |
 | [Container Tracking](http://container-tracking.org/) | Tracking a shipping container by number |
-| [Searates container tracking](https://www.searates.com/container/tracking/) | Tracking a shipping container by number |
 | [CMA Voyage Finder](https://www.cma-cgm.com/ebusiness/schedules/voyage) | Search for voyage details by voyage number or ship name |
 | [The Shipping Database](https://theshippingdatabase.com/) | Comprehensive archive of the world ships. There is even data for 1820!!!!!!! |
 | [Submarinecablemap.com](https://www.submarinecablemap.com/) | Submarine communications cables map |
@@ -329,6 +328,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Live Cruise Ship Tracker](https://www.livecruiseshiptracker.com/) | Large catalogue of cruise ship research materials: - map with trackers; - timetables; - webcams on decks and in ports; - elaborate thematic news aggregator |
 | [Track Trace](https://track-trace.com/container) | A free online tool that uses a shipping container number to determine which company it belongs to and automatically redirects to company's website to track it. |
 | [Gangway AIS](https://gangwayais.com/) | live vessel chart with a free page for each port: vessels expected, vessels waiting at anchor by name and the median wait at anchor; vessel pages show particulars and recent port calls |
+| [Container number check](https://tradeint.io/tools/container-number-check/) | Tests the check digit of a shipping container number (ISO 6346) and shows the sum. Useful when a number read from a photo or a document returns nothing in a tracker: a failed check usually means a character is wrong. A passed check does not prove the number is right. It does not track the container. |
 
 
 ### [](#railway)Railway
