@@ -1973,6 +1973,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [OTI Labs domain report](https://oti-labs.com/lookup) | Free web report on a domain, no signup: WHOIS/RDAP dates and registrar, DNS records, live SSL certificate, subdomains with IPs, and SPF/DMARC/DKIM. Also has an API and an MCP server |
 | [DomainKits](https://domainkits.com/) | Search newly registered domains by keyword or TLD, or browse them all, with filters for date, length, nameserver, MX and more: 60 days of data across major TLDs, updated every 15 minutes. Reverse nameserver (NS) lookup, updated daily, and subdomain finder. Also WHOIS/RDAP, DNS, expired domains and typosquats, with an API and an MCP server |
 | [IsIPOK](https://github.com/RogueAI2077/isipok) | Zero-dependency Node.js CLI (MIT) and web companion (isipok.com) for IP purity and fake-residential-IP forensics: cross-checks multi-source geolocation, RIR RDAP registration history, BGP upstream hosting ratio, Geofeed multi-region declarations, PTR reverse DNS, 15 public DNSBLs, and 20-IP batch comparison without storing queried IPs. |
+| [BlueTeamKit SPF & DMARC Checker](https://blueteamkit.com/spf-dmarc-checker/) | Looks up a domain's SPF and DMARC records, plus DKIM if you give a selector, and explains basic findings. Free, no signup |
 
 
 
