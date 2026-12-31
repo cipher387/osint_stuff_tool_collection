@@ -2577,6 +2577,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Whiteintel Darkweb Check](https://whiteintel.io/) | Check your Dark Web Exposure. Enter a domain or email to detect your leak exposure in seconds |
 | [SocRadar Darkweb Report](https://socradar.io/free-tools/dark-web-report) | SOCRadar searches Telegram, leak sites, black markets, and hacker forums for threats and exposures tied to your domain. Scan now to see the risks. |
 | [APLEPH Open Search](https://open-search.aleph-networks.eu/en) | Check has you company or personal data been exposed on the Dark & Deep Web (18M+ Dark web sites, 9K+ IP2 sites) |
+| [DarknetSearch Dark Web Exposure Check](https://darknetsearch.com/free-tools#domain) | Free check, no signup: enter a company domain and see how many leaked records mention it. A free PDF report goes to a work email at the same domain. |
 
 
 ### [](#pastebin)Pastebin
