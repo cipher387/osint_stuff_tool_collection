@@ -2135,6 +2135,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [soundeffectssearch.com](https://www.soundeffectssearch.com/find-a-sound-library/) | find a sound library |
 | [Vocal Remover](https://vocalremover.org/) | An AI-based service that removes vocals from a song, leaving only the music. It works amazingly well. |
 | [AudioForges](https://www.audioforges.com/voice-clean) | Free browser tools to clean up noisy recordings (noise/echo removal), separate vocals from music, and transcribe audio with timestamps. No signup. |
+| [Panawe](https://panawe.com/en/for/journalists) | Upload an interview, call or video recording and get a transcript with speaker labels and timestamps. Translate it and export as Word, PDF, TXT, SRT or VTT. Files are processed in the cloud. Account needed; free plan covers 3 hours a month (up to 10 minutes per file), Pro $5/month. |
 
 ### [](#video-editing-and-analyze)Video editing and analyze
 
