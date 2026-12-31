@@ -1000,6 +1000,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [TikTok Share Link Extractor](https://noimosiny.com/modules) | Retrieve the user shared video link(log in to run the tool). |
 | [TikTokVDL](https://tiktokvdl.com/) | Free, open-source browser tool to preview and archive individual public TikTok videos (MP4) and photo slideshows without a TikTok account, app, or extension. Resolves mobile short links (`vm`/`vt`/`lite`), passes through source CDN streams with no server-side media storage, and works in 6 languages (public posts only). |
 | [ScrapingRabbit TikTok Profile Viewer](https://scrapingrabbit.com/free-tools/tiktok-profile-viewer) | Enter a username or profile link to see followers, following, total likes, video count and bio of a public profile. No login or account. |
+| [TikExporter](https://tikexporter.com/) | Read-only browser tool to inspect public TikTok profiles, export up to 100 free public comments and replies per video into Excel-safe .xlsx/CSV (19-digit IDs locked as text) or JSON, and extract 1 free daily timestamped transcript (TXT/MD/SRT/VTT/JSON) with no TikTok account required. |
 
 
 > [!TIP]
