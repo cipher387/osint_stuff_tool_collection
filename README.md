@@ -3197,6 +3197,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [CyberChef](https://gchq.github.io/CyberChef/) | collection of more than a hundred online #tools for automating a wide variety of tasks (string coding, text comparison, double-space removal) |
 | [Shadowcrypt Tools](https://shadowcrypt.net/tools/) | 24 online tools for OSINT, network scanning, MD5 encryption and many others |
 | [Rostral.io](https://github.com/alfablend/rostral.io) | Semantic monitoring tool using LLMs and YAML templates. Automates tracking of public documents, regulations, and structured updates across multilingual sources. |
+| [Scoutlio](https://scoutlio.com/) | Watches a web page, or one part of it, and alerts you by email, Slack or webhook when it changes, with the changed lines and a one-line AI summary. |
 | [pyWhat](https://github.com/bee-san/pyWhat) | Python tool to help identify different text strings like wallet numbers, API keys, emails, and more. It is convenient for working with .pcap and other files and has many customization options. |
 
 ### [](#browser-analyze)Browser analyze
