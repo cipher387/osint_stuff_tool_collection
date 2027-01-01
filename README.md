@@ -3329,6 +3329,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [ConsigneeHQ](https://consigneehq.com/check-an-enquiry/) | Paste a purchase enquiry or upload a purchase order. Points out warning signs in the text and looks up the company in import records (HMRC, US FDA, Canada), GLEIF, Companies House and US, UK and UN sanctions lists. 1 free check a day without an account. |
 | [Chief Index](https://chiefindex.com/) | Free no-login SEC EDGAR corporate leadership and CEO intelligence database covering 37,784 tenures across 45,722 US public issuers, Form 8-K handovers, and CC BY 4.0 open datasets |
 | [Beneficial ownership registers by country](https://korolevalab.com/blog/beneficial-ownership-register-by-country/) | Which of the 27 EU registers show company owners to anyone, what reason and proof the others ask for, and who can look in a selection of countries outside the EU. Links to the registers and official sources, checked in December 2026 |
+| [BreachLedger](https://harbour-tools.github.io/breach-ledger/) | Free, no-login index of US statutory data breach filings across 7 official portals (CA, TX, WA, OR, DE AGs, SEC Form 8-K Item 1.05, HHS OCR HIPAA) with a client-side bulk vendor CSV screener and daily CSV export. |
 
 
 
