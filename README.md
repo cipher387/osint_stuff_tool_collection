@@ -2916,6 +2916,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [ZeroBounce Free Email Verifier](https://www.zerobounce.net/free-email-verifier) | Check whether an email address exists and can receive mail, without sending a message. Also flags disposable, catch-all, abuse and spam-trap addresses. A few free checks without an account; 100 free checks a month after signing up with a business email. |
 | [VantaPrism Cybercrime Intelligence](https://vantaprism.io/threat-report) | Free email lookup: check whether an email address was exposed in infostealer logs. Also works for usernames, domains and IPs. No account needed; free API available. |
 | [Darkwiser](https://darkwiser.com/) | Commercial dark web monitoring platform that detects leaked credentials, infostealer logs and stolen session tokens tied to an organization's domains. |
+| [Email Validation checker](https://email-validation.org/email-checker/) | Check whether an email address can receive mail, with the reason; flags disposable, role and catch-all addresses. 5 free checks a day without signup; the API is paid. |
 
 
 
