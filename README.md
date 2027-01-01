@@ -2055,6 +2055,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Web Tech Survey](https://webtechsurvey.com/website/) |     |
 | [Awesome Tech Stack](https://awesometechstack.com/) |     |
 | [Netcraft Site Report](https://sitereport.netcraft.com/) |     |
+| [Sumlator](https://sumlator.com) | Free, zero-auth raw web stack search (HTML, HTTP headers, body, paths, tech fingerprints), reverse script/IP/ownership lookup, multi-source rankings, Common Crawl backlinks, and open REST API / MCP server. |
 | [Wappalyzer](https://www.wappalyzer.com/) |     |
 | [Larger.io](https://www.larger.io/) |     |
 | [CMLabs Tools](https://tools.cmlabs.co/en/technology-lookup) |     |
