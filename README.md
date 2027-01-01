@@ -928,6 +928,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [ScrapingRabbit YouTube Comment Extractor](https://scrapingrabbit.com/free-tools/youtube-comment-extractor) | Paste a video link to read its top comments with author, date, likes and reply count, and copy them all. No account. |
 | [InsightSocial YouTube Comment Downloader](https://www.insightsocial.app/tools/youtube-comment-downloader) | Paste a video link to download its top-level comments as CSV: username, text, likes, reply count, date. Preview without an account. |
 | [YouTube Comments Scraper (Apify)](https://apify.com/getascraper/youtube-comments-scraper) | Export comments and replies from YouTube videos, Shorts or a channel's newest videos, sorted by top or newest, with an optional date cutoff. No YouTube login. Runs on Apify, paid per comment and per video. |
+| [Forge Data YouTube Comments Scraper](https://apify.com/forge-data/youtube-comments-scraper) | Export public comments and replies from YouTube videos, Shorts, playlists, channels or search results to CSV, Excel or JSON, with keyword, date and minimum-likes filters. Repeat runs can return only comments that are new since the last run. Commercial: pay per exported comment on Apify, no start fee; Apify account required. |
 
 
 #### Other tools
