@@ -2994,6 +2994,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [BulkPhoneValidator](https://bulkphonevalidator.com/) | Validate phone numbers across 245+ countries and check US/Canada carrier OCN, cell vs. landline line type, vacant/555 exchanges, and VoIP/TextNow risk (364k+ NANPA/CNAC prefixes). Unlimited free browser lookups and 50-row bulk passes without signup; optional paid CSV/API. |
 | [WhoseNo](https://www.whoseno.com/) | Free reverse phone lookup with user-submitted caller reports (spam, scam, telemarketer) and carrier or area clues where available. Lookup sections for 27 countries. No account needed. |
 | [Arab Phone Number Checker](https://arabybot.com/tools/arab-phone-number-checker?lang=en) | Is a number from one of the 22 Arab countries valid, mobile or landline, and which network was its range given to, with the international form. Free JSON API without a key. |
+| [Reverse Phone Pal](https://reversephonepal.com/) | Free reverse lookup for US numbers, no account needed. Shows the area code location and local time, the town and carrier the number was first assigned to (NANPA data) and how many FTC Do Not Call complaints it has since December 2025. Does not show who owns the number. |
 
 
 ### [](#universal-contact-search-and-leaks-search)Universal Contact Search and Leaks Search
