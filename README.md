@@ -1089,6 +1089,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Reddit Post Scraping Tool](https://github.com/rly0nheart/reddit-post-scraping-tool) | Simple #python script for scraping post from #Reddit (by keywords and subreddit name) |
 | [Subreddit Stats User-Overlap](https://subredditstats.com/subreddit-user-overlaps/) | A tool to find similar subreddits. The higher the score of a subreddit in the list, the higher the probability that users of the original subreddit (in our case r/osint) are active in it too. |
 | [Reddit User Analyzer](https://reddit-user-analyser.netlify.app/) | Registration date; Activity stats; Kindness Meter; Text readability; Top subreddits; Most frequently used words; Submission and comment activity over time; Submission and comment karma over time; Best and worst comments |
+| [The Reddit API](https://theredditapi.com) | Unofficial read-only API for public Reddit data as JSON: subreddit posts, a post with its comments, user profiles, and post and comment search by keyword, subreddit, author and date, with an archive of older content. No Reddit login. Free tier of 100 credits a month, paid plans. |
 
 
 
