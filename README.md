@@ -838,6 +838,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Twitter / X Image Search](https://hicreator.ai/tools/twitter-image-search) | Upload a profile picture to find matching public Twitter / X accounts. Review the closest matches in one simple search.  |
 | [Twitter / X Follower Count](https://hicreator.ai/tools/twitter-follower-count) | Type any handle and get its live follower count and engagement rate — nothing to install.  |
 | [Twitter / X Audit](https://hicreator.ai/tools/twitter-audit) | Profile stats, engagement grade and audience-quality signals for any public Twitter / X account, from a single lookup.  |
+| [The Twitter API](https://thetwitterapi.com) | Unofficial read-only API for public X (Twitter) data as JSON: tweet search, profiles, tweets and replies of an account, threads, followers/following and list members. No X login. Free tier of 100 requests a month, paid plans. |
 | [Twitter / X Engagement Calculator](https://hicreator.ai/tools/twitter-engagement-calculator) | Automatically samples recent content, calculates engagement rate and benchmarks it against same-size accounts — know in seconds whether an account is worth the conversation. |
 | [Compare Twitter / X Influencers](https://hicreator.ai/tools/twitter-compare-influencers) | Put two public Twitter / X accounts side by side on audience size, engagement rate and average post performance. |
 | [Twitter / X Influencer Search](https://hicreator.ai/tools/twitter-influencer-search) | Discover relevant creators with AI and detailed profile filters. |
