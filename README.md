@@ -3329,6 +3329,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [ConsigneeHQ](https://consigneehq.com/check-an-enquiry/) | Paste a purchase enquiry or upload a purchase order. Points out warning signs in the text and looks up the company in import records (HMRC, US FDA, Canada), GLEIF, Companies House and US, UK and UN sanctions lists. 1 free check a day without an account. |
 | [Chief Index](https://chiefindex.com/) | Free no-login SEC EDGAR corporate leadership and CEO intelligence database covering 37,784 tenures across 45,722 US public issuers, Form 8-K handovers, and CC BY 4.0 open datasets |
 | [Beneficial ownership registers by country](https://korolevalab.com/blog/beneficial-ownership-register-by-country/) | Which of the 27 EU registers show company owners to anyone, what reason and proof the others ask for, and who can look in a selection of countries outside the EU. Links to the registers and official sources, checked in December 2026 |
+| [Company registers by country](https://prifinance.com/registration/company-registers/) | Direct links to 120 official company registers in 112 countries and territories, with marks where the search works without an account and where there are pages in English. CSV and JSON under CC BY 4.0, addresses checked in January 2027 |
 
 
 
@@ -3349,6 +3350,7 @@ DeHashed API tool allows to automate this process and search large lists of inpu
 | [Iban.com](https://www.iban.com/iban-checker) | Check the validity of the IBAN (International Bank Account Number) of the company and see the information about the bank where it is serviced |
 | [Freebin Checker](https://api.freebinchecker.com/bin/658205) | easy-to-use API for getting bank details by BIN. 850,000+ BIN records in FreeBinChecker's database |
 | [Credit OSINT](https://github.com/krdsploit/Credit-OSINT) | A very simple #python tool to gather information about bank cards and validate them. |
+| [Registers of licensed financial firms](https://prifinance.com/registration/official-registers/) | 66 public registers of financial regulators where you can check the license of a payment, crypto or investment firm, with the kinds of firms listed in each of them. Free, no sign-up |
 
 ### [](#brandtrademark-information-search)Brand/trademark information search
 
