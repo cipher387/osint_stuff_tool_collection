@@ -394,6 +394,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [USIranMonitor](https://usiranmonitor.com/) | US-IRAN MONITOR helps US and European companies read the daily reality of US‑Iran relations and prepare, lawfully and confidently, for one of the world's largest untapped markets, guided by counsel who knows both sides first-hand: the culture and language, the domestic politics, the legal system, and the political economy that move the market. |
 | [Iran Monitor](https://www.iranmonitor.org/) | Track Iran in real-time: news sentiment, X/Twitter feeds, flight radar, prediction markets, and internet connectivity.   |
 | [IRWatch](https://irwatch.org) | Free live Iran conflict intelligence dashboard with real-time OSINT feed, AI categorization, military mapping, and Hormuz strait monitoring. | 
+| [Globe Intelligence: Iran](https://globeintelligence.net/live/iran) | Live map and list of strikes and attacks in Iran from the last 24 hours, found by AI in public sources. Free with a 3-hour delay. |
 
 
 ### [](#worldwide-events-monitoring)Worldwide events monitoring
@@ -410,6 +411,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [WARNPOINT](https://warnpoint.com/map) | Live global conflict & incident map from 1,000+ graded sources, with satellite before/after imagery and heat detected from space. |
 | [War SITREP](https://warsitrep.com/) | Live map of armed conflicts plus a daily written brief for each of 13 conflict regions. Built from defence ministry statements, news, Telegram, NASA FIRMS heat detections, and ADS-B and AIS positions. One side's claims are labelled as that side's claim. Public pages (/today, regional maps) need no account. The full live map needs a free sign-in. Paid plans from $9.99 a month. |
 | [The Organism](https://aianyone.wtf/) | Free, no-account live 3D globe of armed conflict built only from named public records: GDELT news incidents each checked by an automated headline verifier, NASA FIRMS satellite heat, ADS-B military aircraft (adsb.lol) and GeoConfirmed geolocated footage. Marks link out to their sources; no combat footage is hosted. |
+| [Globe Intelligence](https://globeintelligence.net/live) | Live world map of conflict events (strikes, attacks, clashes) found and summarised by AI from public sources. A page per country and region, 31 languages. Free with a 3-hour delay. |
 
 ### [](#culture)Culture
 
