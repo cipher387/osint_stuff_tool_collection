@@ -900,6 +900,7 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [GetYouTubeTranscript](https://getyoutubetranscript.com) | Paste a YouTube link to get the transcript with timestamps. Export as SRT, VTT, JSON, CSV, Markdown or TXT. Also has an API. Free account with 100 credits (one-time), paid plans from $5/month 
 | [NeuLume OCR](https://ocr.neulume.ai/en/video/) | Extract on-screen text (hardcoded subtitles, captions, overlays) from video files (MP4/MOV/M4V) and images (PNG/JPG/WebP) into TXT, SRT or VTT with timestamps. Web app, API and local MCP server. Commercial: 300-credit / 5-file free trial without login, one-time credit packs from $4.99 |
 | [TranscriptWorks](https://transcriptworks.com/youtube-transcript) | Free YouTube transcript generator with no sign-up. Paste a link and download the transcript as text, SRT or VTT. |
+| [YTPuller](https://ytpuller.com/transcript) | Paste a YouTube link to get the transcript, with or without timestamps. Save it as TXT, Markdown or SRT. Single videos need no account, playlists need a sign-in. Also works inside Claude and ChatGPT. |
 
 
 #### Comments
