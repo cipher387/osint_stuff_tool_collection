@@ -2286,12 +2286,13 @@ Don't forget that OSINT's main strength is in automation. Read the [Netlas Cookb
 | [Remini AI Photo Enhancer](https://app.remini.ai/) | Tool allows to restore blurry faces to photos. |
 | [Letsenhance](https://letsenhance.io/) | Online #AI tool to increase image resolution (x2, x4, x8) without quality loss. 100% automatic. Very fast. |
 | [Media IO Watermark Remover](https://www.media.io/app/removeWatermark) | Select the area and mark the time frame in which you want to remove the object. Works for barely visible watermarks as well as for bright and large objects. |
-| [Remove.bg](https://www.remove.bg/) | Remove background from image with AI |
+| 🪦 [Remove.bg](https://www.remove.bg/) | Remove background from image with AI (standalone web tool and self-serve API shut down Dec 1, 2026; URLs now redirect to Canva / Leonardo.Ai) |
 | [Watermarkremover](https://www.watermarkremover.io/) | Remove watermark from image with AI |
 | [Instruct Pix2pix](https://huggingface.co/spaces/timbrooks/instruct-pix2pix) | Image editing with prompt|
 | [BulkPicTools](https://bulkpictools.com) | Free browser-based bulk image toolkit with local AI. Batch face blur (WebGPU/WASM, no upload), EXIF data removal, background removal, format conversion, and image compression — all processed locally on your device. Files never leave your browser. No account required, works offline. |
 | [Pic2Vector](https://pic2vector.com/) | Free browser-based PNG/JPG/WebP to layered SVG converter. Classical spline tracing (vtracer) runs locally in WebAssembly; images are never uploaded. No account required. |
 | [Image Upscaler (Apify)](https://apify.com/plainrecordlabs/image-upscaler) | Upscales photos 2x, 3x or 4x with Real-ESRGAN running on CPU. Paid on Apify per image and per output megapixel. |
+| [remove.ac](https://remove.ac/) | Independent dual-engine AI background remover: free, no-login browser studio powered by ONNX Runtime Web (WebGPU/WASM, batch up to 50 images / 250 MB ZIP, 0 source image bytes uploaded; first visit requires network to cache 41-82 MB model weights) paired with a stateless 50 MP / 25 MB Cloud GPU API compatible with `POST /v1.0/removebg` (10 free welcome credits after email verification, then PAYG/monthly), plus MIT-licensed CLI/SDK (`remove-ac` on npm/PyPI), MCP server (`io.github.szp2005/remove-ac`), and n8n node. |
 
 
 
